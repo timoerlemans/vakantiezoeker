@@ -1,9 +1,11 @@
 // Resultaatkaarten en de fotoviewer.
 
 import { factValue, FACETS_BY_KEY } from "../facets.mjs";
+import { createCardActions } from "./actions.mjs";
+import { detailHref, link } from "./dom.mjs";
 import { formatFact, formatPrice, formatValue } from "./format.mjs";
 
-function fact(label, value) {
+export function fact(label, value) {
   const item = document.createElement("div");
   item.className = "fact";
 
@@ -16,7 +18,7 @@ function fact(label, value) {
   return item;
 }
 
-function priceDetails(camping, arrivalDate) {
+export function priceDetails(camping, arrivalDate) {
   const quote = camping.priceQuotes?.[arrivalDate];
   const price = document.createDocumentFragment();
   const detail = document.createElement("span");
@@ -44,7 +46,7 @@ function priceDetails(camping, arrivalDate) {
   return price;
 }
 
-function createPhoto({ src, caption, tile }, lazy = false) {
+export function createPhoto({ src, caption, tile }, lazy = false) {
   const frame = document.createElement("span");
   frame.className = "photo-tile";
 
@@ -151,7 +153,7 @@ const CARD_FACTS = [
 ];
 
 // Toont per wens of de camping eraan voldoet: ✓ ja, ✗ nee, ? onbekend.
-function wishSummary(match) {
+export function wishSummary(match) {
   const wrapper = document.createElement("div");
   wrapper.className = "wish-summary";
   const total = match.matched.length + match.missing.length + match.unknown.length;
@@ -174,14 +176,14 @@ function wishSummary(match) {
   return wrapper;
 }
 
-export function createCampingCard(camping, { openPhotos, arrivalDate, match, highlighted = new Set() }) {
+export function createCampingCard(camping, { openPhotos, arrivalDate, match, highlighted = new Set(), context }) {
   const article = document.createElement("article");
   article.className = "camping-card";
 
   const heading = document.createElement("div");
   heading.className = "card-heading";
   const title = document.createElement("h3");
-  title.textContent = camping.name ?? "Onbekend";
+  title.append(link(detailHref(camping), camping.name ?? "Onbekend", "camping-link"));
   heading.append(title);
 
   if (camping.isFictional) {
@@ -190,6 +192,8 @@ export function createCampingCard(camping, { openPhotos, arrivalDate, match, hig
     badge.textContent = "Fictief voorbeeld";
     heading.append(badge);
   }
+
+  if (context) heading.append(createCardActions(camping, context));
 
   const country = document.createElement("p");
   country.className = "card-country";
@@ -253,12 +257,14 @@ export function createCampingCard(camping, { openPhotos, arrivalDate, match, hig
   details.append(extraFacts);
 
   article.append(heading, country);
+  const note = context?.personal.note(camping.id);
+  if (note) article.append(Object.assign(document.createElement("p"), { className: "card-note", textContent: `Notitie: ${note}` }));
   if (match) article.append(wishSummary(match));
   article.append(facts);
   const photos = camping.photos ?? [];
   if (photos.length) {
     article.append(createGallery(camping, photos, openPhotos));
   }
-  article.append(details);
+  article.append(details, link(detailHref(camping), "Alle details en foto’s", "detail-link"));
   return article;
 }

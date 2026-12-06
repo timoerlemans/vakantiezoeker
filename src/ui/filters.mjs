@@ -16,17 +16,11 @@ import {
   facetOptions,
   filterFacet,
 } from "../search.mjs";
+import { element } from "./dom.mjs";
 import { formatRange, formatValue } from "./format.mjs";
 
 const HISTOGRAM_BINS = 12;
 let uniqueId = 0;
-
-function element(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
 
 function countBadge() {
   return element("span", "option-count");

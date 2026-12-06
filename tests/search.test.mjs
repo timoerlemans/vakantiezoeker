@@ -267,3 +267,18 @@ test("unknown or malformed URL parameters are ignored", () => {
   expected.wishes = { lazyRiver: 2 };
   assert.deepEqual(state, expected);
 });
+
+test("view, comparison and saved-only round-trip through the URL", () => {
+  const state = { ...defaultState(), view: "kaart", compare: ["camping-a", "camping-b"], savedOnly: true };
+  const query = encodeState(state);
+  assert.match(query, /weergave=kaart/);
+  assert.match(query, /vergelijk=camping-a%2Ccamping-b/);
+  assert.match(query, /bewaard=ja/);
+  assert.deepEqual(decodeState(query), state);
+
+  const messy = decodeState("?weergave=plattegrond&vergelijk=a,a,b,%3Cx%3E,c,d,e&bewaard=misschien");
+  assert.equal(messy.view, "kaartjes");
+  assert.deepEqual(messy.compare, ["a", "b", "c", "d"]);
+  assert.equal(messy.savedOnly, false);
+  assert.equal(encodeState(defaultState()), "");
+});

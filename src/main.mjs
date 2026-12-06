@@ -1,10 +1,13 @@
 // Opstart: laadt de catalogus, leest de zoekstatus uit de URL en tekent het
 // filterpaneel, de chips en de resultaten opnieuw bij elke wijziging.
 
+import { toggleCompare } from "./compare.mjs";
 import { factValue } from "./facets.mjs";
+import { createPersonalStore } from "./personal.mjs";
 import {
   ARRIVAL_DATES,
   SORTS,
+  VIEWS,
   activeFilters,
   facetCounts,
   filterCampings,
@@ -14,52 +17,71 @@ import {
   wishScore,
 } from "./search.mjs";
 import { decodeState, encodeState } from "./url-state.mjs";
+import { createCompareView } from "./ui/compare-view.mjs";
+import { createDetailView } from "./ui/detail.mjs";
+import { element } from "./ui/dom.mjs";
 import { createFilterPanel, renderChips } from "./ui/filters.mjs";
 import { plural } from "./ui/format.mjs";
+import { createResultsMap } from "./ui/map.mjs";
 import { createCampingCard, initializePhotoViewer } from "./ui/results.mjs";
+import { createResultsTable } from "./ui/table.mjs";
+
+const DETAIL_HASH = /^#camping\/(.+)$/;
 
 function fillSelect(select, options) {
   select.replaceChildren(...options.map(({ value, label }) => new Option(label, value)));
 }
 
 function emptyState(campings, state, change) {
-  const wrapper = document.createElement("div");
-  wrapper.className = "empty-state";
-  const message = document.createElement("p");
+  const wrapper = element("div", "empty-state");
   const range = activeFilters(state).find(([, filter]) => Number.isFinite(filter.min) && Number.isFinite(filter.max) && filter.min > filter.max);
-  message.textContent = range
-    ? `Bij ${filterFacet(range[0]).label.toLowerCase()} is de ondergrens hoger dan de bovengrens.`
-    : "Geen campings voldoen aan al deze filters.";
-  wrapper.append(message);
+  let message = "Geen campings voldoen aan al deze filters.";
+  if (range) message = `Bij ${filterFacet(range[0]).label.toLowerCase()} is de ondergrens hoger dan de bovengrens.`;
+  else if (state.savedOnly && !campings.length) message = "Je bewaarlijst is nog leeg. Klik ♡ Bewaar bij een camping.";
+  wrapper.append(element("p", "", message));
 
   const suggestions = relaxations(campings, state).slice(0, 3);
-  if (suggestions.length) {
-    const list = document.createElement("ul");
-    list.className = "relaxations";
-    for (const { key, count } of suggestions) {
-      const item = document.createElement("li");
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "text-button";
-      button.textContent = `Zonder ‘${filterFacet(key).label}’: ${plural(count, "camping", "campings")}`;
-      button.addEventListener("click", () => change((draft) => { delete draft.filters[key]; }));
-      item.append(button);
-      list.append(item);
-    }
-    wrapper.append(list);
+  const list = element("ul", "relaxations");
+  for (const { key, count } of suggestions) {
+    const button = element("button", "text-button", `Zonder ‘${filterFacet(key).label}’: ${plural(count, "camping", "campings")}`);
+    button.type = "button";
+    button.addEventListener("click", () => change((draft) => { delete draft.filters[key]; }));
+    const item = document.createElement("li");
+    item.append(button);
+    list.append(item);
   }
+  if (state.savedOnly) {
+    const button = element("button", "text-button", "Toon ook campings die niet bewaard zijn");
+    button.type = "button";
+    button.addEventListener("click", () => change((draft) => { draft.savedOnly = false; }));
+    const item = document.createElement("li");
+    item.append(button);
+    list.append(item);
+  }
+  if (list.childElementCount) wrapper.append(list);
   return wrapper;
 }
 
 async function initialize() {
-  const form = document.querySelector("#filters");
-  const sortSelect = document.querySelector("#sort-order");
-  const arrivalSelect = document.querySelector("#price-arrival");
-  const chips = document.querySelector("#active-filters");
-  const list = document.querySelector("#camping-list");
-  const resultCount = document.querySelector("#result-count");
-  const status = document.querySelector("#page-status");
-  const openPhotos = initializePhotoViewer(document.querySelector("#photo-viewer"));
+  const $ = (selector) => document.querySelector(selector);
+  const form = $("#filters");
+  const sortSelect = $("#sort-order");
+  const arrivalSelect = $("#price-arrival");
+  const chips = $("#active-filters");
+  const list = $("#camping-list");
+  const tableContainer = $("#camping-table");
+  const mapContainer = $("#camping-map");
+  const mapNote = $("#map-note");
+  const viewSwitch = $("#view-switch");
+  const savedOnly = $("#saved-only");
+  const savedCount = $("#saved-count");
+  const resultCount = $("#result-count");
+  const status = $("#page-status");
+  const openPhotos = initializePhotoViewer($("#photo-viewer"));
+  const detailDialog = $("#camping-detail");
+  const detail = createDetailView(detailDialog, { openPhotos });
+  const compareView = createCompareView({ bar: $("#compare-bar"), dialog: $("#compare-dialog") });
+  const personal = createPersonalStore();
 
   let campings;
   try {
@@ -72,14 +94,24 @@ async function initialize() {
     console.error(error);
     return;
   }
+  const byId = new Map(campings.map((camping) => [camping.id, camping]));
 
   let state = decodeState(window.location.search);
   fillSelect(sortSelect, SORTS.map(({ key, label }) => ({ value: key, label })));
   fillSelect(arrivalSelect, ARRIVAL_DATES);
+  const viewButtons = VIEWS.map(({ key, label }) => {
+    const button = element("button", "view-button", label);
+    button.type = "button";
+    button.dataset.view = key;
+    button.addEventListener("click", () => change((draft) => { draft.view = key; }));
+    return button;
+  });
+  viewSwitch.append(...viewButtons);
 
   // Elke wijziging werkt op een kopie van de status. Typen vervangt de
   // huidige geschiedenisstap; een klik maakt een nieuwe, zodat de terugknop
-  // de vorige zoekopdracht teruggeeft.
+  // de vorige zoekopdracht teruggeeft. Met een open detailweergave vervangt
+  // elke wijziging de stap, zodat 'terug' de detailweergave sluit.
   const change = (mutate, { replace = false } = {}) => {
     const draft = structuredClone(state);
     mutate(draft);
@@ -87,52 +119,124 @@ async function initialize() {
     if (query === encodeState(state) && draft.q === state.q) return;
     state = draft;
     const url = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
-    window.history[replace ? "replaceState" : "pushState"](null, "", url);
+    window.history[replace || detail.campingId ? "replaceState" : "pushState"](null, "", url);
     render();
   };
 
+  const context = () => ({
+    personal,
+    arrival: state.arrival,
+    compareIds: state.compare.filter((id) => byId.has(id)),
+    toggleCompare: (id) => change((draft) => { draft.compare = toggleCompare(draft.compare.filter((other) => byId.has(other)), id); }),
+    clearCompare: () => change((draft) => { draft.compare = []; }),
+  });
+
   const panel = createFilterPanel(form, campings, state, change);
+  let resultsMap;
+
+  async function showMap(results, currentContext) {
+    try {
+      resultsMap ??= createResultsMap(mapContainer);
+      (await resultsMap).update(results, currentContext);
+    } catch (error) {
+      mapContainer.replaceChildren(element("p", "empty-state", "De kaart kon niet worden geladen."));
+      console.error(error);
+    }
+  }
 
   function render() {
-    const counts = facetCounts(campings, state);
+    const pool = state.savedOnly ? campings.filter((camping) => personal.isSaved(camping.id)) : campings;
+    const counts = facetCounts(pool, state);
     panel.update(state, counts);
     renderChips(chips, state, change);
     sortSelect.value = state.sort;
     arrivalSelect.value = state.arrival;
+    savedOnly.checked = state.savedOnly;
+    savedCount.textContent = `(${personal.saved().size})`;
+    for (const button of viewButtons) button.setAttribute("aria-pressed", String(button.dataset.view === state.view));
 
-    const results = sortCampings(filterCampings(campings, state), state);
-    const highlighted = new Set([
-      ...activeFilters(state).map(([key]) => key),
-      ...Object.keys(state.wishes),
-    ]);
+    const results = sortCampings(filterCampings(pool, state), state);
+    const highlighted = new Set([...activeFilters(state).map(([key]) => key), ...Object.keys(state.wishes)]);
     const hasWishes = Object.keys(state.wishes).length > 0;
-    list.replaceChildren(...results.map((camping) => createCampingCard(camping, {
-      openPhotos,
-      arrivalDate: state.arrival,
-      match: hasWishes ? wishScore(camping, state.wishes) : null,
-      highlighted,
-    })));
-    if (!results.length) list.append(emptyState(campings, state, change));
+    const matches = hasWishes ? new Map(results.map((camping) => [camping.id, wishScore(camping, state.wishes)])) : null;
+    const currentContext = context();
+
+    list.hidden = state.view !== "kaartjes";
+    tableContainer.hidden = state.view !== "tabel";
+    mapContainer.hidden = mapNote.hidden = state.view !== "kaart";
+    list.replaceChildren();
+    tableContainer.replaceChildren();
+    if (!results.length) {
+      (state.view === "tabel" ? tableContainer : list).append(emptyState(pool, state, change));
+      list.hidden = state.view === "tabel";
+    } else if (state.view === "kaartjes") {
+      list.append(...results.map((camping) => createCampingCard(camping, {
+        openPhotos,
+        arrivalDate: state.arrival,
+        match: matches?.get(camping.id) ?? null,
+        highlighted,
+        context: currentContext,
+      })));
+    } else if (state.view === "tabel") {
+      tableContainer.append(createResultsTable(results, { context: currentContext, highlighted, matches }));
+    }
+    if (state.view === "kaart") showMap(results, currentContext);
+
+    compareView.update(currentContext.compareIds.map((id) => byId.get(id)), currentContext);
+    if (detail.campingId) detail.refresh(byId.get(detail.campingId), currentContext);
 
     const priced = results.filter((camping) => camping.priceQuotes?.[state.arrival]).length;
     const reviewed = results.filter((camping) => factValue(camping, "reviewScore") !== null).length;
     resultCount.textContent = `${plural(results.length, "camping", "campings")} van ${campings.length} · ${priced} met prijs · ${reviewed} met reviews`;
   }
 
+  // Detailweergave via #camping/<id>. Komt de gebruiker er via een link op de
+  // pagina, dan gaat sluiten terug in de geschiedenis; bij een gedeelde link
+  // verdwijnt alleen het hekje.
+  let openedInPage = false;
+  function syncDetail() {
+    const match = DETAIL_HASH.exec(window.location.hash);
+    const camping = match && byId.get(decodeURIComponent(match[1]));
+    if (camping) detail.open(camping, context());
+    else detail.close();
+  }
+  detailDialog.addEventListener("close", () => {
+    detail.close();
+    if (!DETAIL_HASH.test(window.location.hash)) return;
+    if (openedInPage) window.history.back();
+    else window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+    openedInPage = false;
+  });
+  window.addEventListener("hashchange", () => {
+    openedInPage = DETAIL_HASH.test(window.location.hash);
+    syncDetail();
+  });
+
+  personal.subscribe(() => {
+    savedCount.textContent = `(${personal.saved().size})`;
+    if (state.savedOnly) render();
+  });
+
   sortSelect.addEventListener("change", () => change((draft) => { draft.sort = sortSelect.value; }));
   arrivalSelect.addEventListener("change", () => change((draft) => { draft.arrival = arrivalSelect.value; }));
+  savedOnly.addEventListener("change", () => change((draft) => { draft.savedOnly = savedOnly.checked; }));
   form.addEventListener("submit", (event) => event.preventDefault());
-  document.querySelector("#reset-filters").addEventListener("click", () => change((draft) => {
+  $("#reset-filters").addEventListener("click", () => change((draft) => {
     const next = decodeState("");
     draft.q = next.q;
     draft.filters = next.filters;
   }));
+  // Alleen het hekje veranderen (detailweergave openen of sluiten) geeft ook
+  // een popstate; dan blijft de resultatenlijst staan.
   window.addEventListener("popstate", () => {
-    state = decodeState(window.location.search);
+    const next = decodeState(window.location.search);
+    if (encodeState(next) === encodeState(state) && next.q === state.q) return;
+    state = next;
     render();
   });
 
   render();
+  syncDetail();
   status.textContent = "Campings geladen.";
 }
 

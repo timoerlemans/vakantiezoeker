@@ -6,6 +6,7 @@ Een Nederlandstalige, statische campingvergelijker voor week 34 van 2027, met ve
 
 - HTML, CSS, JavaScript en JSON. De pagina heeft geen framework of buildstap.
 - Een moderne browser en Node.js 20 of hoger. De lokale server en de tests gebruiken alleen ingebouwde Node.js-modules.
+- [Leaflet](https://leafletjs.com/) 1.9.4 voor de kaart. Leaflet staat in `vendor/leaflet/` (de ESM-build uit het npm-pakket, met `LICENSE.txt`, BSD-2-Clause). De kaarttegels komen van OpenStreetMap, met de vereiste bronvermelding.
 
 ## Installeren
 
@@ -71,6 +72,13 @@ Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets
 - **Wensen:** de ster naast een ja/nee-kenmerk maakt er een wens van, met gewicht 1 tot 3. Een wens filtert niet. Hij bepaalt de volgorde bij **Beste match**, en de kaart toont welke wensen kloppen.
 - **Vrij zoeken:** zoekt in naam, land, regio, notities en tekstkenmerken. Alle woorden moeten voorkomen.
 - **Deelbare URL:** de zoekopdracht staat in de adresbalk, bijvoorbeeld `?country=Frankrijk,België&distanceKm=..600&wens=slides:2`. De terugknop gaat terug naar de vorige zoekopdracht.
+
+## Weergaven, bewaren en vergelijken
+
+- **Weergaven:** *Kaartjes* (grote sfeerfoto’s), *Tabel* (de belangrijkste kenmerken naast elkaar) en *Kaart* (de gefilterde campings en Rijen als vertrekpunt). De keuze staat in de URL als `?weergave=tabel` of `?weergave=kaart`.
+- **Detailweergave:** de naam van een camping opent `#camping/<id>`, met foto’s per categorie, prijzen per aankomstdag, reviews, alle kenmerken met hun bron, een minikaart en de bronnen. Deze link is deelbaar. Sluiten of de terugknop brengt je terug naar de resultaten.
+- **Bewaren en notities:** ♡ Bewaar zet een camping op je bewaarlijst. In de detailweergave schrijf je er een notitie bij. Beide staan alleen in deze browser (`localStorage`, sleutel `vakantiezoeker:persoonlijk`). Met **Alleen bewaard** zie je alleen je bewaarlijst.
+- **Vergelijken:** vink bij maximaal vier campings *Vergelijk* aan. Onderin verschijnt een balk. De vergelijking zet de kenmerken per groep naast elkaar, markeert verschillen en maakt de beste waarde vet. Met **Alleen verschillen** verberg je wat gelijk is. De selectie staat in de URL als `?vergelijk=id,id`.
 
 ## Verificatie
 
