@@ -82,6 +82,18 @@ De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 decemb
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
 
+Een camping heeft tot 15 foto’s. Voor campings met een Capfun-campingpagina vult een script de galerij aan:
+
+```sh
+node scripts/import-photos.mjs                     # toont wat er zou veranderen
+node scripts/import-photos.mjs --write             # schrijft campings.json bij
+node scripts/import-photos.mjs <id>:<bronsleutel>  # leest de galerij van één gekozen bronpagina
+```
+
+Het script neemt de foto’s met een alt-tekst uit de map met de meeste galerijfoto’s. De alt-tekst wordt het bijschrift, zonder de naam en de plaats van de camping. Het eerste trefwoord in de tekst bepaalt de categorie; zonder trefwoord wordt het *park* als de tekst de camping noemt en anders *omgeving*. Bestaande foto’s blijven staan. Nieuwe foto’s vullen eerst aan tot 6 voor zwemmen, 4 voor accommodatie, 3 voor het park en 2 voor de omgeving, en daarna in de volgorde van de pagina. Elke nieuwe link wordt eerst opgevraagd.
+
+De galerijen van ACSI hebben geen bijschriften. Foto’s met bron `acsi` zijn met de hand gekozen en beschreven. Ze gebruiken de verkleinde variant (`?impolicy=ec-redesign-detail-image`).
+
 De vijf fictieve voorbeelden (in hetzelfde schema) en hun gegenereerde afbeeldingen staan als testgegevens in `tests/fixtures/campings-demo.json` en `photos/`.
 
 ## Zoeken en filteren
