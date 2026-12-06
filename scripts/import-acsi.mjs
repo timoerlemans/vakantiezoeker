@@ -69,6 +69,8 @@ const parseKm = (text) => {
   return match[2].toLowerCase() === "m" ? value / 1000 : value;
 };
 
+const COAST_KM = 3;
+
 const ANIMATION = /^(Miniclub|Animatieprogramma: kinderen)/;
 
 // Zet ACSI-voorzieningen om naar kenmerken, alleen voor kenmerken die ACSI
@@ -103,6 +105,15 @@ export function mapAmenities(amenities) {
   const seaKm = parseKm(sea?.[1].properties.afstand);
   if (sea?.[1].present && seaKm !== null) facts.beachDistanceKm = seaKm;
 
+  // Landschap: alleen de kenmerken die ACSI noemt. De zee telt als kust tot
+  // COAST_KM; ACSI noemt de zee al tot 10 km.
+  const landscape = [];
+  if (seaKm !== null && sea?.[1].present && seaKm <= COAST_KM) landscape.push("kust");
+  if (has(amenities, /^Gelegen in bos/)) landscape.push("bos");
+  if (has(amenities, /^(Direct aan|Gelegen aan) meer/)) landscape.push("meer");
+  if (has(amenities, /^(Direct aan|Gelegen aan) rivier/)) landscape.push("rivier");
+  if (landscape.length) facts.landscape = landscape;
+
   set("kidsClub", flag(amenities, /^Miniclub/));
   const languages = matching(amenities, ANIMATION)
     .filter(([, { present }]) => present)
@@ -135,6 +146,8 @@ export function mapRating(rating, checked) {
   };
 }
 
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
 // Werkt een camping bij en geeft { changes, conflicts } terug.
 // - Onbekend of eerder door ACSI gevuld: ACSI vult of werkt bij.
 // - Bekend zonder bron en ACSI zegt hetzelfde: ACSI wordt de bron.
@@ -148,14 +161,14 @@ export function applyAcsi(camping, { facts, review }) {
     const current = camping.facts[key];
     const known = current && current.value !== null && current.value !== undefined;
     if (known && current.source !== ACSI_SOURCE) {
-      if (current.value !== value) conflicts.push(`${key}: ${current.value} (${current.source ?? "zonder bron"}), ACSI zegt ${value}`);
+      if (!same(current.value, value)) conflicts.push(`${key}: ${current.value} (${current.source ?? "zonder bron"}), ACSI zegt ${value}`);
       else if (!current.source) {
         current.source = ACSI_SOURCE;
         changes.push(`${key}: bron ACSI`);
       }
       continue;
     }
-    if (current?.value === value) continue;
+    if (same(current?.value, value)) continue;
     changes.push(`${key}: ${current?.value ?? "onbekend"} → ${value}`);
     camping.facts[key] = { ...current, value, source: ACSI_SOURCE };
   }

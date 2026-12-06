@@ -54,7 +54,7 @@ node scripts/import-acsi.mjs --write      # schrijft campings.json bij
 node scripts/import-acsi.mjs --list <id>  # toont alle ACSI-voorzieningen van één camping
 ```
 
-Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken die ACSI eenduidig vastlegt: zwembaden, verwarmd peuterbad, waterspeeltuin, glijbanen, natuurlijk zwemwater, zwemkledingregels, afstand tot de zee, miniclub en de taal van de animatie, speeltuinen, restaurant en winkel. Een voorziening die ACSI niet noemt, blijft onbekend. Is een waarde al bekend zonder bron en zegt ACSI hetzelfde, dan wordt ACSI de bron. Spreekt ACSI een bestaande waarde tegen, dan blijft die staan en meldt het script een conflict om na te kijken. De score staat in `reviews` met bron `acsi`, op een schaal van 10.
+Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken die ACSI eenduidig vastlegt: zwembaden, verwarmd peuterbad, waterspeeltuin, glijbanen, natuurlijk zwemwater, zwemkledingregels, afstand tot de zee, landschap (kust tot 3 km van zee, bos, meer, rivier), miniclub en de taal van de animatie, speeltuinen, restaurant en winkel. Een voorziening die ACSI niet noemt, blijft onbekend. Is een waarde al bekend zonder bron en zegt ACSI hetzelfde, dan wordt ACSI de bron. Spreekt ACSI een bestaande waarde tegen, dan blijft die staan en meldt het script een conflict om na te kijken. De score staat in `reviews` met bron `acsi`, op een schaal van 10.
 
 ### Opbouw van een camping
 

@@ -84,6 +84,12 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -402,6 +408,13 @@
       "supermarket": {
         "value": "met de auto",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [],
@@ -558,6 +571,13 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer"
+        ],
         "source": "acsi"
       }
     },
@@ -726,6 +746,12 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
         "source": "acsi"
       }
     },
@@ -901,6 +927,12 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -1056,6 +1088,12 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "rivier"
+        ],
         "source": "acsi"
       }
     },
@@ -1282,7 +1320,7 @@
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       },
       "indoorPool": {
-        "value": false,
+        "value": true,
         "source": "acsi"
       },
       "outdoorPool": {
@@ -1323,6 +1361,13 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer"
+        ],
         "source": "acsi"
       }
     },
@@ -1483,6 +1528,13 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -1641,6 +1693,12 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
         "source": "acsi"
       }
     },
@@ -1812,6 +1870,12 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -1972,6 +2036,13 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "rivier"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -1979,7 +2050,7 @@
         "source": "acsi",
         "score": 8,
         "scale": 10,
-        "count": 115,
+        "count": 116,
         "checked": "2026-12-06"
       }
     ],
@@ -2114,6 +2185,12 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos"
+        ],
         "source": "acsi"
       }
     },
@@ -2270,6 +2347,12 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos"
+        ],
         "source": "acsi"
       }
     },
@@ -2433,6 +2516,13 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer",
+          "rivier"
+        ],
         "source": "acsi"
       }
     },
@@ -2608,6 +2698,12 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -2773,6 +2869,12 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -2928,6 +3030,13 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer"
+        ],
         "source": "acsi"
       }
     },
@@ -3230,6 +3339,13 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer"
+        ],
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -3390,6 +3506,12 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
         "source": "acsi"
       }
     },
@@ -3555,6 +3677,12 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
         "source": "acsi"
       }
     },
@@ -3722,6 +3850,14 @@
       },
       "supermarket": {
         "value": "op het terrein",
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer",
+          "rivier"
+        ],
         "source": "acsi"
       }
     },
