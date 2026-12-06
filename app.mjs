@@ -1,3 +1,5 @@
+import { factValue } from "./src/facets.mjs";
+
 const UNKNOWN_COUNTRY_FILTER = "__unknown__";
 const REQUIRED_POOL_FEATURES = ["heatedToddlerPool", "heatedOutdoorPools"];
 
@@ -26,25 +28,24 @@ export function filterCampings(campings, filters = {}) {
     if (country && campingCountry !== country) return false;
     if (excluded.has(campingCountry)) return false;
 
-    const distance = camping.distanceKm;
+    const distance = factValue(camping, "distanceKm");
     if (hasDistanceBounds && !Number.isFinite(distance)) return false;
     if (minDistanceKm !== null && distance < minDistanceKm) return false;
     if (maxDistanceKm !== null && distance > maxDistanceKm) return false;
 
-    return requirements.every((field) => camping[field] === true);
+    return requirements.every((key) => factValue(camping, key) === true);
   });
 }
 
 export function sortCampings(campings, sortBy = "distance", arrivalDate) {
+  const price = (camping) => camping.priceQuotes?.[arrivalDate]?.amountEUR;
   const sortOptions = {
-    distance: { field: "distanceKm", direction: 1 },
-    "price-asc": { field: "price7NightsEUR", direction: 1 },
-    "price-desc": { field: "price7NightsEUR", direction: -1 },
+    distance: { value: (camping) => factValue(camping, "distanceKm"), direction: 1 },
+    "price-asc": { value: price, direction: 1 },
+    "price-desc": { value: price, direction: -1 },
   };
   const option = sortOptions[sortBy] ?? sortOptions.distance;
-  const sortValue = option.field === "price7NightsEUR" && arrivalDate
-    ? (camping) => camping.priceQuotes?.[arrivalDate]?.amountEUR
-    : (camping) => camping[option.field];
+  const sortValue = option.value;
 
   return campings
     .map((camping, index) => ({ camping, index }))
@@ -120,35 +121,27 @@ function priceDetails(camping, arrivalDate) {
   return price;
 }
 
-function galleryPhotos(gallery) {
-  return gallery?.photos ?? gallery?.captions?.map((caption, tileIndex) => ({
-    src: gallery.src,
-    caption,
-    tileIndex,
-  })) ?? [];
-}
-
-function createPhoto({ src, caption, tileIndex }, lazy = false) {
-  const tile = document.createElement("span");
-  tile.className = "photo-tile";
+function createPhoto({ src, caption, tile }, lazy = false) {
+  const frame = document.createElement("span");
+  frame.className = "photo-tile";
 
   const image = document.createElement("img");
   image.alt = caption;
   image.decoding = "async";
   image.referrerPolicy = "no-referrer";
   if (lazy) image.loading = "lazy";
-  if (tileIndex !== undefined) {
-    tile.classList.add("photo-mosaic");
-    image.style.left = `${-(tileIndex % 3) * 100}%`;
-    image.style.top = `${-Math.floor(tileIndex / 3) * 100}%`;
+  if (tile !== undefined) {
+    frame.classList.add("photo-mosaic");
+    image.style.left = `${-(tile % 3) * 100}%`;
+    image.style.top = `${-Math.floor(tile / 3) * 100}%`;
   }
   image.addEventListener("error", () => {
-    tile.classList.add("photo-unavailable");
-    tile.textContent = "Foto tijdelijk niet beschikbaar";
+    frame.classList.add("photo-unavailable");
+    frame.textContent = "Foto tijdelijk niet beschikbaar";
   });
   image.src = src;
-  tile.append(image);
-  return tile;
+  frame.append(image);
+  return frame;
 }
 
 function createGallery(camping, photos, openPhotos) {
@@ -183,7 +176,7 @@ function initializePhotoViewer(dialog) {
   const previous = dialog.querySelector(".photo-previous");
   const next = dialog.querySelector(".photo-next");
   let photos;
-  let gallerySource;
+  let sources;
   let index;
 
   function showPhoto() {
@@ -191,7 +184,7 @@ function initializePhotoViewer(dialog) {
     image.replaceChildren(createPhoto(photo));
     caption.textContent = `${index + 1} / ${photos.length} · ${photo.caption}`;
 
-    const source = photo.source ?? gallerySource;
+    const source = sources[photo.source];
     sourceLink.hidden = !source;
     if (source) {
       sourceLink.href = source.url;
@@ -214,8 +207,8 @@ function initializePhotoViewer(dialog) {
   });
 
   return (camping, firstIndex) => {
-    photos = galleryPhotos(camping.gallery);
-    gallerySource = camping.gallery.source;
+    photos = camping.photos;
+    sources = camping.sources ?? {};
     index = firstIndex;
     title.textContent = camping.name;
     previous.hidden = next.hidden = photos.length < 2;
@@ -244,21 +237,22 @@ function createCampingCard(camping, openPhotos, arrivalDate) {
   const country = document.createElement("p");
   country.className = "card-country";
   country.textContent = formatFact(camping.country);
+  const value = (key) => factValue(camping, key);
 
   const facts = document.createElement("dl");
   facts.className = "facts-grid";
-  const distance = fact("Afstand vanaf Rijen", formatDistance(camping.distanceKm));
+  const distance = fact("Afstand vanaf Rijen", formatDistance(value("distanceKm")));
   distance.classList.add("distance-fact");
   facts.append(
     distance,
     fact("Huurprijs voor 7 nachten", priceDetails(camping, arrivalDate)),
-    fact("Zwembad", formatFact(camping.pool)),
-    fact("Glijbanen", formatFact(camping.slides)),
-    fact("Peuterwaterpark", formatFact(camping.toddlerWaterPark)),
-    fact("Peuterbad verwarmd", formatFact(camping.heatedToddlerPool)),
-    fact("Alle buitenbaden verwarmd", formatFact(camping.heatedOutdoorPools)),
-    fact("Mobile home, 3 slaapkamers", formatFact(camping.mobileHome3Bedrooms)),
-    fact("Airco bij 3 slaapkamers", formatFact(camping.airConditioning)),
+    fact("Zwembad", formatFact(value("pool"))),
+    fact("Glijbanen", formatFact(value("slides"))),
+    fact("Peuterwaterpark", formatFact(value("toddlerWaterPark"))),
+    fact("Peuterbad verwarmd", formatFact(value("heatedToddlerPool"))),
+    fact("Alle buitenbaden verwarmd", formatFact(value("heatedOutdoorPools"))),
+    fact("Mobile home, 3 slaapkamers", formatFact(value("mobileHome3Bedrooms"))),
+    fact("Airco bij 3 slaapkamers", formatFact(value("airConditioning"))),
   );
 
   const details = document.createElement("details");
@@ -273,13 +267,14 @@ function createCampingCard(camping, openPhotos, arrivalDate) {
     fact("Regio", formatFact(camping.region)),
     fact("Toelichting", formatFact(camping.notes)),
   );
-  if (camping.poolHeatingNotes) {
-    extraFacts.append(fact("Verwarming van de baden", camping.poolHeatingNotes));
+  if (value("poolHeatingNotes")) {
+    extraFacts.append(fact("Verwarming van de baden", value("poolHeatingNotes")));
   }
-  if (camping.sources?.length) {
+  const sourceList = Object.values(camping.sources ?? {});
+  if (sourceList.length) {
     const sources = document.createElement("ul");
     sources.className = "source-links";
-    for (const { label, url } of camping.sources) {
+    for (const { label, url } of sourceList) {
       const item = document.createElement("li");
       const link = document.createElement("a");
       link.href = url;
@@ -292,7 +287,7 @@ function createCampingCard(camping, openPhotos, arrivalDate) {
   details.append(extraFacts);
 
   article.append(heading, country, facts);
-  const photos = galleryPhotos(camping.gallery);
+  const photos = camping.photos ?? [];
   if (photos.length) {
     article.append(createGallery(camping, photos, openPhotos));
   }

@@ -10,6 +10,8 @@ on:
       - index.html
       - startup.js
       - styles.css
+      - src/**
+      - vendor/**
 
 permissions:
   contents: read
@@ -29,6 +31,8 @@ jobs:
         run: |
           mkdir public
           cp app.mjs campings.json index.html startup.js styles.css public/
+          cp -r src public/
+          if [ -d vendor ]; then cp -r vendor public/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

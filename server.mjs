@@ -3,18 +3,35 @@ import { createServer } from "node:http";
 import { pathToFileURL } from "node:url";
 
 const host = "127.0.0.1";
-const assets = new Map([
-  ["/index.html", "text/html"],
-  ["/styles.css", "text/css"],
-  ["/startup.js", "text/javascript"],
-  ["/app.mjs", "text/javascript"],
-  ["/campings.json", "application/json"],
-  ["/photos/groene-weide.webp", "image/webp"],
-  ["/photos/dennenpad.webp", "image/webp"],
-  ["/photos/aan-de-rivier.webp", "image/webp"],
-  ["/photos/zonnedal.webp", "image/webp"],
-  ["/photos/hoogland.webp", "image/webp"],
+const rootFiles = new Set(["/index.html", "/styles.css", "/startup.js", "/app.mjs", "/campings.json"]);
+const assetFolders = ["/src/", "/vendor/", "/photos/"];
+const contentTypes = new Map([
+  [".html", "text/html"],
+  [".css", "text/css"],
+  [".js", "text/javascript"],
+  [".mjs", "text/javascript"],
+  [".json", "application/json"],
+  [".webp", "image/webp"],
+  [".png", "image/png"],
+  [".svg", "image/svg+xml"],
 ]);
+
+// Geeft het content-type van een toegestaan bestand, of null. Alleen vaste
+// bestanden in de hoofdmap en bestanden in de assetmappen worden geserveerd;
+// verborgen bestanden en padsegmenten als ".." nooit.
+export function assetContentType(pathname) {
+  let decoded;
+  try {
+    decoded = decodeURIComponent(pathname);
+  } catch {
+    return null;
+  }
+  const segments = decoded.split("/").slice(1);
+  if (segments.some((segment) => segment === "" || segment.startsWith(".") || segment.includes("\\"))) return null;
+  if (!rootFiles.has(decoded) && !assetFolders.some((folder) => decoded.startsWith(folder))) return null;
+  const extension = decoded.slice(decoded.lastIndexOf("."));
+  return contentTypes.get(extension) ?? null;
+}
 
 export function createStaticServer() {
   return createServer(async (request, response) => {
@@ -30,16 +47,16 @@ export function createStaticServer() {
     }
 
     const asset = pathname === "/" ? "/index.html" : pathname;
-    const contentType = assets.get(asset);
+    const contentType = assetContentType(asset);
     if (!contentType) {
       response.writeHead(404).end();
       return;
     }
 
     try {
-      const contents = await readFile(new URL(`.${asset}`, import.meta.url));
+      const contents = await readFile(new URL(`.${decodeURIComponent(asset)}`, import.meta.url));
       response.writeHead(200, {
-        "Content-Type": contentType === "image/webp" ? contentType : `${contentType}; charset=utf-8`,
+        "Content-Type": contentType.startsWith("image/") && contentType !== "image/svg+xml" ? contentType : `${contentType}; charset=utf-8`,
         "Cache-Control": "no-store",
       });
       response.end(request.method === "HEAD" ? undefined : contents);

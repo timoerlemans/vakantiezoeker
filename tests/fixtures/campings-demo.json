@@ -3,95 +3,335 @@
     "id": "demo-1",
     "name": "Voorbeeldcamping Groene Weide",
     "country": "Nederland",
-    "distanceKm": 148,
-    "pool": true,
-    "slides": false,
-    "toddlerWaterPark": true,
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": 645,
     "region": "Fictieve regio Brabant",
+    "location": null,
     "notes": "Alle gegevens bij dit voorbeeld zijn verzonnen.",
-    "gallery": {
-      "src": "photos/groene-weide.webp",
-      "captions": ["Kampeerpad tussen de wilgen", "Buitenzwembad", "Peuterwaterpark", "Mobile home met terras", "Woonruimte van de mobile home", "Houten speeltoestel"]
+    "facts": {
+      "distanceKm": {
+        "value": 148
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": false
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
     },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {},
+    "photos": [
+      {
+        "src": "photos/groene-weide.webp",
+        "caption": "Kampeerpad tussen de wilgen",
+        "category": "park",
+        "tile": 0
+      },
+      {
+        "src": "photos/groene-weide.webp",
+        "caption": "Buitenzwembad",
+        "category": "zwemmen",
+        "tile": 1
+      },
+      {
+        "src": "photos/groene-weide.webp",
+        "caption": "Peuterwaterpark",
+        "category": "zwemmen",
+        "tile": 2
+      },
+      {
+        "src": "photos/groene-weide.webp",
+        "caption": "Mobile home met terras",
+        "category": "accommodatie",
+        "tile": 3
+      },
+      {
+        "src": "photos/groene-weide.webp",
+        "caption": "Woonruimte van de mobile home",
+        "category": "accommodatie",
+        "tile": 4
+      },
+      {
+        "src": "photos/groene-weide.webp",
+        "caption": "Houten speeltoestel",
+        "category": "park",
+        "tile": 5
+      }
+    ],
     "isFictional": true
   },
   {
     "id": "demo-2",
     "name": "Demo Vakantiepark Dennenpad",
     "country": "België",
-    "distanceKm": 224,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": null,
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": 790,
     "region": "Fictieve regio Ardennen",
+    "location": null,
     "notes": "Voorziening voor peuters is onbekend in deze demo.",
-    "gallery": {
-      "src": "photos/dennenpad.webp",
-      "captions": ["Aankomst door het dennenbos", "Buitenzwembad tussen de bomen", "Glijbanen bij het zwembad", "Mobile home tussen de dennen", "Eethoek van de mobile home", "Wandelpad door het bos"]
+    "facts": {
+      "distanceKm": {
+        "value": 224
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
     },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {},
+    "photos": [
+      {
+        "src": "photos/dennenpad.webp",
+        "caption": "Aankomst door het dennenbos",
+        "category": "omgeving",
+        "tile": 0
+      },
+      {
+        "src": "photos/dennenpad.webp",
+        "caption": "Buitenzwembad tussen de bomen",
+        "category": "zwemmen",
+        "tile": 1
+      },
+      {
+        "src": "photos/dennenpad.webp",
+        "caption": "Glijbanen bij het zwembad",
+        "category": "zwemmen",
+        "tile": 2
+      },
+      {
+        "src": "photos/dennenpad.webp",
+        "caption": "Mobile home tussen de dennen",
+        "category": "accommodatie",
+        "tile": 3
+      },
+      {
+        "src": "photos/dennenpad.webp",
+        "caption": "Eethoek van de mobile home",
+        "category": "accommodatie",
+        "tile": 4
+      },
+      {
+        "src": "photos/dennenpad.webp",
+        "caption": "Wandelpad door het bos",
+        "category": "omgeving",
+        "tile": 5
+      }
+    ],
     "isFictional": true
   },
   {
     "id": "demo-3",
     "name": "Voorbeeldcamping Aan de Rivier",
     "country": "Duitsland",
-    "distanceKm": 358,
-    "pool": false,
-    "slides": false,
-    "toddlerWaterPark": false,
-    "mobileHome3Bedrooms": true,
-    "airConditioning": null,
-    "price7NightsEUR": 565,
     "region": "Fictieve regio Eifel",
+    "location": null,
     "notes": "Airconditioning is onbekend in deze demo.",
-    "gallery": {
-      "src": "photos/aan-de-rivier.webp",
-      "captions": ["Kampeerweide langs de rivier", "Rivieroever", "Mobile home met veranda", "Woonruimte van de mobile home", "Wandelpad boven de rivier", "Picknickplek op de weide"]
+    "facts": {
+      "distanceKm": {
+        "value": 358
+      },
+      "pool": {
+        "value": false
+      },
+      "slides": {
+        "value": false
+      },
+      "toddlerWaterPark": {
+        "value": false
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      }
     },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {},
+    "photos": [
+      {
+        "src": "photos/aan-de-rivier.webp",
+        "caption": "Kampeerweide langs de rivier",
+        "category": "omgeving",
+        "tile": 0
+      },
+      {
+        "src": "photos/aan-de-rivier.webp",
+        "caption": "Rivieroever",
+        "category": "omgeving",
+        "tile": 1
+      },
+      {
+        "src": "photos/aan-de-rivier.webp",
+        "caption": "Mobile home met veranda",
+        "category": "accommodatie",
+        "tile": 2
+      },
+      {
+        "src": "photos/aan-de-rivier.webp",
+        "caption": "Woonruimte van de mobile home",
+        "category": "accommodatie",
+        "tile": 3
+      },
+      {
+        "src": "photos/aan-de-rivier.webp",
+        "caption": "Wandelpad boven de rivier",
+        "category": "omgeving",
+        "tile": 4
+      },
+      {
+        "src": "photos/aan-de-rivier.webp",
+        "caption": "Picknickplek op de weide",
+        "category": "park",
+        "tile": 5
+      }
+    ],
     "isFictional": true
   },
   {
     "id": "demo-4",
     "name": "Demo Camping Zonnedal",
     "country": "Frankrijk",
-    "distanceKm": 582,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": 960,
     "region": "Fictieve regio Grand Est",
+    "location": null,
     "notes": "Alle gegevens bij dit voorbeeld zijn verzonnen.",
-    "gallery": {
-      "src": "photos/zonnedal.webp",
-      "captions": ["Kampeerplaatsen tussen de heuvels", "Zwembad met glijbanen", "Peuterwaterpark met fonteintjes", "Mobile home met terras", "Eethoek van de mobile home", "Picknickplek in de schaduw"]
+    "facts": {
+      "distanceKm": {
+        "value": 582
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
     },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {},
+    "photos": [
+      {
+        "src": "photos/zonnedal.webp",
+        "caption": "Kampeerplaatsen tussen de heuvels",
+        "category": "park",
+        "tile": 0
+      },
+      {
+        "src": "photos/zonnedal.webp",
+        "caption": "Zwembad met glijbanen",
+        "category": "zwemmen",
+        "tile": 1
+      },
+      {
+        "src": "photos/zonnedal.webp",
+        "caption": "Peuterwaterpark met fonteintjes",
+        "category": "zwemmen",
+        "tile": 2
+      },
+      {
+        "src": "photos/zonnedal.webp",
+        "caption": "Mobile home met terras",
+        "category": "accommodatie",
+        "tile": 3
+      },
+      {
+        "src": "photos/zonnedal.webp",
+        "caption": "Eethoek van de mobile home",
+        "category": "accommodatie",
+        "tile": 4
+      },
+      {
+        "src": "photos/zonnedal.webp",
+        "caption": "Picknickplek in de schaduw",
+        "category": "park",
+        "tile": 5
+      }
+    ],
     "isFictional": true
   },
   {
     "id": "demo-5",
     "name": "Voorbeeldcamping Hoogland",
     "country": "Luxemburg",
-    "distanceKm": 684,
-    "pool": null,
-    "slides": null,
-    "toddlerWaterPark": false,
-    "mobileHome3Bedrooms": null,
-    "airConditioning": false,
-    "price7NightsEUR": null,
     "region": "Fictieve regio Ösling",
+    "location": null,
     "notes": "Zwembad, glijbanen, mobile home en prijs zijn onbekend in deze demo.",
-    "gallery": {
-      "src": "photos/hoogland.webp",
-      "captions": ["Uitzicht over de heuvels", "Kampeerplaatsen langs een heg", "Wandelpad door de velden", "Picknickplek met uitzicht", "Tent aan de rand van de weide", "Grindpad langs wilde bloemen"]
+    "facts": {
+      "distanceKm": {
+        "value": 684
+      },
+      "toddlerWaterPark": {
+        "value": false
+      },
+      "airConditioning": {
+        "value": false
+      }
     },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {},
+    "photos": [
+      {
+        "src": "photos/hoogland.webp",
+        "caption": "Uitzicht over de heuvels",
+        "category": "park",
+        "tile": 0
+      },
+      {
+        "src": "photos/hoogland.webp",
+        "caption": "Kampeerplaatsen langs een heg",
+        "category": "park",
+        "tile": 1
+      },
+      {
+        "src": "photos/hoogland.webp",
+        "caption": "Wandelpad door de velden",
+        "category": "park",
+        "tile": 2
+      },
+      {
+        "src": "photos/hoogland.webp",
+        "caption": "Picknickplek met uitzicht",
+        "category": "park",
+        "tile": 3
+      },
+      {
+        "src": "photos/hoogland.webp",
+        "caption": "Tent aan de rand van de weide",
+        "category": "accommodatie",
+        "tile": 4
+      },
+      {
+        "src": "photos/hoogland.webp",
+        "caption": "Grindpad langs wilde bloemen",
+        "category": "park",
+        "tile": 5
+      }
+    ],
     "isFictional": true
   }
 ]
