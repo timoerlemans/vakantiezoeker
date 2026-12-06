@@ -59,8 +59,26 @@ export function valueOf(camping, key, arrival) {
 //   wishes   per ja/nee-kenmerk een gewicht van 1 tot MAX_WISH_WEIGHT
 //   sort     sleutel uit SORTS
 //   arrival  aankomstdatum voor de prijs
+//   view     weergave uit VIEWS
+//   compare  ids van maximaal vier campings om te vergelijken
+//   savedOnly  alleen campings op de eigen bewaarlijst
+export const VIEWS = [
+  { key: "kaartjes", label: "Kaartjes" },
+  { key: "tabel", label: "Tabel" },
+  { key: "kaart", label: "Kaart" },
+];
+
 export function createState() {
-  return { q: "", filters: {}, wishes: {}, sort: SORTS[0].key, arrival: ARRIVAL_DATES[0].value };
+  return {
+    q: "",
+    filters: {},
+    wishes: {},
+    sort: SORTS[0].key,
+    arrival: ARRIVAL_DATES[0].value,
+    view: VIEWS[0].key,
+    compare: [],
+    savedOnly: false,
+  };
 }
 
 export function defaultState() {

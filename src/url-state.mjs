@@ -10,17 +10,20 @@
 //   &onbekend=distanceKm,pool   ook campings zonder bekende waarde
 //   &wens=lazyRiver:2,slides    wensen met gewicht (1 als het ontbreekt)
 //   &sort=price-asc  &aankomst=2027-08-23
+//   &weergave=kaart  &vergelijk=id-a,id-b  &bewaard=ja
 
+import { MAX_COMPARE } from "./compare.mjs";
 import {
   ARRIVAL_DATES,
   MAX_WISH_WEIGHT,
   SORTS,
+  VIEWS,
   defaultState,
   filterFacet,
   isActive,
 } from "./search.mjs";
 
-const RESERVED = new Set(["q", "onbekend", "wens", "sort", "aankomst"]);
+const RESERVED = new Set(["q", "onbekend", "wens", "sort", "aankomst", "weergave", "vergelijk", "bewaard"]);
 
 function formatNumber(value) {
   return Number.isFinite(value) ? String(value) : "";
@@ -64,6 +67,9 @@ export function encodeState(state) {
 
   if (state.sort !== defaults.sort) params.set("sort", state.sort);
   if (state.arrival !== defaults.arrival) params.set("aankomst", state.arrival);
+  if (state.view && state.view !== defaults.view) params.set("weergave", state.view);
+  if (state.compare?.length) params.set("vergelijk", state.compare.join(","));
+  if (state.savedOnly) params.set("bewaard", "ja");
   return params.toString();
 }
 
@@ -114,5 +120,10 @@ export function decodeState(search) {
   if (SORTS.some(({ key }) => key === sort)) state.sort = sort;
   const arrival = params.get("aankomst");
   if (ARRIVAL_DATES.some(({ value }) => value === arrival)) state.arrival = arrival;
+  const view = params.get("weergave");
+  if (VIEWS.some(({ key }) => key === view)) state.view = view;
+  const compare = (params.get("vergelijk") ?? "").split(",").filter((id) => /^[a-z0-9-]+$/.test(id));
+  state.compare = [...new Set(compare)].slice(0, MAX_COMPARE);
+  state.savedOnly = params.get("bewaard") === "ja";
   return state;
 }

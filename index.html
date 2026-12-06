@@ -63,13 +63,55 @@
               </div>
             </div>
 
+            <div class="view-bar">
+              <div id="view-switch" class="view-switch" role="group" aria-label="Weergave"></div>
+              <label class="check-row saved-only">
+                <input id="saved-only" type="checkbox">
+                <span>Alleen bewaard <span id="saved-count" class="option-count">(0)</span></span>
+              </label>
+            </div>
+
             <div id="active-filters" class="active-filters" aria-label="Actieve filters" hidden></div>
 
             <p class="price-context">Huurprijzen voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. Gecontroleerd op 6 december 2026. Administratiekosten en toeristenbelasting kunnen erbij komen.</p>
 
             <div id="camping-list" class="camping-list"></div>
+            <div id="camping-table" hidden></div>
+            <div id="camping-map" class="camping-map" role="region" aria-label="Kaart met de gevonden campings" hidden></div>
+            <p id="map-note" class="map-note muted" hidden>Een gekleurde stip is een camping, de witte stip is Rijen. Goud betekent bewaard. Campings zonder locatie staan niet op de kaart.</p>
           </section>
         </div>
+
+        <aside id="compare-bar" class="compare-bar" aria-label="Vergelijken" hidden>
+          <div class="compare-bar-inner page-width">
+            <ul class="compare-names"></ul>
+            <button type="button" class="compare-open primary-button">Vergelijk</button>
+            <button type="button" class="compare-clear text-button">Wis</button>
+          </div>
+        </aside>
+
+        <dialog id="compare-dialog" class="wide-dialog" aria-labelledby="compare-title">
+          <div class="dialog-header">
+            <h2 id="compare-title">Vergelijken</h2>
+            <label class="check-row"><input id="compare-differences" type="checkbox"> <span>Alleen verschillen</span></label>
+            <form method="dialog"><button>Sluiten</button></form>
+          </div>
+          <div class="dialog-body table-scroll" tabindex="0">
+            <table class="compare-table"></table>
+          </div>
+        </dialog>
+
+        <dialog id="camping-detail" class="wide-dialog" aria-labelledby="camping-detail-title">
+          <div class="dialog-header">
+            <div>
+              <h2 id="camping-detail-title"></h2>
+              <p class="detail-subtitle muted"></p>
+            </div>
+            <div class="detail-actions"></div>
+            <form method="dialog"><button>Sluiten</button></form>
+          </div>
+          <div class="dialog-body detail-body"></div>
+        </dialog>
 
         <dialog id="photo-viewer" class="photo-viewer" aria-labelledby="photo-viewer-title">
           <div class="photo-viewer-header">
