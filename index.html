@@ -11,7 +11,7 @@
   <body>
     <header class="site-header">
       <div class="page-width header-inner">
-        <p class="trip-date">Week 34 · 2027</p>
+        <p class="trip-date">Augustus 2027</p>
         <h1>Vakantiezoeker</h1>
         <p class="intro">Vergelijk campings voor zeven nachten met vertrek vanuit Rijen.</p>
       </div>
@@ -84,15 +84,26 @@
                 <h2 id="results-title">Campings</h2>
                 <p id="result-count" class="result-count" aria-live="polite">Laden…</p>
               </div>
-              <div class="sort-control">
-                <label for="sort-order">Sorteren op</label>
-                <select id="sort-order" name="sort-order">
-                  <option value="distance">Afstand · kortste eerst</option>
-                  <option value="price-asc">Prijs · laagste eerst</option>
-                  <option value="price-desc">Prijs · hoogste eerst</option>
-                </select>
+              <div class="results-controls">
+                <div class="sort-control">
+                  <label for="price-arrival">Periode voor de prijs</label>
+                  <select id="price-arrival">
+                    <option value="2027-08-21">Za 21–28 aug</option>
+                    <option value="2027-08-23">Ma 23–30 aug</option>
+                  </select>
+                </div>
+                <div class="sort-control">
+                  <label for="sort-order">Sorteren op</label>
+                  <select id="sort-order" name="sort-order">
+                    <option value="distance">Kortste afstand</option>
+                    <option value="price-asc">Laagste prijs</option>
+                    <option value="price-desc">Hoogste prijs</option>
+                  </select>
+                </div>
               </div>
             </div>
+
+            <p class="price-context">Huurprijzen voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. Gecontroleerd op 6 december 2026. Administratiekosten en toeristenbelasting kunnen erbij komen.</p>
 
             <div id="camping-list" class="camping-list"></div>
           </section>
@@ -117,7 +128,7 @@
     </main>
 
     <footer class="page-width site-footer">
-      <p>Afstanden zijn afgeronde autoroutes. Prijzen en beschikbaarheid voor week 34 zijn nog niet bevestigd.</p>
+      <p>Afstanden zijn afgeronde autoroutes.</p>
     </footer>
   </body>
 </html>

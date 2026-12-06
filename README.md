@@ -34,7 +34,9 @@ De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informat
 
 De resultaten bevatten alleen campings waarvan is bevestigd dat ze een verwarmd peuterbad hebben en alle buitenbaden verwarmen. Een onverwarmd buitenpeuterbad valt ook onder deze eis. Natuurlijke zwemvijvers en sproeiplekken zonder bad vallen buiten deze controle. De kaarten vermelden de bron en, waar beschikbaar, het gepubliceerde verwarmingsseizoen.
 
-De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/). Onbevestigde gegevens hebben de waarde `null` en verschijnen als **Onbekend**. Prijzen voor zeven nachten en beschikbaarheid in week 34 zijn nog niet bevestigd.
+De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/). Onbevestigde gegevens hebben de waarde `null` en verschijnen als **Onbekend**.
+
+De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
 

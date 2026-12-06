@@ -33,19 +33,22 @@ export function filterCampings(campings, filters = {}) {
   });
 }
 
-export function sortCampings(campings, sortBy = "distance") {
+export function sortCampings(campings, sortBy = "distance", arrivalDate) {
   const sortOptions = {
     distance: { field: "distanceKm", direction: 1 },
     "price-asc": { field: "price7NightsEUR", direction: 1 },
     "price-desc": { field: "price7NightsEUR", direction: -1 },
   };
   const option = sortOptions[sortBy] ?? sortOptions.distance;
+  const sortValue = option.field === "price7NightsEUR" && arrivalDate
+    ? (camping) => camping.priceQuotes?.[arrivalDate]?.amountEUR
+    : (camping) => camping[option.field];
 
   return campings
     .map((camping, index) => ({ camping, index }))
     .sort((left, right) => {
-      const leftValue = left.camping[option.field];
-      const rightValue = right.camping[option.field];
+      const leftValue = sortValue(left.camping);
+      const rightValue = sortValue(right.camping);
       const leftKnown = typeof leftValue === "number" && Number.isFinite(leftValue);
       const rightKnown = typeof rightValue === "number" && Number.isFinite(rightValue);
 
@@ -82,8 +85,37 @@ function formatPrice(price) {
   return new Intl.NumberFormat("nl-NL", {
     style: "currency",
     currency: "EUR",
-    maximumFractionDigits: 0,
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 2,
   }).format(price);
+}
+
+function priceDetails(camping, arrivalDate) {
+  const quote = camping.priceQuotes?.[arrivalDate];
+  const price = document.createDocumentFragment();
+  const detail = document.createElement("span");
+  detail.className = "price-detail";
+
+  if (quote) {
+    const source = document.createElement("a");
+    source.href = quote.sourceUrl;
+    source.textContent = formatPrice(quote.amountEUR);
+    source.setAttribute("aria-label", `${source.textContent}, prijsbron voor ${camping.name}`);
+    price.append(source);
+  } else {
+    price.append("Geen tarief gevonden");
+  }
+  if (camping.bookingUrl) {
+    const booking = document.createElement("a");
+    booking.href = camping.bookingUrl;
+    booking.textContent = quote?.accommodation ?? "Bekijk aanbieder";
+    booking.setAttribute("aria-label", `Bekijk ${quote?.accommodation ?? "tarieven"} bij ${camping.name}`);
+    detail.append(booking);
+  } else if (quote) {
+    detail.textContent = quote.accommodation;
+  }
+  if (detail.hasChildNodes()) price.append(detail);
+  return price;
 }
 
 function galleryPhotos(gallery) {
@@ -190,7 +222,7 @@ function initializePhotoViewer(dialog) {
   };
 }
 
-function createCampingCard(camping, openPhotos) {
+function createCampingCard(camping, openPhotos, arrivalDate) {
   const article = document.createElement("article");
   article.className = "camping-card";
 
@@ -217,7 +249,7 @@ function createCampingCard(camping, openPhotos) {
   distance.classList.add("distance-fact");
   facts.append(
     distance,
-    fact("Prijs voor 7 nachten", formatPrice(camping.price7NightsEUR)),
+    fact("Huurprijs voor 7 nachten", priceDetails(camping, arrivalDate)),
     fact("Zwembad", formatFact(camping.pool)),
     fact("Glijbanen", formatFact(camping.slides)),
     fact("Peuterwaterpark", formatFact(camping.toddlerWaterPark)),
@@ -296,6 +328,7 @@ async function initialize() {
   const form = document.querySelector("#filters");
   const countrySelect = form.elements.country;
   const sortSelect = document.querySelector("#sort-order");
+  const arrivalSelect = document.querySelector("#price-arrival");
   const list = document.querySelector("#camping-list");
   const resultCount = document.querySelector("#result-count");
   const status = document.querySelector("#page-status");
@@ -310,12 +343,14 @@ async function initialize() {
 
     const render = () => {
       const filtered = filterCampings(campings, readFilters(form));
-      const ordered = sortCampings(filtered, sortSelect.value);
-      const cards = ordered.map((camping) => createCampingCard(camping, openPhotos));
+      const arrivalDate = arrivalSelect.value;
+      const ordered = sortCampings(filtered, sortSelect.value, arrivalDate);
+      const cards = ordered.map((camping) => createCampingCard(camping, openPhotos, arrivalDate));
 
       list.replaceChildren(...cards);
       const count = ordered.length;
-      resultCount.textContent = `${count} ${count === 1 ? "camping" : "campings"}`;
+      const pricedCount = ordered.filter((camping) => camping.priceQuotes?.[arrivalDate]).length;
+      resultCount.textContent = `${count} ${count === 1 ? "camping" : "campings"} · ${pricedCount} met prijs`;
 
       if (count === 0) {
         const empty = document.createElement("p");
@@ -330,6 +365,7 @@ async function initialize() {
     form.addEventListener("change", render);
     form.addEventListener("reset", () => requestAnimationFrame(render));
     sortSelect.addEventListener("change", render);
+    arrivalSelect.addEventListener("change", render);
     document.querySelector("#reset-filters").addEventListener("click", () => {
       form.reset();
     });
