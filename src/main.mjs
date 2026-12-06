@@ -62,6 +62,49 @@ function emptyState(campings, state, change) {
   return wrapper;
 }
 
+const TYPING_DELAY_MS = 200;
+const BEHIND_DRAWER = ".skip-link, .site-header, .search-notice, .search-context, .results, #compare-bar";
+
+// Op smalle schermen is het filterpaneel een uitschuifpaneel. De knop onderin
+// toont hoeveel resultaten de huidige filters geven en sluit het paneel.
+function createFilterDrawer() {
+  const openButton = document.querySelector("#open-filters");
+  const closeButton = document.querySelector("#close-filters");
+  const closeX = document.querySelector("#close-filters-x");
+  const panel = document.querySelector("#filter-panel");
+  const isOpen = () => document.body.classList.contains("filters-open");
+  const setOpen = (open) => {
+    document.body.classList.toggle("filters-open", open);
+    // Alles achter het paneel is onbereikbaar zolang het open is, zodat Tab
+    // en de schermlezer in het paneel blijven.
+    for (const outside of document.querySelectorAll(BEHIND_DRAWER)) outside.inert = open;
+    openButton.setAttribute("aria-expanded", String(open));
+    // Het paneel is pas na de stijlwijziging zichtbaar en dus focusbaar.
+    if (open) requestAnimationFrame(() => panel.querySelector("#filter-title + button, input, select")?.focus());
+    else openButton.focus();
+  };
+  openButton.addEventListener("click", () => setOpen(true));
+  closeButton.addEventListener("click", () => setOpen(false));
+  closeX.addEventListener("click", () => setOpen(false));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && isOpen() && !document.querySelector("dialog[open]")) setOpen(false);
+  });
+  // Een klik op de verduisterde achtergrond sluit het paneel.
+  document.addEventListener("click", (event) => {
+    if (isOpen() && !panel.contains(event.target) && !openButton.contains(event.target)) setOpen(false);
+  });
+  // Wordt het venster breed, dan is het paneel weer gewoon zichtbaar.
+  window.matchMedia("(min-width: 761px)").addEventListener("change", (query) => {
+    if (query.matches && isOpen()) setOpen(false);
+  });
+  return {
+    update(resultCount, filterCount) {
+      closeButton.textContent = `Toon ${plural(resultCount, "resultaat", "resultaten")}`;
+      openButton.textContent = filterCount ? `Filters (${filterCount})` : "Filters";
+    },
+  };
+}
+
 async function initialize() {
   const $ = (selector) => document.querySelector(selector);
   const form = $("#filters");
@@ -112,6 +155,15 @@ async function initialize() {
   // huidige geschiedenisstap; een klik maakt een nieuwe, zodat de terugknop
   // de vorige zoekopdracht teruggeeft. Met een open detailweergave vervangt
   // elke wijziging de stap, zodat 'terug' de detailweergave sluit.
+  // Typen (replace) tekent pas na een korte pauze opnieuw, zodat de
+  // teltallen en resultaten niet bij elke toetsaanslag opnieuw worden berekend
+  // en de schermlezer niet elke tussenstand voorleest.
+  let pendingRender = null;
+  const scheduleRender = (delay) => {
+    clearTimeout(pendingRender);
+    pendingRender = delay ? setTimeout(render, delay) : null;
+    if (!delay) render();
+  };
   const change = (mutate, { replace = false } = {}) => {
     const draft = structuredClone(state);
     mutate(draft);
@@ -120,7 +172,7 @@ async function initialize() {
     state = draft;
     const url = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
     window.history[replace || detail.campingId ? "replaceState" : "pushState"](null, "", url);
-    render();
+    scheduleRender(replace ? TYPING_DELAY_MS : 0);
   };
 
   const context = () => ({
@@ -132,6 +184,7 @@ async function initialize() {
   });
 
   const panel = createFilterPanel(form, campings, state, change);
+  const drawer = createFilterDrawer();
   let resultsMap;
 
   async function showMap(results, currentContext) {
@@ -188,6 +241,7 @@ async function initialize() {
     const priced = results.filter((camping) => camping.priceQuotes?.[state.arrival]).length;
     const reviewed = results.filter((camping) => factValue(camping, "reviewScore") !== null).length;
     resultCount.textContent = `${plural(results.length, "camping", "campings")} van ${campings.length} · ${priced} met prijs · ${reviewed} met reviews`;
+    drawer.update(results.length, activeFilters(state).length);
   }
 
   // Detailweergave via #camping/<id>. Komt de gebruiker er via een link op de
