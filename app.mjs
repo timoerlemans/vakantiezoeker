@@ -1,4 +1,5 @@
 const UNKNOWN_COUNTRY_FILTER = "__unknown__";
+const REQUIRED_POOL_FEATURES = ["heatedToddlerPool", "heatedOutdoorPools"];
 
 export function formatFact(value) {
   if (value === null || value === undefined) return "Onbekend";
@@ -220,6 +221,8 @@ function createCampingCard(camping, openPhotos) {
     fact("Zwembad", formatFact(camping.pool)),
     fact("Glijbanen", formatFact(camping.slides)),
     fact("Peuterwaterpark", formatFact(camping.toddlerWaterPark)),
+    fact("Peuterbad verwarmd", formatFact(camping.heatedToddlerPool)),
+    fact("Alle buitenbaden verwarmd", formatFact(camping.heatedOutdoorPools)),
     fact("Mobile home, 3 slaapkamers", formatFact(camping.mobileHome3Bedrooms)),
     fact("Airco bij 3 slaapkamers", formatFact(camping.airConditioning)),
   );
@@ -236,6 +239,9 @@ function createCampingCard(camping, openPhotos) {
     fact("Regio", formatFact(camping.region)),
     fact("Toelichting", formatFact(camping.notes)),
   );
+  if (camping.poolHeatingNotes) {
+    extraFacts.append(fact("Verwarming van de baden", camping.poolHeatingNotes));
+  }
   if (camping.sources?.length) {
     const sources = document.createElement("ul");
     sources.className = "source-links";
@@ -298,7 +304,8 @@ async function initialize() {
   try {
     const response = await fetch("./campings.json");
     if (!response.ok) throw new Error(`Laden mislukt (${response.status})`);
-    const campings = await response.json();
+    const catalogue = await response.json();
+    const campings = filterCampings(catalogue, { requiredFeatures: REQUIRED_POOL_FEATURES });
     populateCountries(countrySelect, campings);
 
     const render = () => {
@@ -313,7 +320,9 @@ async function initialize() {
       if (count === 0) {
         const empty = document.createElement("p");
         empty.className = "empty-state";
-        empty.textContent = "Geen campings voldoen aan deze filters.";
+        empty.textContent = campings.length
+          ? "Geen campings voldoen aan deze filters."
+          : "Voor geen van de campings is bevestigd dat het peuterbad en alle buitenbaden verwarmd zijn.";
         list.append(empty);
       }
     };

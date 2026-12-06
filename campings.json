@@ -8,6 +8,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -68,6 +71,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
@@ -120,6 +126,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -180,6 +189,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": false,
+    "poolHeatingNotes": "De Schatberg beschrijft het peuterbad binnen als warm en het buitenzwembad als onverwarmd.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -200,6 +212,14 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.383244%2C5.976197"
+      },
+      {
+        "label": "De Schatberg: warm peuterbad",
+        "url": "https://www.schatberg.nl/zwemmen"
+      },
+      {
+        "label": "De Schatberg: buitenzwembad onverwarmd",
+        "url": "https://www.schatberg.nl/kindercamping-met-binnenzwembad"
       }
     ],
     "gallery": {
@@ -244,6 +264,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het kinderbad binnen en het buitengolfslagbad zijn verwarmd. De regionale VVV noemt voor het buitenbad medio mei tot begin september.",
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
@@ -264,6 +287,14 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.274693%2C5.931329"
+      },
+      {
+        "label": "Kids Vakantiegids: verwarmd kinderbad en buitengolfslagbad",
+        "url": "https://www.kidsvakantiegids.nl/recreatiepark-de-leistert/zwembad"
+      },
+      {
+        "label": "VVV Hart van Limburg: seizoen buitengolfslagbad",
+        "url": "https://roggel-leistert.vvvmiddenlimburg.nl/nl/locatie/recreatiepark-de-leistert"
       }
     ],
     "gallery": {
@@ -312,6 +343,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -360,6 +394,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": false,
+    "poolHeatingNotes": "Capfun vermeldt een verwarmd buitenpeuterbad én een tweede, onverwarmd buitenpeuterbad.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -420,6 +457,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenpeuterbad is verwarmd vanaf Hemelvaart. De drie buitenzwembaden zijn verwarmd van Hemelvaart tot 13 september.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -484,6 +524,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": null,
+    "heatedOutdoorPools": null,
+    "poolHeatingNotes": "Capfun bevestigt dat minimaal één buitenzwembad verwarmd is. Verwarming van het peuterbad en de overige buitenbaden is niet bevestigd.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -544,6 +587,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenzwembad en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -604,6 +650,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": null,
+    "heatedOutdoorPools": null,
+    "poolHeatingNotes": "De aanbieder noemt een verwarmd zwembad met schuifdak, een apart peuterbad en een spraypark. Verwarming van het aparte peuterbad is niet bevestigd.",
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
@@ -624,6 +673,10 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.391956%2C7.049141"
+      },
+      {
+        "label": "Papillon Country Resort: zwembad en peuterbad",
+        "url": "https://www.papilloncountryresort.com/nl/Zwembad-met-glijbaan/"
       }
     ],
     "gallery": {
@@ -668,6 +721,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -716,6 +772,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "TUI vermeldt twee verwarmde buitenbaden en een verwarmd buitenkinderbad. De opening van de buitenbaden hangt af van het weer.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -732,6 +791,10 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.096668%2C5.285717"
+      },
+      {
+        "label": "TUI: verwarming van twee buitenbaden en buitenkinderbad",
+        "url": "https://www.tui.nl/sandaya-parc-la-clusure-50978109/"
       }
     ],
     "gallery": {
@@ -768,6 +831,9 @@
     "pool": true,
     "slides": null,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "BestCamp vermeldt verwarmde buitenzwembaden van 25 °C. De regionale campinggids bevestigt dat ook het aparte peuterbad verwarmd is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
@@ -788,6 +854,14 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.838238%2C5.251751"
+      },
+      {
+        "label": "BestCamp: verwarmde buitenzwembaden",
+        "url": "https://www.bestcamp.nl/campings/ardennen_camping_bertrix"
+      },
+      {
+        "label": "Belgische Ardennen: verwarmd peuterbad",
+        "url": "https://belgischeardennen.nl/camping/ardennen-camping-bertrix/"
       }
     ],
     "gallery": {
@@ -824,6 +898,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": null,
+    "heatedOutdoorPools": false,
+    "poolHeatingNotes": "De uitbater noemt het overdekte bad verwarmd. Homair vermeldt het buitenbad als onverwarmd.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -844,6 +921,10 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.785015%2C6.210217"
+      },
+      {
+        "label": "Homair: buitenbad onverwarmd",
+        "url": "https://www.homair.com/camping/hu-birkelt-village"
       }
     ],
     "gallery": {
@@ -888,6 +969,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het peuterbad hoort bij het verwarmde overdekte waterpark. Het buitenzwembad wordt alleen in juli en augustus verwarmd.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -912,6 +996,14 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.41114%2C3.11548"
+      },
+      {
+        "label": "La Croix du Vieux Pont: verwarmd waterpark en zomerverwarming buitenbad",
+        "url": "https://www.la-croix-du-vieux-pont.com/en/swimming-pool-and-beach-area/"
+      },
+      {
+        "label": "Marvilla Parks: peuterbad in het verwarmde binnenwaterpark",
+        "url": "https://www.marvilla-parks.com/en/campsite/la-croix-du-vieux-pont"
       }
     ],
     "gallery": {
@@ -956,6 +1048,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Twee buitenzwembaden en het buitenpeuterbad zijn verwarmd. Ook het overdekte peuterbad is verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -1012,6 +1107,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -1072,6 +1170,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -1132,6 +1233,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "De camping vermeldt voor alle baden 24 tot 28 °C en noemt 15 maart tot 20 september als openingsperiode van het waterpark in 2027.",
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
@@ -1156,6 +1260,10 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.900277777777774%2C1.0744444444444445"
+      },
+      {
+        "label": "Flower Campings: peuterbad in het verwarmde buitenbad",
+        "url": "https://www.flowercampings.com/camping-haute-normandie/camping-vitamin"
       }
     ],
     "gallery": {
@@ -1192,6 +1300,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": null,
+    "heatedOutdoorPools": null,
+    "poolHeatingNotes": "De camping toont een overdekt zwemparadijs en een zwemmeer. Een verwarmd peuterbad en verwarmde buitenbaden zijn niet afzonderlijk bevestigd.",
     "mobileHome3Bedrooms": null,
     "airConditioning": null,
     "price7NightsEUR": null,
@@ -1212,6 +1323,10 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.93191667%2C9.96506667"
+      },
+      {
+        "label": "Südsee-Camp: zwembad en zwemmeer",
+        "url": "https://www.suedsee-camp.de/freizeit-gastro/schwimmbad-see/"
       }
     ],
     "gallery": {
@@ -1260,6 +1375,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": null,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "De camping bevestigt het verwarmde buitenzwembad. De huidige campingpagina bevestigt niet afzonderlijk dat het ondiepe peuterbad verwarmd wordt.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -1280,6 +1398,10 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.168902122424065%2C6.880018185269628"
+      },
+      {
+        "label": "Domaine des Bans: verwarmd buitenbad en overdekt peuterbad",
+        "url": "https://www.domaine-des-bans.fr/quelles-animations-au-camping-le-domaine-des-bans/"
       }
     ],
     "gallery": {
@@ -1324,6 +1446,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": null,
+    "heatedOutdoorPools": false,
+    "poolHeatingNotes": "Sandaya vermeldt verwarming voor het overdekte zwembad. Campings.com en E.Leclerc vermelden dat het buitenbad onverwarmd is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -1344,6 +1469,10 @@
       {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.325806%2C-0.390444"
+      },
+      {
+        "label": "E.Leclerc: buitenbad onverwarmd",
+        "url": "https://www.voyages.leclerc/product/987511?c.desti=FR.NOD.SAM"
       }
     ],
     "gallery": {
@@ -1388,6 +1517,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": null,
+    "heatedOutdoorPools": null,
+    "poolHeatingNotes": "Sandaya noemt een verwarmd buitenzwembad en een peuterbad. Verwarming van het peuterbad en van alle buitenbaden is niet afzonderlijk bevestigd.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
@@ -1444,6 +1576,9 @@
     "pool": true,
     "slides": true,
     "toddlerWaterPark": true,
+    "heatedToddlerPool": true,
+    "heatedOutdoorPools": true,
+    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,

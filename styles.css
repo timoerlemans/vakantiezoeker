@@ -172,6 +172,12 @@ h1 {
   margin-bottom: 16px;
 }
 
+.filter-requirement {
+  margin: 0 0 16px;
+  color: var(--secondary);
+  font-size: 0.875rem;
+}
+
 .filter-heading h2,
 .results-heading h2 {
   margin-bottom: 0;

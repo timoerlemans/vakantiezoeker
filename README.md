@@ -32,6 +32,8 @@ Als er nog een server draait met het oude startcommando, stop die dan eerst met 
 
 De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informatie** de bronpagina’s voor de voorzieningen en accommodaties. Een apart peuterbad of een waterspeelplek voor jonge kinderen telt mee als peuterwaterpark. Airconditioning staat op **Ja** als er een stacaravan is met zowel drie aparte slaapkamers als airco.
 
+De resultaten bevatten alleen campings waarvan is bevestigd dat ze een verwarmd peuterbad hebben en alle buitenbaden verwarmen. Een onverwarmd buitenpeuterbad valt ook onder deze eis. Natuurlijke zwemvijvers en sproeiplekken zonder bad vallen buiten deze controle. De kaarten vermelden de bron en, waar beschikbaar, het gepubliceerde verwarmingsseizoen.
+
 De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/). Onbevestigde gegevens hebben de waarde `null` en verschijnen als **Onbekend**. Prijzen voor zeven nachten en beschikbaarheid in week 34 zijn nog niet bevestigd.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
