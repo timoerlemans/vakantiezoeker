@@ -359,6 +359,8 @@ test("the Node server serves the page and assets without exposing hidden files",
     assert.equal((await fetch(`${baseUrl}/.env`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/src/.env`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/src/%2e%2e/.env`)).status, 404);
+    assert.equal((await fetch(`${baseUrl}/src/%252e%252e/server.mjs`)).status, 404);
+    assert.equal((await fetch(`${baseUrl}/src/%252e%252e/%252e%252e/etc/passwd.json`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/scripts/check-catalogue.mjs`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/README.md`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/`, { method: "POST" })).status, 405);
