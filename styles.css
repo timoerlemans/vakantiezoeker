@@ -262,7 +262,8 @@ fieldset legend {
 }
 
 .results-heading {
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 12px 20px;
   align-items: end;
   margin: 0 0 12px;
 }
@@ -276,8 +277,34 @@ fieldset legend {
 
 .sort-control {
   display: grid;
-  flex: 0 1 268px;
+  min-width: 0;
   gap: 4px;
+}
+
+.results-controls {
+  display: grid;
+  flex: 0 1 436px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 8px;
+}
+
+.price-context {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.price-detail {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+.facts-grid a {
+  color: var(--green);
+  text-underline-offset: 0.16em;
 }
 
 .camping-list {
@@ -568,15 +595,17 @@ fieldset legend {
     gap: 12px;
   }
 
-  .sort-control {
-    width: 100%;
-  }
-
   .camping-card {
     padding: 16px;
   }
 
   .extra-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 360px) {
+  .results-controls {
     grid-template-columns: minmax(0, 1fr);
   }
 }

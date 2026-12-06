@@ -14,6 +14,19 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-nederland-brabant-wondermolen-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 723,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=wondermolen&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7378&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      },
+      "2027-08-23": {
+        "amountEUR": 647,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=wondermolen&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7378&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Verwarmd binnenbad, meerdere waterglijbanen, een apart peuterbad en een grote binnenspeeltuin. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -75,9 +88,22 @@
     "heatedOutdoorPools": true,
     "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
     "mobileHome3Bedrooms": true,
-    "airConditioning": null,
+    "airConditioning": true,
     "price7NightsEUR": null,
-    "notes": "Verwarmd binnenbad, meerdere glijbanen en een speels buitenpeuterbad voor kinderen jonger dan drie. Resort Top TV heeft drie slaapkamers. Capfun bevestigt airco bij het Chalet TV voor zes personen.",
+    "bookingUrl": "https://www.capfun.nl/camping-nederland-brabant-ponderosa-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 602,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ponderosa&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7548&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      },
+      "2027-08-23": {
+        "amountEUR": 538,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ponderosa&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7548&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
+    "notes": "Verwarmd binnenbad, meerdere glijbanen en een speels buitenpeuterbad voor kinderen jonger dan drie. Volgens de prijstabel heeft de Resort Top Presta voor zes personen drie slaapkamers en airco.",
     "sources": [
       {
         "label": "Capfun · waterpark",
@@ -132,6 +158,19 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-nederland-brabant-rakelbos-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 616,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=rakelbos&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7174&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      },
+      "2027-08-23": {
+        "amountEUR": 552,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=rakelbos&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7174&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Overdekt zwembad, waterglijbanen en een overdekt peuterbad met speelzone. Er is een recreatievijver met zandstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -270,6 +309,7 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.leistert.nl/boeken-2027",
     "notes": "Subtropisch binnenbad met glijbanen en een kinderbad. Buiten zijn er een waterspeeltuin en een dagstrand bij de roeivijver. Allcamps vermeldt stacaravans met drie slaapkamers.",
     "sources": [
       {
@@ -349,6 +389,14 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-pays_bas--de_pekelinge-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-23": {
+        "amountEUR": 696,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_pekelinge&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7403&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Verwarmd zwembad met schuifdak, een lange glijbaan, twee waterspeeltuinen en een peuterbad. Het strand ligt op ongeveer 3 km. De Raoul-stacaravan voor zes personen heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -463,6 +511,14 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-belgique-ardennes-hirondelle-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1253,
+        "accommodation": "Raoul Tip Top Presta 6 Pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=hirondelle&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=4079&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Verwarmd binnenbad en een uitgebreid waterpark. Het speelse peuterbad is bedoeld voor kinderen jonger dan drie. De Patau-Splatch heeft kleine glijbanen en waterstralen voor 2–6 jaar. De Resort Top Presta heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -593,6 +649,19 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-nederland-overijssel-de_belten-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 631,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_belten&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=8035&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      },
+      "2027-08-23": {
+        "amountEUR": 563,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_belten&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=8035&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Verwarmd binnenbad met junglethema, waterglijbanen en peuterbaden. Aan de recreatieplas ligt een speelstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -727,6 +796,19 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-pays_bas--fruithof-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 684,
+        "accommodation": "Resort Tip Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fruithof&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7175&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      },
+      "2027-08-23": {
+        "amountEUR": 612,
+        "accommodation": "Resort Tip Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fruithof&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7175&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Overdekt zwembad met peuterwaterspeeltuin, meerdere glijbanen en een zwemvijver met zandstrand. De stacaravan Resort Tip Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -778,6 +860,7 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.sandaya.nl/onze-campings/parc-la-clusure/huuraccommodaties",
     "notes": "Verwarmd overdekt zwembad, glijbanen en een waterspeeltuin in het familiegedeelte. Het park ligt aan de Lomme. ANWB vermeldt de Cocoon Premium-stacaravan met drie slaapkamers en airco.",
     "sources": [
       {
@@ -837,6 +920,7 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.vacanceselect.com/nl/camping/belgie/ardennen/ardennen-bertrix",
     "notes": "Verwarmde buitenbaden, een apart peuterbad en een speelbos. Er zijn stacaravans met drie slaapkamers. Een waterglijbaan en airco zijn nog niet bevestigd.",
     "sources": [
       {
@@ -975,6 +1059,7 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont#prijzen",
     "notes": "Verwarmde binnenbaden, grote glijbanen, een peuterbad met kleine glijbanen en een lagune met zandstrand. Roan biedt op deze Homair-camping de Premium Lounge-stacaravan met drie slaapkamers en airco.",
     "sources": [
       {
@@ -1054,6 +1139,14 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-france-picardie-dune_fleurie-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1169,
+        "accommodation": "Resort Tip Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=dune_fleurie&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=1595&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Twee binnenbaden, grote glijbanen en een speelpeuterbad. De waterspeelzone met kleine glijbanen is gericht op 3–6 jaar. Het strand ligt op ongeveer 3 km. De Resort Tip Top Presta heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -1113,6 +1206,14 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-la_mirabelle-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1106,
+        "accommodation": "Jasmijn Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=la_mirabelle&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=6593&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Binnen- en buitenzwembad, glijbanen en een overdekt speelpeuterbad. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
     "sources": [
       {
@@ -1176,6 +1277,14 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/camping-frankrijk-ile_de_france-fredland-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 938,
+        "accommodation": "Resort Top Presta 6 Pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fredland&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=734&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Verwarmde binnen- en buitenbaden, een overdekt peuterspeelbad en vijf glijbanen. De Raoul-stacaravan voor zes personen heeft drie slaapkamers, twee badkamers en airco.",
     "sources": [
       {
@@ -1239,6 +1348,7 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": null,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.camping-vitamin.com/location-mobil-home-saint-aubin-sur-scie/",
     "notes": "Overdekt bad, waterglijbanen en een peuterbad bij Dieppe. De camping vermeldt bij de Premium-stacaravan met drie slaapkamers een luchtkoeler. Airconditioning is nog niet bevestigd.",
     "sources": [
       {
@@ -1582,6 +1692,14 @@
     "mobileHome3Bedrooms": true,
     "airConditioning": true,
     "price7NightsEUR": null,
+    "bookingUrl": "https://www.capfun.nl/campsite-frankrijk-basse_normandie-joncal-NL.html#jereserve",
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 994,
+        "accommodation": "ResortBay Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=joncal&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=6534&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "notes": "Aan de kust van Normandië, met toegang tot zee, een verwarmd binnenbad en twee verwarmde peuterbaden. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
     "sources": [
       {

@@ -54,6 +54,19 @@ test("price sorting supports both directions and leaves unknown prices last", ()
   assert.deepEqual(sortCampings(campings, "price-desc").map((camping) => camping.id), ["high", "low", "unknown"]);
 });
 
+test("price sorting compares only quotes for the selected arrival date", () => {
+  const saturday = "2027-08-21";
+  const monday = "2027-08-23";
+  const campings = [
+    { id: "saturday-only", priceQuotes: { [saturday]: { amountEUR: 450 } } },
+    { id: "both", priceQuotes: { [saturday]: { amountEUR: 525 }, [monday]: { amountEUR: 490 } } },
+    { id: "monday-only", priceQuotes: { [monday]: { amountEUR: 520 } } },
+  ];
+
+  assert.deepEqual(sortCampings(campings, "price-asc", saturday).map(({ id }) => id), ["saturday-only", "both", "monday-only"]);
+  assert.deepEqual(sortCampings(campings, "price-desc", monday).map(({ id }) => id), ["monday-only", "both", "saturday-only"]);
+});
+
 test("the live catalogue contains real campings with unique IDs and HTTPS sources", async () => {
   const data = JSON.parse(await readFile(new URL("../campings.json", import.meta.url), "utf8"));
 
@@ -65,6 +78,13 @@ test("the live catalogue contains real campings with unique IDs and HTTPS source
     for (const source of camping.sources) {
       assert.ok(source.label.trim(), camping.id);
       assert.equal(new URL(source.url).protocol, "https:", camping.id);
+    }
+    if (camping.bookingUrl) assert.equal(new URL(camping.bookingUrl).protocol, "https:", camping.id);
+    for (const [arrivalDate, quote] of Object.entries(camping.priceQuotes ?? {})) {
+      assert.match(arrivalDate, /^2027-08-(21|23)$/, camping.id);
+      assert.ok(Number.isFinite(quote.amountEUR) && quote.amountEUR > 0, camping.id);
+      assert.ok(quote.accommodation.trim(), camping.id);
+      assert.equal(new URL(quote.sourceUrl).protocol, "https:", camping.id);
     }
     const gallery = camping.gallery;
     assert.ok(gallery?.photos?.length >= 3, `${camping.id} heeft minder dan drie foto’s`);
