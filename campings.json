@@ -16,13 +16,16 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true
@@ -53,9 +56,45 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.4,
+        "scale": 10,
+        "count": 4,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 723,
@@ -84,6 +123,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5759&longitude=4.8942&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/noord-brabant/molenschot/capfun-camping-wondermolen-121786/"
       }
     },
     "photos": [
@@ -130,16 +173,19 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -167,9 +213,45 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.9,
+        "scale": 10,
+        "count": 2,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 602,
@@ -198,6 +280,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4705&longitude=4.8780&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/noord-brabant/ulicoten/capfun-camping-ponderosa-105483/"
       }
     },
     "photos": [
@@ -244,16 +330,19 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -281,6 +370,38 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "met de auto",
+        "source": "acsi"
       }
     },
     "reviews": [],
@@ -312,6 +433,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4476&longitude=5.2132&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/noord-brabant/westelbeers/capfun-rakelbos-110825/"
       }
     },
     "photos": [
@@ -357,16 +482,20 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": false
@@ -394,9 +523,53 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.8,
+        "scale": 10,
+        "count": 21,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "roan-camping-en-waterpark": {
@@ -430,6 +603,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3832&longitude=5.9762&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/limburg/sevenum/rcn-de-schatberg-101568/"
       }
     },
     "photos": [
@@ -476,16 +653,20 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -510,9 +691,53 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.6,
+        "scale": 10,
+        "count": 20,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "de-leistert-waterpret": {
@@ -550,6 +775,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.2747&longitude=5.9313&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/limburg/roggel/recreatiepark-de-leistert-101338/"
       }
     },
     "photos": [
@@ -596,13 +825,16 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true
@@ -633,9 +865,53 @@
         "value": 14,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 3,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.3,
+        "scale": 10,
+        "count": 8,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {
       "2027-08-23": {
         "amountEUR": 696,
@@ -655,6 +931,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5568&longitude=3.5482&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/zeeland/oostkapelle/capfun-camping-de-pekelinge-100799/"
       }
     },
     "photos": [
@@ -700,16 +980,20 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": false
@@ -737,9 +1021,53 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.4,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "capfun-camping-en-waterpark": {
@@ -757,6 +1085,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.0315&longitude=6.1593&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/gelderland/doesburg/capfun-camping-ijsselstrand-108306/"
       }
     },
     "photos": [
@@ -915,10 +1247,12 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
@@ -946,9 +1280,61 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8,
+        "scale": 10,
+        "count": 2,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "capfun-camping-en-waterpark": {
@@ -966,6 +1352,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.8158&longitude=5.9977&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/overijssel/oldemarkt/capfun-camping-de-eikenhof-100733/"
       }
     },
     "photos": [
@@ -1012,16 +1402,20 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -1049,9 +1443,57 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.6,
+        "scale": 10,
+        "count": 1,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 631,
@@ -1080,6 +1522,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5510&longitude=6.5767&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/overijssel/rheeze/capfun-de-belten-108259/"
       }
     },
     "photos": [
@@ -1125,13 +1571,16 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "poolHeatingNotes": {
         "value": "De aanbieder noemt een verwarmd zwembad met schuifdak, een apart peuterbad en een spraypark. Verwarming van het aparte peuterbad is niet bevestigd."
@@ -1153,9 +1602,57 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.6,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "eurocamp-zwembaden-en-zwemmeer": {
@@ -1189,6 +1686,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.3920&longitude=7.0491&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/overijssel/denekamp/papillon-country-resort-105791/"
       }
     },
     "photos": [
@@ -1235,16 +1736,19 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -1272,9 +1776,53 @@
         "value": 14,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.2,
+        "scale": 10,
+        "count": 5,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 684,
@@ -1299,6 +1847,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.8295&longitude=6.8574&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/drenthe/klijndijk/capfun-vakantiepark-de-fruithof-100750/"
       }
     },
     "photos": [
@@ -1345,10 +1897,12 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
@@ -1382,9 +1936,53 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8,
+        "scale": 10,
+        "count": 115,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "sandaya-aquapark": {
@@ -1406,6 +2004,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0967&longitude=5.2857&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/belgie/luxembourg/bure/camping-sandaya-parc-la-clusure-100028/"
       }
     },
     "photos": [
@@ -1452,13 +2054,15 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -1483,9 +2087,45 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.1,
+        "scale": 10,
+        "count": 72,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "vacansoleil-camping-en-zwembaden": {
@@ -1515,6 +2155,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.8382&longitude=5.2518&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/belgie/luxembourg/bertrix/ardennen-camping-bertrix-101701/"
       }
     },
     "photos": [
@@ -1560,7 +2204,8 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
         "value": true
@@ -1594,9 +2239,49 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8,
+        "scale": 10,
+        "count": 98,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "hu-openair-waterpark": {
@@ -1622,6 +2307,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7850&longitude=6.2102&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/luxemburg/larochette/hu-birkelt-village-105342/"
       }
     },
     "photos": [
@@ -1668,16 +2357,20 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -1705,9 +2398,53 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": false,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 6.8,
+        "scale": 10,
+        "count": 13,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "homair-camping-en-waterpark": {
@@ -1745,6 +2482,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.4111&longitude=3.1155&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/picardie/aisne/berny-riviere/camping-homair-la-croix-du-vieux-pont-103932/"
       }
     },
     "photos": [
@@ -1791,16 +2532,19 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -1828,9 +2572,53 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 2.5,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8,
+        "scale": 10,
+        "count": 2,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1169,
@@ -1858,6 +2646,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.3181&longitude=1.5828&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/picardie/somme/quend-plage/capfun-camping-dune-fleurie-120237/"
       }
     },
     "photos": [
@@ -1904,16 +2696,20 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -1941,9 +2737,53 @@
         "value": 10,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 4.9,
+        "scale": 10,
+        "count": 7,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1106,
@@ -1956,10 +2796,6 @@
         "label": "Capfun · camping en stacaravans",
         "url": "https://www.capfun.nl/camping-la_mirabelle-NL.html"
       },
-      "acsi-eurocampings": {
-        "label": "ACSI Eurocampings",
-        "url": "https://www.eurocampings.nl/frankrijk/lotharingen/moselle/volstroff/capfun-camping-la-mirabelle-111115"
-      },
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.298659%2C6.270373"
@@ -1971,6 +2807,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.2987&longitude=6.2704&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/lotharingen/moselle/volstroff/capfun-camping-la-mirabelle-111115/"
       }
     },
     "photos": [
@@ -2017,16 +2857,19 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -2054,6 +2897,38 @@
         "value": 10,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
     "reviews": [],
@@ -2080,6 +2955,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7344&longitude=2.7644&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/ile-de-france/seine-et-marne/tournan-en-brie/capfun-camping-fredland-125405/"
       }
     },
     "photos": [
@@ -2126,16 +3005,19 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
       },
       "heatedToddlerPool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -2160,9 +3042,49 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 6,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op loopafstand",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 6.8,
+        "scale": 10,
+        "count": 247,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "vacansoleil-camping": {
@@ -2196,6 +3118,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.9003&longitude=1.0744&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/hoog-normandie/seine-maritime/saint-aubin-sur-scie/flower-camping-dieppe-vitamin-114953/"
       }
     },
     "photos": [
@@ -2241,10 +3167,12 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
@@ -2266,9 +3194,53 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": false,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.7,
+        "scale": 10,
+        "count": 404,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "eurocamp-zwemmen-en-camping": {
@@ -2298,6 +3270,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.9319&longitude=9.9651&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/duitsland/nedersaksen/wietzendorf/sudsee-camp-102324/"
       }
     },
     "photos": [
@@ -2343,13 +3319,15 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
         "value": true
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": true
@@ -2377,9 +3355,53 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.3,
+        "scale": 10,
+        "count": 927,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "eurocamp-waterpark": {
@@ -2409,6 +3431,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1689&longitude=6.8800&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/lotharingen/vosges/corcieux/camping-yelloh-village-domaine-des-bans-100283/"
       }
     },
     "photos": [
@@ -2454,10 +3480,12 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
         "value": true
@@ -2488,9 +3516,57 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 0.65,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8,
+        "scale": 10,
+        "count": 13,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "vacansoleil-camping-en-waterpark": {
@@ -2520,6 +3596,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3258&longitude=-0.3904&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/laag-normandie/calvados/saint-aubin-sur-mer/camping-sandaya-cote-de-nacre-103499/"
       }
     },
     "photos": [
@@ -2565,13 +3645,16 @@
         "source": "route"
       },
       "pool": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "slides": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "poolHeatingNotes": {
         "value": "Sandaya noemt een verwarmd buitenzwembad en een peuterbad. Verwarming van het peuterbad en van alle buitenbaden is niet afzonderlijk bevestigd."
@@ -2596,9 +3679,61 @@
         "value": 8,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.4,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-06"
+      }
+    ],
     "priceQuotes": {},
     "sources": {
       "anwb-camping-les-alicourts": {
@@ -2620,6 +3755,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.5442&longitude=2.1917&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/centre/loir-et-cher/pierrefitte-sur-sauldre/camping-sandaya-les-alicourts-103860/"
       }
     },
     "photos": [
