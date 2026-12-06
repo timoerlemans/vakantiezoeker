@@ -1406,3 +1406,119 @@ body.has-compare-bar {
 .compare-table a {
   color: var(--green);
 }
+
+/* Toegankelijkheid en mobiel filterpaneel */
+
+.skip-link {
+  position: absolute;
+  top: -48px;
+  left: 12px;
+  z-index: 2000;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--green);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+:focus-visible {
+  outline: 3px solid #c58a1d;
+  outline-offset: 2px;
+}
+
+.drawer-only {
+  display: none;
+}
+
+.filter-toggle,
+.icon-button {
+  min-height: 40px;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.icon-button {
+  padding: 0 12px;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+@media (max-width: 760px) {
+  .drawer-only {
+    display: block;
+  }
+
+  .filter-panel {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 1100;
+    display: flex;
+    flex-direction: column;
+    width: min(420px, 100% - 40px);
+    max-height: none;
+    padding: 16px 16px 0;
+    border-radius: 0;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    visibility: hidden;
+    /* Bij sluiten wordt het paneel pas na het schuiven onzichtbaar; bij
+       openen meteen zichtbaar, zodat het direct de focus kan krijgen. */
+    transition: transform 0.2s ease, visibility 0s linear 0.2s;
+  }
+
+  .filter-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .filter-heading h2 {
+    margin-inline-end: auto;
+  }
+
+  body.filters-open {
+    overflow: hidden;
+  }
+
+  body.filters-open .filter-panel {
+    transform: none;
+    visibility: visible;
+    transition: transform 0.2s ease;
+  }
+
+  body.filters-open::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    background: rgb(20 30 25 / 45%);
+  }
+
+  .drawer-footer {
+    position: sticky;
+    bottom: 0;
+    margin: auto -16px 0;
+    padding: 12px 16px;
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+  }
+
+  .drawer-footer .primary-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .filter-panel {
+    transition: none;
+  }
+}

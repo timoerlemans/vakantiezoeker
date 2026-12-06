@@ -80,6 +80,16 @@ Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets
 - **Bewaren en notities:** ♡ Bewaar zet een camping op je bewaarlijst. In de detailweergave schrijf je er een notitie bij. Beide staan alleen in deze browser (`localStorage`, sleutel `vakantiezoeker:persoonlijk`). Met **Alleen bewaard** zie je alleen je bewaarlijst.
 - **Vergelijken:** vink bij maximaal vier campings *Vergelijk* aan. Onderin verschijnt een balk. De vergelijking zet de kenmerken per groep naast elkaar, markeert verschillen en maakt de beste waarde vet. Met **Alleen verschillen** verberg je wat gelijk is. De selectie staat in de URL als `?vergelijk=id,id`.
 
+## Mobiel en toegankelijkheid
+
+- **Mobiel (tot 760 px breed):** de filters staan in een uitschuifpaneel achter de knop **Filters (n)**. Daarbij is n het aantal actieve filters. Onderin het paneel staat **Toon N resultaten**, dat bijwerkt terwijl je filtert. Het paneel sluit met die knop, met ×, met Escape of met een klik op de achtergrond.
+- **Typen:** bij het zoekveld en de van/tot-velden worden de resultaten 200 ms na de laatste toetsaanslag bijgewerkt. Een vinkje of keuzelijst werkt direct.
+- **Toetsenbord en schermlezer:**
+  - Een verborgen link **Naar de resultaten** is de eerste tabstop.
+  - Elk bedieningselement heeft een zichtbare focusrand.
+  - De resultaatteller wordt voorgelezen (`aria-live`).
+  - Zolang het filterpaneel open is, is de rest van de pagina `inert`. Tab blijft dan in het paneel, en bij sluiten keert de focus terug naar de knop **Filters**.
+
 ## Verificatie
 
 Voer de JavaScript-tests uit en controleer de catalogus:
