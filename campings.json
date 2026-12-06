@@ -1,5 +1,65 @@
 [
   {
+    "id": "capfun-wondermolen",
+    "name": "Capfun De Wondermolen",
+    "country": "Nederland",
+    "region": "Noord-Brabant · Molenschot",
+    "distanceKm": 4,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd binnenbad, meerdere waterglijbanen, een apart peuterbad en een grote binnenspeeltuin. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-brabant-wondermolen-NL.html"
+      },
+      {
+        "label": "Capfun · stacaravan",
+        "url": "https://www.capfun.nl/hebergements-wondermolen-37-7378-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.575858%2C4.894248"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-brabant-wondermolen-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/WONDERMOLEN/Web/grandes1280/01.webp",
+          "caption": "Buitenbaden met glijbanen"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/WONDERMOLEN/Web/grandes1280/11.webp",
+          "caption": "Overdekt zwembad en waterspeeltoestellen"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/22112024-104949-num1-hebergement_id_5675.jpg",
+          "caption": "Stacaravan Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-wondermolen-37-7378-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/15032021-054622-num3-hebergement_id_4573.jpg",
+          "caption": "Interieur van de Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-wondermolen-37-7378-NL.html"
+          }
+        }
+      ]
+    }
+  },
+  {
     "id": "capfun-ponderosa",
     "name": "Capfun Ponderosa",
     "country": "Nederland",
@@ -47,6 +107,130 @@
         {
           "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/07.webp",
           "caption": "Stacaravans bij de speeltuin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "capfun-rakelbos",
+    "name": "Capfun Rakelbos",
+    "country": "Nederland",
+    "region": "Noord-Brabant · Westelbeers",
+    "distanceKm": 33,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Overdekt zwembad, waterglijbanen en een overdekt peuterbad met speelzone. Er is een recreatievijver met zandstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-brabant-rakelbos-NL.html"
+      },
+      {
+        "label": "Capfun · stacaravan",
+        "url": "https://www.capfun.nl/hebergements-rakelbos--7174-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.447646%2C5.213196"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-brabant-rakelbos-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/RAKELBOS/Web/grandes1280/01.webp",
+          "caption": "Buitenbaden met waterglijbanen"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/RAKELBOS/Web/grandes1280/03.webp",
+          "caption": "Overdekt zwembad met waterspellen"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/14112023-025630-num1-hebergement_id_5672.jpg",
+          "caption": "Stacaravan Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-rakelbos--7174-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/20112020-115942-num3-hebergement_id_4011.jpg",
+          "caption": "Interieur van de Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-rakelbos--7174-NL.html"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "rcn-de-schatberg",
+    "name": "RCN De Schatberg",
+    "country": "Nederland",
+    "region": "Limburg · Sevenum",
+    "distanceKm": 90,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Binnen- en buitenzwembad met glijbanen, een apart kinderbad en een zwemmeer met zandstrand. De Premium Lounge bij Roan heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Roan · camping en waterpark",
+        "url": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg"
+      },
+      {
+        "label": "Roan · accommodaties op De Schatberg",
+        "url": "https://www.roan.fr/camping/pays-bas/limbourg/camping-de-schatberg?date-offset=3"
+      },
+      {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/recreatiecentrum-de-schatberg"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.383244%2C5.976197"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Roan · camping en waterpark",
+        "url": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg"
+      },
+      "photos": [
+        {
+          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/camping/carousel/662622a64e05f.webp?version=1713775430",
+          "caption": "Buitenzwembad met waterglijbaan"
+        },
+        {
+          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/camping/carousel/5c90e231f1bed.webp?version=1708939814",
+          "caption": "Binnenzwembad met stroomversnelling"
+        },
+        {
+          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/64c910735e7ee.webp?version=1708939562",
+          "caption": "Voorbeeld van een Premium Lounge",
+          "source": {
+            "label": "Roan · Premium Lounge",
+            "url": "https://www.roan.be/premium-lounge"
+          }
+        },
+        {
+          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/666affc061ebc.webp?version=1779352685",
+          "caption": "Woonkamer van een Premium Lounge",
+          "source": {
+            "label": "Roan · Premium Lounge",
+            "url": "https://www.roan.be/premium-lounge"
+          }
         }
       ]
     }
@@ -168,6 +352,66 @@
     }
   },
   {
+    "id": "capfun-ijsselstrand",
+    "name": "Capfun IJsselstrand",
+    "country": "Nederland",
+    "region": "Gelderland · Doesburg",
+    "distanceKm": 124,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd binnenbad, buitenzwembad met grote glijbanen en een peuterbad. Er is een recreatiestrand aan de IJssel. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-gelderland-ijsselstrand-NL.html"
+      },
+      {
+        "label": "Capfun · stacaravan",
+        "url": "https://www.capfun.nl/hebergements-ijsselstrand--7512-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.0314607%2C6.1592692"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-gelderland-ijsselstrand-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/IJSSELSTRAND/Web/grandes1280/01.webp",
+          "caption": "Waterpark met binnen- en buitenbaden"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/IJSSELSTRAND/Web/grandes1280/04.webp",
+          "caption": "Overdekte waterspeeltuin"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/22112024-031329-num1-hebergement_id_6203.jpg",
+          "caption": "Stacaravan Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-ijsselstrand--7512-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/19032020-033725-num3-hebergement_id_3894.jpg",
+          "caption": "Interieur van de Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-ijsselstrand--7512-NL.html"
+          }
+        }
+      ]
+    }
+  },
+  {
     "id": "capfun-l-hirondelle",
     "name": "Capfun L’Hirondelle",
     "country": "België",
@@ -226,6 +470,126 @@
           "source": {
             "label": "Capfun · Camping L’Hirondelle",
             "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "capfun-de-eikenhof",
+    "name": "Capfun De Eikenhof",
+    "country": "Nederland",
+    "region": "Overijssel · Paasloo",
+    "distanceKm": 180,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd binnenbad, grote glijbanen, een apart peuterbad en een binnenspeeltuin. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-overijssel-de_eikenhof-NL.html"
+      },
+      {
+        "label": "Capfun · stacaravan",
+        "url": "https://www.capfun.nl/hebergements-de_eikenhof--7775-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.815758603208366%2C5.997658813145772"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-overijssel-de_eikenhof-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/DE_EIKENHOF/Web/grandes1280/01.webp",
+          "caption": "Waterglijbanen bij het buitenbad"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/DE_EIKENHOF/Web/grandes1280/05.webp",
+          "caption": "Overdekt zwembad met waterspeeltoestellen"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/11032025-102159-num1-hebergement_id_10131.jpg",
+          "caption": "Stacaravan Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-de_eikenhof--7775-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/24012024-101113-num2-hebergement_id_6197.jpg",
+          "caption": "Interieur van de Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-de_eikenhof--7775-NL.html"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "capfun-de-belten",
+    "name": "Capfun De Belten",
+    "country": "Nederland",
+    "region": "Overijssel · Rheeze",
+    "distanceKm": 190,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd binnenbad met junglethema, waterglijbanen en peuterbaden. Aan de recreatieplas ligt een speelstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-overijssel-de_belten-NL.html"
+      },
+      {
+        "label": "Capfun · stacaravan",
+        "url": "https://www.capfun.nl/hebergements-de_belten--8035-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.5509974%2C6.5766789"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-overijssel-de_belten-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/DE_BELTEN/Web/grandes1280/01.webp",
+          "caption": "Luchtfoto van het waterpark"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/DE_BELTEN/Web/grandes1280/02.webp",
+          "caption": "Binnenbad met waterspelletjes"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/08012026-033559-num1-hebergement_id_10739.jpg",
+          "caption": "Stacaravan Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-de_belten--8035-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/19112020-105335-num3-hebergement_id_3982.jpg",
+          "caption": "Interieur van de Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-de_belten--8035-NL.html"
           }
         }
       ]
@@ -700,6 +1064,66 @@
     }
   },
   {
+    "id": "capfun-fredland",
+    "name": "Capfun Fredland",
+    "country": "Frankrijk",
+    "region": "Île-de-France · Tournan-en-Brie",
+    "distanceKm": 437,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmde binnen- en buitenbaden, een overdekt peuterspeelbad en vijf glijbanen. De Raoul-stacaravan voor zes personen heeft drie slaapkamers, twee badkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-frankrijk-ile_de_france-fredland-NL.html"
+      },
+      {
+        "label": "Capfun · stacaravan",
+        "url": "https://www.capfun.nl/hebergements-fredland--734-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.734422%2C2.764357"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-frankrijk-ile_de_france-fredland-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/FREDLAND/Web/grandes1280/01.webp",
+          "caption": "Camping en waterpark vanuit de lucht"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/FREDLAND/Web/grandes1280/13.webp",
+          "caption": "Overdekt zwembad met glijbanen"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/26112024-084052-num1-hebergement_id_8180.jpg",
+          "caption": "Raoul-stacaravan voor zes personen",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-fredland--734-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/20112020-123501-num3-hebergement_id_3822.jpg",
+          "caption": "Interieur van de Raoul-stacaravan",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-fredland--734-NL.html"
+          }
+        }
+      ]
+    }
+  },
+  {
     "id": "flower-camping-vitamin",
     "name": "Flower Camping Vitamin",
     "country": "Frankrijk",
@@ -950,6 +1374,122 @@
           "source": {
             "label": "Campings.com · Cottage Nautilus",
             "url": "https://www.campings.com/fr/camping/camping-sandaya-la-cote-de-nacre-85593"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandaya-les-alicourts",
+    "name": "Sandaya Les Alicourts",
+    "country": "Frankrijk",
+    "region": "Centre-Val de Loire · Pierrefitte-sur-Sauldre",
+    "distanceKm": 601,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Overdekt zwembad, glijbanen, een kleuterbad en een zwemmeer met zandstrand. De Cottage Key West Premium met drie slaapkamers en twee badkamers wordt met airco aangeboden.",
+    "sources": [
+      {
+        "label": "ANWB Camping · Les Alicourts",
+        "url": "https://www.anwbcamping.nl/campings/les-alicourts-resort"
+      },
+      {
+        "label": "Sandaya · aquapark",
+        "url": "https://www.sandaya.nl/onze-campings/les-alicourts/zwemmen-en-wellness"
+      },
+      {
+        "label": "Campingspotter · Cottage Key West Premium",
+        "url": "https://www.campingspotter.nl/campings/camping-sandaya-les-alicourts-resort/"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B47.544212%2C2.191726"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "ANWB Camping · Les Alicourts",
+        "url": "https://www.anwbcamping.nl/campings/les-alicourts-resort"
+      },
+      "photos": [
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Poolbereich-auf-dem-Campingplatz-786db93c-171c-43d1-a732-530448ef0e46.jpg?auto=compress",
+          "caption": "Zwembaden bij het meer"
+        },
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Poolbereich-auf-dem-Campingplatz-ca5aaf43-5be7-40c5-b462-11a978006f00.jpg?auto=compress",
+          "caption": "Overdekt zwembad"
+        },
+        {
+          "src": "https://static.secureholiday.net/static/Pictures/1840/00000915254.jpg?width=800",
+          "caption": "Cottage Key West Premium voor zes personen"
+        },
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Aussenansicht-der-Mobilheime-9a4aed75-71ce-4bdc-ab57-a419bcde401d.jpg?auto=compress",
+          "caption": "Stacaravans op Les Alicourts"
+        }
+      ]
+    }
+  },
+  {
+    "id": "capfun-joncal",
+    "name": "Capfun Joncal",
+    "country": "Frankrijk",
+    "region": "Normandië · Grandcamp-Maisy",
+    "distanceKm": 640,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Aan de kust van Normandië, met toegang tot zee, een verwarmd binnenbad en twee verwarmde peuterbaden. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/campsite-frankrijk-basse_normandie-joncal-NL.html"
+      },
+      {
+        "label": "Capfun · stacaravan",
+        "url": "https://www.capfun.nl/hebergements-joncal--6534-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.386871%2C-1.054301"
+      }
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/campsite-frankrijk-basse_normandie-joncal-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/JONCAL/Web/grandes1280/01.webp",
+          "caption": "Waterpark aan de Normandische kust"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/JONCAL/Web/grandes1280/10.webp",
+          "caption": "Kinderbad met kleine glijbaan"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/14122021-120532-num1-hebergement_id_3918.jpg",
+          "caption": "Stacaravan Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-joncal--6534-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/03022020-051937-num3-hebergement_id_3585.jpg",
+          "caption": "Interieur van de Resort Top Presta",
+          "source": {
+            "label": "Capfun · stacaravan",
+            "url": "https://www.capfun.nl/hebergements-joncal--6534-NL.html"
           }
         }
       ]
