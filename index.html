@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2f4ef">
+    <title>Vakantiezoeker — campings vergelijken</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="startup.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <p class="eyebrow">Zomervakantie · 2027</p>
+        <h1>Vakantiezoeker</h1>
+        <p class="intro">Vergelijk campings voor week 34 en zeven nachten, met vertrek vanuit Rijen.</p>
+      </div>
+    </header>
+
+    <main class="page-width">
+      <section id="file-protocol-warning" class="file-warning" aria-labelledby="file-warning-title" role="alert" hidden>
+        <h2 id="file-warning-title">Start de lokale webserver</h2>
+        <p>Open <code>index.html</code> niet rechtstreeks. Je browser blokkeert dan het laden van de JavaScript-module en de JSON-gegevens.</p>
+        <p>Open een terminal in de projectmap en voer dit uit:</p>
+        <pre><code>node --watch server.mjs</code></pre>
+        <p>Open daarna <a href="http://127.0.0.1:8000">http://127.0.0.1:8000</a> in je browser.</p>
+      </section>
+
+      <div id="app-content">
+        <section class="search-notice" aria-labelledby="search-title">
+          <span class="notice-mark" aria-hidden="true">i</span>
+          <div>
+            <h2 id="search-title">Gezocht naar campings zoals La Vallée</h2>
+            <p>De camping in Houlgate is het vertrekpunt voor de selectie, met een overdekt zwembad, waterglijbanen, een waterspeeltuin voor peuters en het strand in de buurt.</p>
+          </div>
+        </section>
+
+        <p class="search-context">Zoekgebied: maximaal 700 km enkele reis, met voorkeur voor maximaal 600 km.</p>
+        <p id="page-status" class="visually-hidden" role="status" aria-live="polite">Campings laden…</p>
+
+        <div class="content-layout">
+          <aside class="filter-panel" aria-labelledby="filter-title">
+            <div class="filter-heading">
+              <div>
+                <p class="eyebrow">Verfijn de lijst</p>
+                <h2 id="filter-title">Filters</h2>
+              </div>
+              <button id="reset-filters" class="text-button" type="button">Wis filters</button>
+            </div>
+
+            <form id="filters">
+              <div class="control-group">
+                <label for="country">Land</label>
+                <select id="country" name="country">
+                  <option value="">Alle landen</option>
+                </select>
+              </div>
+
+              <div class="control-group">
+                <label for="max-distance">Afstand vanaf Rijen</label>
+                <select id="max-distance" name="maxDistance">
+                  <option value="">Alle afstanden</option>
+                  <option value="600">Maximaal 600 km · voorkeur</option>
+                  <option value="700">Maximaal 700 km</option>
+                </select>
+              </div>
+
+              <fieldset>
+                <legend>Voorzieningen</legend>
+                <label class="check-row"><input type="checkbox" name="feature" value="pool"> Zwembad</label>
+                <label class="check-row"><input type="checkbox" name="feature" value="slides"> Glijbanen</label>
+                <label class="check-row"><input type="checkbox" name="feature" value="toddlerWaterPark"> Peuterwaterpark</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Accommodatie</legend>
+                <label class="check-row"><input type="checkbox" name="accommodation" value="mobileHome3Bedrooms"> Mobile home met 3 slaapkamers</label>
+                <label class="check-row"><input type="checkbox" name="accommodation" value="airConditioning"> Airco bij 3 slaapkamers</label>
+              </fieldset>
+
+              <p class="filter-hint">Alle aangevinkte wensen tellen mee. Onbekend telt niet als ja.</p>
+            </form>
+          </aside>
+
+          <section class="results" aria-labelledby="results-title">
+            <div class="results-heading">
+              <div>
+                <p class="eyebrow">Overzicht</p>
+                <h2 id="results-title">Campings</h2>
+                <p id="result-count" class="result-count" aria-live="polite">Laden…</p>
+              </div>
+              <div class="sort-control">
+                <label for="sort-order">Sorteren op</label>
+                <select id="sort-order" name="sort-order">
+                  <option value="distance">Afstand · kortste eerst</option>
+                  <option value="price-asc">Prijs · laagste eerst</option>
+                  <option value="price-desc">Prijs · hoogste eerst</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="camping-list" class="camping-list"></div>
+          </section>
+        </div>
+
+        <dialog id="photo-viewer" class="photo-viewer" aria-labelledby="photo-viewer-title">
+          <div class="photo-viewer-header">
+            <h2 id="photo-viewer-title"></h2>
+            <form method="dialog">
+              <button autofocus>Sluiten</button>
+            </form>
+          </div>
+          <div class="photo-viewer-image"></div>
+          <p class="photo-viewer-caption" role="status"></p>
+          <div class="photo-viewer-controls">
+            <button type="button" class="photo-previous">Vorige foto</button>
+            <button type="button" class="photo-next">Volgende foto</button>
+          </div>
+        </dialog>
+      </div>
+    </main>
+
+    <footer class="page-width site-footer">
+      <p>Afstanden zijn afgeronde autoroutes. Prijzen en beschikbaarheid voor week 34 zijn nog niet bevestigd.</p>
+    </footer>
+  </body>
+</html>

@@ -1,16 +1,51 @@
 # Vakantiezoeker
 
-Vakantiezoeker is voorbereid voor ontwikkeling met Codex en andere coding agents. De repository bevat werkafspraken in [AGENTS.md](AGENTS.md). De applicatiestack wordt vastgelegd bij de eerste implementatie.
+Een Nederlandstalige, statische campingvergelijker voor week 34 van 2027, met vertrek vanuit Rijen. De selectie gebruikt Camping La Vallée in Houlgate als referentie voor waterpret met jonge kinderen en zwemmen bij minder weer.
 
-## Aan de slag
+## Stack en vereisten
+
+- HTML, CSS, JavaScript en JSON. De pagina heeft geen framework of buildstap.
+- Een moderne browser en Node.js 20 of hoger. De lokale server en de tests gebruiken alleen ingebouwde Node.js-modules.
+
+## Installeren
+
+Er is geen installatiecommando nodig. Haal de repository op en open de map:
 
 ```sh
 git clone https://github.com/timoerlemans/vakantiezoeker.git
 cd vakantiezoeker
 ```
 
-Open de repository in je coding agent. Geef per opdracht het gewenste resultaat, de scope en de acceptatiecriteria op. Werk op een aparte branch en beschrijf bij de pull request hoe je het resultaat hebt gecontroleerd.
+## Lokaal ontwikkelen
+
+Start de webserver vanuit de projectmap.
+
+```sh
+node --watch server.mjs
+```
+
+Open <http://127.0.0.1:8000> in je browser. Node start de server automatisch opnieuw als `server.mjs` verandert. Ververs de pagina om wijzigingen te zien en stop de server met `Ctrl+C`.
+
+Als er nog een server draait met het oude startcommando, stop die dan eerst met `Ctrl+C`. Wil je een andere poort gebruiken, start dan bijvoorbeeld met `node --watch server.mjs 8001` en open <http://127.0.0.1:8001>.
+
+## Campinggegevens
+
+De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informatie** de bronpagina’s voor de voorzieningen en accommodaties. Een apart peuterbad of een waterspeelplek voor jonge kinderen telt mee als peuterwaterpark. Airconditioning staat op **Ja** als er een stacaravan is met zowel drie aparte slaapkamers als airco.
+
+De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/). Onbevestigde gegevens hebben de waarde `null` en verschijnen als **Onbekend**. Prijzen voor zeven nachten en beschikbaarheid in week 34 zijn nog niet bevestigd.
+
+De vijf fictieve voorbeelden en hun gegenereerde afbeeldingen staan als testgegevens in `tests/fixtures/campings-demo.json` en `photos/`.
 
 ## Verificatie
 
-Voor deze basis controleer je de diff op witruimtefouten met `git diff --check` of, voor gestagede wijzigingen, `git diff --cached --check`. Zodra er applicatiecode is, staan de installatie-, start- en testcommando's hier.
+Voer de JavaScript-tests uit:
+
+```sh
+node --test tests/app.test.mjs
+```
+
+Controleer ook de patch op witruimtefouten:
+
+```sh
+git diff --check
+```

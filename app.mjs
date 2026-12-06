@@ -1,0 +1,310 @@
+const UNKNOWN_COUNTRY_FILTER = "__unknown__";
+
+export function formatFact(value) {
+  if (value === null || value === undefined) return "Onbekend";
+  if (value === true) return "Ja";
+  if (value === false) return "Nee";
+  return String(value);
+}
+
+export function filterCampings(campings, filters = {}) {
+  const {
+    country = "",
+    maxDistanceKm = null,
+    requiredFeatures = [],
+    requiredAccommodation = [],
+  } = filters;
+  const requirements = [...requiredFeatures, ...requiredAccommodation];
+
+  return campings.filter((camping) => {
+    if (country === UNKNOWN_COUNTRY_FILTER) {
+      if (camping.country !== null && camping.country !== undefined) return false;
+    } else if (country && camping.country !== country) {
+      return false;
+    }
+
+    if (maxDistanceKm !== null && maxDistanceKm !== undefined) {
+      if (camping.distanceKm === null || camping.distanceKm === undefined) return false;
+      if (camping.distanceKm > maxDistanceKm) return false;
+    }
+
+    return requirements.every((field) => camping[field] === true);
+  });
+}
+
+export function sortCampings(campings, sortBy = "distance") {
+  const sortOptions = {
+    distance: { field: "distanceKm", direction: 1 },
+    "price-asc": { field: "price7NightsEUR", direction: 1 },
+    "price-desc": { field: "price7NightsEUR", direction: -1 },
+  };
+  const option = sortOptions[sortBy] ?? sortOptions.distance;
+
+  return campings
+    .map((camping, index) => ({ camping, index }))
+    .sort((left, right) => {
+      const leftValue = left.camping[option.field];
+      const rightValue = right.camping[option.field];
+      const leftKnown = typeof leftValue === "number" && Number.isFinite(leftValue);
+      const rightKnown = typeof rightValue === "number" && Number.isFinite(rightValue);
+
+      if (!leftKnown && rightKnown) return 1;
+      if (leftKnown && !rightKnown) return -1;
+      if (!leftKnown && !rightKnown) return left.index - right.index;
+      if (leftValue === rightValue) return left.index - right.index;
+
+      return (leftValue - rightValue) * option.direction;
+    })
+    .map(({ camping }) => camping);
+}
+
+function fact(label, value) {
+  const item = document.createElement("div");
+  item.className = "fact";
+
+  const term = document.createElement("dt");
+  term.textContent = label;
+  const description = document.createElement("dd");
+  description.append(value);
+
+  item.append(term, description);
+  return item;
+}
+
+function formatDistance(distanceKm) {
+  if (distanceKm === null || distanceKm === undefined) return formatFact(distanceKm);
+  return `${formatFact(distanceKm)} km`;
+}
+
+function formatPrice(price) {
+  if (price === null || price === undefined) return formatFact(price);
+  return new Intl.NumberFormat("nl-NL", {
+    style: "currency",
+    currency: "EUR",
+    maximumFractionDigits: 0,
+  }).format(price);
+}
+
+function createPhoto(gallery, index, lazy = false) {
+  const tile = document.createElement("span");
+  tile.className = "photo-tile";
+
+  const image = document.createElement("img");
+  image.src = gallery.src;
+  image.alt = gallery.captions[index];
+  image.decoding = "async";
+  if (lazy) image.loading = "lazy";
+  image.style.left = `${-(index % 3) * 100}%`;
+  image.style.top = `${-Math.floor(index / 3) * 100}%`;
+  tile.append(image);
+  return tile;
+}
+
+function createGallery(camping, openPhotos) {
+  const { gallery } = camping;
+  const section = document.createElement("div");
+  section.className = "card-gallery";
+
+  const thumbnails = document.createElement("div");
+  thumbnails.className = "photo-thumbnails";
+  gallery.captions.slice(0, 3).forEach((caption, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.setAttribute("aria-label", `Vergroot foto: ${caption}`);
+    button.append(createPhoto(gallery, index, true));
+    button.addEventListener("click", () => openPhotos(camping, index));
+    thumbnails.append(button);
+  });
+
+  const allPhotos = document.createElement("button");
+  allPhotos.type = "button";
+  allPhotos.className = "text-button";
+  allPhotos.textContent = `Bekijk alle ${gallery.captions.length} foto’s`;
+  allPhotos.addEventListener("click", () => openPhotos(camping, 0));
+  section.append(thumbnails, allPhotos);
+  return section;
+}
+
+function initializePhotoViewer(dialog) {
+  const title = dialog.querySelector("#photo-viewer-title");
+  const image = dialog.querySelector(".photo-viewer-image");
+  const caption = dialog.querySelector(".photo-viewer-caption");
+  const previous = dialog.querySelector(".photo-previous");
+  const next = dialog.querySelector(".photo-next");
+  let gallery;
+  let index;
+
+  function showPhoto() {
+    image.replaceChildren(createPhoto(gallery, index));
+    caption.textContent = `${index + 1} / ${gallery.captions.length} · ${gallery.captions[index]}`;
+  }
+
+  function step(direction) {
+    const count = gallery.captions.length;
+    index = (index + direction + count) % count;
+    showPhoto();
+  }
+
+  previous.addEventListener("click", () => step(-1));
+  next.addEventListener("click", () => step(1));
+  dialog.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    step(event.key === "ArrowLeft" ? -1 : 1);
+  });
+
+  return (camping, firstIndex) => {
+    gallery = camping.gallery;
+    index = firstIndex;
+    title.textContent = camping.name;
+    previous.hidden = next.hidden = gallery.captions.length < 2;
+    showPhoto();
+    dialog.showModal();
+  };
+}
+
+function createCampingCard(camping, openPhotos) {
+  const article = document.createElement("article");
+  article.className = "camping-card";
+
+  const heading = document.createElement("div");
+  heading.className = "card-heading";
+  const title = document.createElement("h3");
+  title.textContent = camping.name ?? "Onbekend";
+  heading.append(title);
+
+  if (camping.isFictional) {
+    const badge = document.createElement("span");
+    badge.className = "demo-badge";
+    badge.textContent = "Fictief voorbeeld";
+    heading.append(badge);
+  }
+
+  const country = document.createElement("p");
+  country.className = "card-country";
+  country.textContent = formatFact(camping.country);
+
+  const facts = document.createElement("dl");
+  facts.className = "facts-grid";
+  facts.append(
+    fact("Afstand vanaf Rijen", formatDistance(camping.distanceKm)),
+    fact("Prijs voor 7 nachten", formatPrice(camping.price7NightsEUR)),
+    fact("Zwembad", formatFact(camping.pool)),
+    fact("Glijbanen", formatFact(camping.slides)),
+    fact("Peuterwaterpark", formatFact(camping.toddlerWaterPark)),
+    fact("Mobile home, 3 slaapkamers", formatFact(camping.mobileHome3Bedrooms)),
+    fact("Airco bij 3 slaapkamers", formatFact(camping.airConditioning)),
+  );
+
+  const details = document.createElement("details");
+  details.className = "more-details";
+  const summary = document.createElement("summary");
+  summary.textContent = "Meer informatie";
+  details.append(summary);
+
+  const extraFacts = document.createElement("dl");
+  extraFacts.className = "extra-facts";
+  extraFacts.append(
+    fact("Regio", formatFact(camping.region)),
+    fact("Toelichting", formatFact(camping.notes)),
+  );
+  if (camping.sources?.length) {
+    const sources = document.createElement("ul");
+    sources.className = "source-links";
+    for (const { label, url } of camping.sources) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = url;
+      link.textContent = label;
+      item.append(link);
+      sources.append(item);
+    }
+    extraFacts.append(fact("Bronnen", sources));
+  }
+  details.append(extraFacts);
+
+  article.append(heading, country, facts);
+  if (camping.gallery?.captions.length) {
+    article.append(createGallery(camping, openPhotos));
+  }
+  article.append(details);
+  return article;
+}
+
+function readFilters(form) {
+  const checkedValues = (name) => [...form.querySelectorAll(`input[name="${name}"]:checked`)]
+    .map((input) => input.value);
+
+  return {
+    country: form.elements.country.value,
+    maxDistanceKm: form.elements.maxDistance.value === ""
+      ? null
+      : Number(form.elements.maxDistance.value),
+    requiredFeatures: checkedValues("feature"),
+    requiredAccommodation: checkedValues("accommodation"),
+  };
+}
+
+function populateCountries(select, campings) {
+  const countries = [...new Set(campings.map((camping) => camping.country ?? UNKNOWN_COUNTRY_FILTER))]
+    .sort((left, right) => left.localeCompare(right, "nl"));
+
+  for (const country of countries) {
+    const option = document.createElement("option");
+    option.value = country;
+    option.textContent = country === UNKNOWN_COUNTRY_FILTER ? "Onbekend land" : country;
+    select.append(option);
+  }
+}
+
+async function initialize() {
+  const form = document.querySelector("#filters");
+  const countrySelect = form.elements.country;
+  const sortSelect = document.querySelector("#sort-order");
+  const list = document.querySelector("#camping-list");
+  const resultCount = document.querySelector("#result-count");
+  const status = document.querySelector("#page-status");
+  const openPhotos = initializePhotoViewer(document.querySelector("#photo-viewer"));
+
+  try {
+    const response = await fetch("./campings.json");
+    if (!response.ok) throw new Error(`Laden mislukt (${response.status})`);
+    const campings = await response.json();
+    populateCountries(countrySelect, campings);
+
+    const render = () => {
+      const filtered = filterCampings(campings, readFilters(form));
+      const ordered = sortCampings(filtered, sortSelect.value);
+      const cards = ordered.map((camping) => createCampingCard(camping, openPhotos));
+
+      list.replaceChildren(...cards);
+      const count = ordered.length;
+      resultCount.textContent = `${count} ${count === 1 ? "camping" : "campings"}`;
+
+      if (count === 0) {
+        const empty = document.createElement("p");
+        empty.className = "empty-state";
+        empty.textContent = "Geen campings voldoen aan deze filters.";
+        list.append(empty);
+      }
+    };
+
+    form.addEventListener("change", render);
+    form.addEventListener("reset", () => requestAnimationFrame(render));
+    sortSelect.addEventListener("change", render);
+    document.querySelector("#reset-filters").addEventListener("click", () => {
+      form.reset();
+    });
+
+    render();
+    status.textContent = "Campings geladen.";
+  } catch (error) {
+    status.textContent = "De campings konden niet worden geladen. Start de pagina volgens de README met de lokale webserver.";
+    resultCount.textContent = "Laden mislukt";
+    console.error(error);
+  }
+}
+
+if (typeof document !== "undefined") {
+  initialize();
+}

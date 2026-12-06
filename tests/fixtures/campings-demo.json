@@ -1,0 +1,97 @@
+[
+  {
+    "id": "demo-1",
+    "name": "Voorbeeldcamping Groene Weide",
+    "country": "Nederland",
+    "distanceKm": 148,
+    "pool": true,
+    "slides": false,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": 645,
+    "region": "Fictieve regio Brabant",
+    "notes": "Alle gegevens bij dit voorbeeld zijn verzonnen.",
+    "gallery": {
+      "src": "photos/groene-weide.webp",
+      "captions": ["Kampeerpad tussen de wilgen", "Buitenzwembad", "Peuterwaterpark", "Mobile home met terras", "Woonruimte van de mobile home", "Houten speeltoestel"]
+    },
+    "isFictional": true
+  },
+  {
+    "id": "demo-2",
+    "name": "Demo Vakantiepark Dennenpad",
+    "country": "België",
+    "distanceKm": 224,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": null,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": 790,
+    "region": "Fictieve regio Ardennen",
+    "notes": "Voorziening voor peuters is onbekend in deze demo.",
+    "gallery": {
+      "src": "photos/dennenpad.webp",
+      "captions": ["Aankomst door het dennenbos", "Buitenzwembad tussen de bomen", "Glijbanen bij het zwembad", "Mobile home tussen de dennen", "Eethoek van de mobile home", "Wandelpad door het bos"]
+    },
+    "isFictional": true
+  },
+  {
+    "id": "demo-3",
+    "name": "Voorbeeldcamping Aan de Rivier",
+    "country": "Duitsland",
+    "distanceKm": 358,
+    "pool": false,
+    "slides": false,
+    "toddlerWaterPark": false,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": null,
+    "price7NightsEUR": 565,
+    "region": "Fictieve regio Eifel",
+    "notes": "Airconditioning is onbekend in deze demo.",
+    "gallery": {
+      "src": "photos/aan-de-rivier.webp",
+      "captions": ["Kampeerweide langs de rivier", "Rivieroever", "Mobile home met veranda", "Woonruimte van de mobile home", "Wandelpad boven de rivier", "Picknickplek op de weide"]
+    },
+    "isFictional": true
+  },
+  {
+    "id": "demo-4",
+    "name": "Demo Camping Zonnedal",
+    "country": "Frankrijk",
+    "distanceKm": 582,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": 960,
+    "region": "Fictieve regio Grand Est",
+    "notes": "Alle gegevens bij dit voorbeeld zijn verzonnen.",
+    "gallery": {
+      "src": "photos/zonnedal.webp",
+      "captions": ["Kampeerplaatsen tussen de heuvels", "Zwembad met glijbanen", "Peuterwaterpark met fonteintjes", "Mobile home met terras", "Eethoek van de mobile home", "Picknickplek in de schaduw"]
+    },
+    "isFictional": true
+  },
+  {
+    "id": "demo-5",
+    "name": "Voorbeeldcamping Hoogland",
+    "country": "Luxemburg",
+    "distanceKm": 684,
+    "pool": null,
+    "slides": null,
+    "toddlerWaterPark": false,
+    "mobileHome3Bedrooms": null,
+    "airConditioning": false,
+    "price7NightsEUR": null,
+    "region": "Fictieve regio Ösling",
+    "notes": "Zwembad, glijbanen, mobile home en prijs zijn onbekend in deze demo.",
+    "gallery": {
+      "src": "photos/hoogland.webp",
+      "captions": ["Uitzicht over de heuvels", "Kampeerplaatsen langs een heg", "Wandelpad door de velden", "Picknickplek met uitzicht", "Tent aan de rand van de weide", "Grindpad langs wilde bloemen"]
+    },
+    "isFictional": true
+  }
+]

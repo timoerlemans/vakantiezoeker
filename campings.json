@@ -1,0 +1,486 @@
+[
+  {
+    "id": "capfun-ponderosa",
+    "name": "Capfun Ponderosa",
+    "country": "Nederland",
+    "region": "Noord-Brabant · Ulicoten",
+    "distanceKm": 21,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": null,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd binnenbad, meerdere glijbanen en een speels buitenpeuterbad voor kinderen jonger dan drie. Resort Top TV heeft drie slaapkamers. Capfun bevestigt airco bij het Chalet TV voor zes personen.",
+    "sources": [
+      {
+        "label": "Capfun · waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-brabant-ponderosa-NL.html"
+      },
+      {
+        "label": "Capfun · Max 6 (Engels)",
+        "url": "https://www.capfun.co.uk/camping-france-brabant-ponderosa-EN.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.4704609%2C4.8780229"
+      }
+    ]
+  },
+  {
+    "id": "de-leistert",
+    "name": "Recreatiepark De Leistert",
+    "country": "Nederland",
+    "region": "Limburg · Roggel",
+    "distanceKm": 95,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": null,
+    "price7NightsEUR": null,
+    "notes": "Subtropisch binnenbad met glijbanen en een kinderbad. Buiten zijn er een waterspeeltuin en een dagstrand bij de roeivijver. Allcamps vermeldt stacaravans met drie slaapkamers.",
+    "sources": [
+      {
+        "label": "De Leistert · waterpret",
+        "url": "https://www.leistert.nl/waterpret"
+      },
+      {
+        "label": "Allcamps · stacaravans",
+        "url": "https://www.allcamps.nl/camping/nederland/limburg/camping-de-leistert"
+      },
+      {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/camping-de-leistert"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.274693%2C5.931329"
+      }
+    ]
+  },
+  {
+    "id": "capfun-de-pekelinge",
+    "name": "Capfun De Pekelinge",
+    "country": "Nederland",
+    "region": "Zeeland · Oostkapelle",
+    "distanceKm": 122,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd zwembad met schuifdak, een lange glijbaan, twee waterspeeltuinen en een peuterbad. Het strand ligt op ongeveer 3 km. De Raoul-stacaravan voor zes personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en stacaravans",
+        "url": "https://www.capfun.nl/camping-pays_bas--de_pekelinge-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.5567552%2C3.548164217"
+      }
+    ]
+  },
+  {
+    "id": "capfun-l-hirondelle",
+    "name": "Capfun L’Hirondelle",
+    "country": "België",
+    "region": "Luik · Oteppe",
+    "distanceKm": 177,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd binnenbad en een uitgebreid waterpark. Het speelse peuterbad is bedoeld voor kinderen jonger dan drie. De Patau-Splatch heeft kleine glijbanen en waterstralen voor 2–6 jaar. De Resort Top Presta heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "L’Hirondelle · waterpark",
+        "url": "https://www.lhirondelle.be/?lang=NL"
+      },
+      {
+        "label": "L’Hirondelle · Resort Top Presta (Frans)",
+        "url": "https://www.lhirondelle.be/index.php?lang=FR"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.582225%2C5.124315"
+      }
+    ]
+  },
+  {
+    "id": "papillon-country-resort",
+    "name": "Papillon Country Resort",
+    "country": "Nederland",
+    "region": "Overijssel · Denekamp",
+    "distanceKm": 212,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": null,
+    "price7NightsEUR": null,
+    "notes": "Overdekt zwembad met waterspeelplek voor peuters, een glijbaan en een zwemmeer. VacanceSelect vermeldt stacaravans met drie slaapkamers.",
+    "sources": [
+      {
+        "label": "Eurocamp · zwembaden en zwemmeer",
+        "url": "https://www.eurocamp.nl/camping/nederland/overijssel/camping-papillon-country-resort"
+      },
+      {
+        "label": "VacanceSelect · accommodaties",
+        "url": "https://www.vacanceselect.com/nl/camping/nederland/overijssel/papillon-country-resort"
+      },
+      {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/papillon-country-resort"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.391956%2C7.049141"
+      }
+    ]
+  },
+  {
+    "id": "capfun-de-fruithof",
+    "name": "Capfun De Fruithof",
+    "country": "Nederland",
+    "region": "Drenthe · Klijndijk",
+    "distanceKm": 228,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Overdekt zwembad met peuterwaterspeeltuin, meerdere glijbanen en een zwemvijver met zandstrand. De stacaravan Resort Tip Top Presta voor zes personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · waterpark en stacaravans",
+        "url": "https://www.capfun.nl/camping-pays_bas--fruithof-NL.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.829535%2C6.857442"
+      }
+    ]
+  },
+  {
+    "id": "sandaya-parc-la-clusure",
+    "name": "Sandaya Parc La Clusure",
+    "country": "België",
+    "region": "Belgisch Luxemburg · Bure-Tellin",
+    "distanceKm": 230,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd overdekt zwembad, glijbanen en een waterspeeltuin in het familiegedeelte. Het park ligt aan de Lomme. ANWB vermeldt de Cocoon Premium-stacaravan met drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Sandaya · aquapark",
+        "url": "https://www.sandaya.nl/onze-campings/parc-la-clusure/zwemmen"
+      },
+      {
+        "label": "ANWB Camping · Cocoon Premium",
+        "url": "https://www.anwbcamping.nl/campings/camping-sandaya-parc-la-clusure"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.096668%2C5.285717"
+      }
+    ]
+  },
+  {
+    "id": "ardennen-camping-bertrix",
+    "name": "Ardennen Camping Bertrix",
+    "country": "België",
+    "region": "Belgisch Luxemburg · Bertrix",
+    "distanceKm": 255,
+    "pool": true,
+    "slides": null,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": null,
+    "price7NightsEUR": null,
+    "notes": "Verwarmde buitenbaden, een apart peuterbad en een speelbos. Er zijn stacaravans met drie slaapkamers. Een waterglijbaan en airco zijn nog niet bevestigd.",
+    "sources": [
+      {
+        "label": "Vacansoleil · camping en zwembaden",
+        "url": "https://www.vacansoleil.nl/camping/belgie/wallonie/bertrix/ardennen-camping-bertrix-890071/"
+      },
+      {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/ardennen-camping-bertrix"
+      },
+      {
+        "label": "Camping Bertrix · accommodatieplattegrond",
+        "url": "https://www.campingbertrix.be/media_file/plattegrond-bertrix-2025-nl_67da6fee4b486.pdf"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.838238%2C5.251751"
+      }
+    ]
+  },
+  {
+    "id": "hu-birkelt-village",
+    "name": "hu Birkelt village",
+    "country": "Luxemburg",
+    "region": "Kanton Mersch · Larochette",
+    "distanceKm": 276,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmd zwembad met schuifdak, glijbanen en een ondiepe buitenzone voor kinderen van 15–30 cm diep. De hu stay Excellence XL is een stacaravan met drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "hu Openair · waterpark",
+        "url": "https://birkelt.huopenair.com/facilities/water-park"
+      },
+      {
+        "label": "hu Openair · hu stay Excellence XL",
+        "url": "https://birkelt.huopenair.com/accommodations/hu-stay-excellence-xl"
+      },
+      {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/birkelt-village"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.785015%2C6.210217"
+      }
+    ]
+  },
+  {
+    "id": "la-croix-du-vieux-pont",
+    "name": "La Croix du Vieux Pont",
+    "country": "Frankrijk",
+    "region": "Hauts-de-France · Berny-Rivière",
+    "distanceKm": 352,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Verwarmde binnenbaden, grote glijbanen, een peuterbad met kleine glijbanen en een lagune met zandstrand. Roan biedt op deze Homair-camping de Premium Lounge-stacaravan met drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Homair · camping en waterpark",
+        "url": "https://www.homair.com/en/campsite/la-croix-du-vieux-pont"
+      },
+      {
+        "label": "Roan · stacaravans",
+        "url": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont"
+      },
+      {
+        "label": "Roan · plattegrond accommodaties",
+        "url": "https://www.roan.co.uk/camping/france/picardy/camping-la-croix-du-vieux-pont/download-map"
+      },
+      {
+        "label": "Roan · Premium Lounge",
+        "url": "https://www.roan.be/premium-lounge-13"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.41114%2C3.11548"
+      }
+    ]
+  },
+  {
+    "id": "capfun-la-dune-fleurie",
+    "name": "Capfun La Dune Fleurie",
+    "country": "Frankrijk",
+    "region": "Hauts-de-France · Quend-Plage",
+    "distanceKm": 363,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Twee binnenbaden, grote glijbanen en een speelpeuterbad. De waterspeelzone met kleine glijbanen is gericht op 3–6 jaar. Het strand ligt op ongeveer 3 km. De Resort Tip Top Presta heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-france-picardie-dune_fleurie-NL.html"
+      },
+      {
+        "label": "Capfun · accommodaties (Frans)",
+        "url": "https://www.capfun.com/campsite-france-picardie-dune_fleurie-FR.html"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.318075%2C1.582771"
+      }
+    ]
+  },
+  {
+    "id": "capfun-la-mirabelle",
+    "name": "Capfun La Mirabelle",
+    "country": "Frankrijk",
+    "region": "Grand Est · Volstroff",
+    "distanceKm": 364,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Binnen- en buitenzwembad, glijbanen en een overdekt speelpeuterbad. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Capfun · camping en stacaravans",
+        "url": "https://www.capfun.nl/camping-la_mirabelle-NL.html"
+      },
+      {
+        "label": "ACSI Eurocampings",
+        "url": "https://www.eurocampings.nl/frankrijk/lotharingen/moselle/volstroff/capfun-camping-la-mirabelle-111115"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.298659%2C6.270373"
+      }
+    ]
+  },
+  {
+    "id": "flower-camping-vitamin",
+    "name": "Flower Camping Vitamin",
+    "country": "Frankrijk",
+    "region": "Normandië · Saint-Aubin-sur-Scie",
+    "distanceKm": 439,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": null,
+    "price7NightsEUR": null,
+    "notes": "Overdekt bad, waterglijbanen en een peuterbad bij Dieppe. De camping vermeldt bij de Premium-stacaravan met drie slaapkamers een luchtkoeler. Airconditioning is nog niet bevestigd.",
+    "sources": [
+      {
+        "label": "Vacansoleil · camping",
+        "url": "https://www.vacansoleil.nl/camping/frankrijk/normandie/saint-aubin-sur-scie/flower-camping-vitamine-60496/"
+      },
+      {
+        "label": "Flower Camping Vitamin · waterpark",
+        "url": "https://www.camping-vitamin.com/camping-espace-aquatique-saint-aubin-sur-scie/"
+      },
+      {
+        "label": "Flower Camping Vitamin · stacaravans",
+        "url": "https://www.camping-vitamin.com/location-mobil-home-saint-aubin-sur-scie/"
+      },
+      {
+        "label": "Campingnavigator · locatie",
+        "url": "https://campingnavigator.com/fr/campings-france/la-normandie/camping-vitamin"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.900277777777774%2C1.0744444444444445"
+      }
+    ]
+  },
+  {
+    "id": "sudsee-camp",
+    "name": "Südsee-Camp",
+    "country": "Duitsland",
+    "region": "Nedersaksen · Wietzendorf",
+    "distanceKm": 486,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": null,
+    "airConditioning": null,
+    "price7NightsEUR": null,
+    "notes": "Subtropisch binnenbad met glijbanen, een peuterbad met piratenschip en een zwemmeer met zandstrand. Voor het binnenbad betaal je apart. ANWB vermeldt een chalet met drie slaapkamers.",
+    "sources": [
+      {
+        "label": "Eurocamp · zwemmen en camping",
+        "url": "https://www.eurocamp.nl/camping/duitsland/luneburger-heide/camping-sudsee-camp"
+      },
+      {
+        "label": "ANWB Camping · accommodaties",
+        "url": "https://www.anwbcamping.nl/campings/suedsee-camp"
+      },
+      {
+        "label": "Lüneburger Heide · peuterbad",
+        "url": "https://www.lueneburger-heide-attraktionen.de/suedsee-camp-wietzendorf.php"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.93191667%2C9.96506667"
+      }
+    ]
+  },
+  {
+    "id": "domaine-des-bans",
+    "name": "Domaine des Bans",
+    "country": "Frankrijk",
+    "region": "Grand Est · Corcieux",
+    "distanceKm": 540,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Afdekbaar zwembad, glijbanen in juli en augustus en een apart pierenbadje. Yelloh! Village biedt een stacaravan voor zes personen met drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Eurocamp · waterpark",
+        "url": "https://www.eurocamp.nl/camping/frankrijk/vogezen/camping-domaine-des-bans"
+      },
+      {
+        "label": "Yelloh! Village · stacaravan met airco",
+        "url": "https://www.yellohvillage.fr/camping/le_domaine_des_bans/nos_locations/68381"
+      },
+      {
+        "label": "Domaine des Bans · locatie",
+        "url": "https://www.domaine-des-bans.fr/contact-acces/"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.168902122424065%2C6.880018185269628"
+      }
+    ]
+  },
+  {
+    "id": "sandaya-cote-de-nacre",
+    "name": "Sandaya Côte de Nacre",
+    "country": "Frankrijk",
+    "region": "Normandië · Saint-Aubin-sur-Mer",
+    "distanceKm": 595,
+    "pool": true,
+    "slides": true,
+    "toddlerWaterPark": true,
+    "mobileHome3Bedrooms": true,
+    "airConditioning": true,
+    "price7NightsEUR": null,
+    "notes": "Net als in Houlgate kun je naar zee en bij minder weer binnen zwemmen. Het strand ligt op 500 meter. Het waterpark heeft glijbanen, peuterbaden en waterstralen. De Nautilus Premium-stacaravan heeft drie slaapkamers en airco.",
+    "sources": [
+      {
+        "label": "Vacansoleil · camping en waterpark",
+        "url": "https://www.vacansoleil.be/nl/camping/frankrijk/normandie/saint-aubin-sur-mer/camping-sandaya-cote-de-nacre-75814/"
+      },
+      {
+        "label": "Sandaya · zwemvoorzieningen",
+        "url": "https://www.sandaya.nl/onze-campings/cote-de-nacre/zwemmen"
+      },
+      {
+        "label": "Sandaya · Nautilus Premium",
+        "url": "https://www.sandaya.co.uk/our-campsites/cote-de-nacre/rental-units/10213"
+      },
+      {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.325806%2C-0.390444"
+      }
+    ]
+  }
+]
