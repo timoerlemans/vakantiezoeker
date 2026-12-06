@@ -32,8 +32,6 @@ Als er nog een server draait met het oude startcommando, stop die dan eerst met 
 
 De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informatie** de bronpagina’s voor de voorzieningen en accommodaties. Een apart peuterbad of een waterspeelplek voor jonge kinderen telt mee als peuterwaterpark. Airconditioning staat op **Ja** als er een stacaravan is met zowel drie aparte slaapkamers als airco.
 
-De resultaten bevatten alleen campings waarvan is bevestigd dat ze een verwarmd peuterbad hebben en alle buitenbaden verwarmen. Een onverwarmd buitenpeuterbad valt ook onder deze eis. Natuurlijke zwemvijvers en sproeiplekken zonder bad vallen buiten deze controle. De kaarten vermelden de bron en, waar beschikbaar, het gepubliceerde verwarmingsseizoen.
-
 De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/).
 
 ### Opbouw van een camping
@@ -63,12 +61,23 @@ De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijsch
 
 De vijf fictieve voorbeelden (in hetzelfde schema) en hun gegenereerde afbeeldingen staan als testgegevens in `tests/fixtures/campings-demo.json` en `photos/`.
 
+## Zoeken en filteren
+
+Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets.mjs` waarvoor gegevens bestaan, wordt een filter. Achter elke optie staat hoeveel campings je overhoudt als je die optie kiest. Een filter telt zichzelf daarbij niet mee. Kenmerken zonder gegevens staan onderaan het paneel genoemd. Ze worden filterbaar zodra de catalogus ze bevat.
+
+- **Standaardfilters:** *Peuterbad verwarmd* en *Alle buitenbaden verwarmd* staan aan bij het openen. Je zet ze uit met de chip of het vinkje. **Standaardfilters** zet ze terug. Een onverwarmd buitenpeuterbad telt als niet verwarmd. Natuurlijke zwemvijvers en sproeiplekken zonder bad tellen niet mee.
+- **Onbekend:** een camping zonder gegevens voor een kenmerk valt standaard buiten een actief filter. Met **ook onbekend tonen** blijft hij erin.
+- **Bereiken:** getallen zoals de afstand en de prijs hebben een van–tot-filter met een histogram. De grenzen tellen mee.
+- **Wensen:** de ster naast een ja/nee-kenmerk maakt er een wens van, met gewicht 1 tot 3. Een wens filtert niet. Hij bepaalt de volgorde bij **Beste match**, en de kaart toont welke wensen kloppen.
+- **Vrij zoeken:** zoekt in naam, land, regio, notities en tekstkenmerken. Alle woorden moeten voorkomen.
+- **Deelbare URL:** de zoekopdracht staat in de adresbalk, bijvoorbeeld `?country=Frankrijk,België&distanceKm=..600&wens=slides:2`. De terugknop gaat terug naar de vorige zoekopdracht.
+
 ## Verificatie
 
 Voer de JavaScript-tests uit en controleer de catalogus:
 
 ```sh
-node --test tests/app.test.mjs
+node --test tests/*.test.mjs
 node scripts/check-catalogue.mjs
 ```
 

@@ -5,7 +5,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const host = "127.0.0.1";
 const root = dirname(fileURLToPath(import.meta.url));
-const rootFiles = new Set(["/index.html", "/styles.css", "/startup.js", "/app.mjs", "/campings.json"]);
+const rootFiles = new Set(["/index.html", "/styles.css", "/startup.js", "/campings.json"]);
 const assetFolders = ["/src/", "/vendor/", "/photos/"];
 const contentTypes = new Map([
   [".html", "text/html"],
