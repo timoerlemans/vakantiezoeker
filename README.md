@@ -34,6 +34,8 @@ De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informat
 
 De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/). Onbevestigde gegevens hebben de waarde `null` en verschijnen als **Onbekend**. Prijzen voor zeven nachten en beschikbaarheid in week 34 zijn nog niet bevestigd.
 
+De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
+
 De vijf fictieve voorbeelden en hun gegenereerde afbeeldingen staan als testgegevens in `tests/fixtures/campings-demo.json` en `photos/`.
 
 ## Verificatie

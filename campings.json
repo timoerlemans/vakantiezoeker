@@ -25,7 +25,31 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.4704609%2C4.8780229"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · waterpark",
+        "url": "https://www.capfun.nl/camping-nederland-brabant-ponderosa-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/01.webp",
+          "caption": "Buitenbaden met waterglijbanen"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/03.webp",
+          "caption": "Verwarmd binnenzwembad"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/31.webp",
+          "caption": "Houten stacaravans met terras"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/07.webp",
+          "caption": "Stacaravans bij de speeltuin"
+        }
+      ]
+    }
   },
   {
     "id": "de-leistert",
@@ -57,7 +81,43 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.274693%2C5.931329"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "De Leistert · waterpret",
+        "url": "https://www.leistert.nl/waterpret"
+      },
+      "photos": [
+        {
+          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Faciliteiten/Subtropisch-zwembad/_1200x630_crop_center-center_82_none/Subtropisch-Zwembad-28.jpg?mtime=1737724538",
+          "caption": "Subtropisch binnenzwembad"
+        },
+        {
+          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Faciliteiten/Roeivijver-en-Dagstrand/_1200x630_crop_center-center_82_none/Roeivijver-dagstrand-De-Leistert-7.jpg?mtime=1737724174",
+          "caption": "Roeivijver met dagstrand",
+          "source": {
+            "label": "De Leistert · Roeivijver en dagstrand",
+            "url": "https://www.leistert.nl/faciliteiten/waterpret/roeivijver-dagstrand"
+          }
+        },
+        {
+          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Accommodaties/Camping-de-Leistert/Verhuuraccommodaties/6-persoons-Leistert-Lodge/Buiten/_640x320_crop_center-center_80_none/234767/6-persoons-Leistert-Lodge-14.1740750837.webp",
+          "caption": "Terras van de zespersoons Leistert Lodge",
+          "source": {
+            "label": "De Leistert · Leistert Lodge",
+            "url": "https://www.leistert.nl/camping/stacaravan"
+          }
+        },
+        {
+          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Accommodaties/Camping-de-Leistert/Verhuuraccommodaties/6-persoons-Leistert-Lodge/Binnen/_640x320_crop_center-center_80_none/234647/6-persoons-Leistert-Lodge-13.1774956974.webp",
+          "caption": "Interieur van de zespersoons Leistert Lodge",
+          "source": {
+            "label": "De Leistert · Leistert Lodge",
+            "url": "https://www.leistert.nl/camping/stacaravan"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "capfun-de-pekelinge",
@@ -81,7 +141,31 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.5567552%2C3.548164217"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en stacaravans",
+        "url": "https://www.capfun.nl/camping-pays_bas--de_pekelinge-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/01.webp",
+          "caption": "Buitenzwembad met waterspeeltuin"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/16.webp",
+          "caption": "Zwembad met schuifdak"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/09.webp",
+          "caption": "Stacaravans aan een speelveld"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/20.webp",
+          "caption": "Voorbeeld van een stacaravan met privéjacuzzi"
+        }
+      ]
+    }
   },
   {
     "id": "capfun-l-hirondelle",
@@ -109,7 +193,43 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.582225%2C5.124315"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "L’Hirondelle · waterpark",
+        "url": "https://www.lhirondelle.be/?lang=NL"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/01.webp",
+          "caption": "Waterpark met buitenbaden en glijbanen",
+          "source": {
+            "label": "Capfun · Camping L’Hirondelle",
+            "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/03.webp",
+          "caption": "Overdekt zwembad en waterspeelplek",
+          "source": {
+            "label": "Capfun · Camping L’Hirondelle",
+            "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.com/photos/hebergement/26122023-093134-num1-hebergement_id_8207.jpg",
+          "caption": "Stacaravan Resort Top Presta voor zes tot acht personen"
+        },
+        {
+          "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/11.webp",
+          "caption": "Houten stacaravan met terras",
+          "source": {
+            "label": "Capfun · Camping L’Hirondelle",
+            "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "papillon-country-resort",
@@ -141,7 +261,39 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.391956%2C7.049141"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Papillon Country Resort · Faciliteiten",
+        "url": "https://www.papilloncountryresort.com/nl/Faciliteiten/"
+      },
+      "photos": [
+        {
+          "src": "https://www.papilloncountryresort.com/files/box/small/Papillon-spotty-spray-park-klein.jpg",
+          "caption": "Waterspeeltuin met fonteinen"
+        },
+        {
+          "src": "https://www.papilloncountryresort.com/files/box/small/Papillon_country_resort_zwemvijver.jpg",
+          "caption": "Waterglijbaan bij de zwemvijver"
+        },
+        {
+          "src": "https://www.papilloncountryresort.com/files/holiday/accomodations/big/Cottage_Nexl_XL_zonder_lounge.jpg",
+          "caption": "Cottage Next XL met veranda",
+          "source": {
+            "label": "Papillon Country Resort · Cottage Next XL",
+            "url": "https://www.papilloncountryresort.com/nl/Accommodatie/Cottage-Next-XL/"
+          }
+        },
+        {
+          "src": "https://www.papilloncountryresort.com/files/holiday/accomodations/big/Cottage_Nexl_XL_zonder_lounge_2.jpg",
+          "caption": "Cottage Next XL vanaf de tuin",
+          "source": {
+            "label": "Papillon Country Resort · Cottage Next XL",
+            "url": "https://www.papilloncountryresort.com/nl/Accommodatie/Cottage-Next-XL/"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "capfun-de-fruithof",
@@ -165,7 +317,31 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.829535%2C6.857442"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · waterpark en stacaravans",
+        "url": "https://www.capfun.nl/camping-pays_bas--fruithof-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/01.webp",
+          "caption": "Buitenzwembad en waterglijbanen"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/02.webp",
+          "caption": "Zwemvijver met zandstrand"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/15.webp",
+          "caption": "Stacaravans met terrassen"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/06.webp",
+          "caption": "Stacaravans bij het water"
+        }
+      ]
+    }
   },
   {
     "id": "sandaya-parc-la-clusure",
@@ -193,7 +369,31 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.096668%2C5.285717"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "ANWB Camping · Cocoon Premium",
+        "url": "https://www.anwbcamping.nl/campings/camping-sandaya-parc-la-clusure"
+      },
+      "photos": [
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Luftaufnahme-des-Freibades-67c3b8e0-93d9-4856-a016-e7087d9f7c53.jpg?auto=compress",
+          "caption": "Buitenzwembad met ligstoelen"
+        },
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Luftaufnahme-des-Campingplatzes-fb94dacb-5e4b-4c31-9eb8-9cd21a909ddc.jpg?auto=compress",
+          "caption": "Luchtfoto van camping en stacaravans"
+        },
+        {
+          "src": "https://static.secureholiday.net/static/Pictures/2954/00000832829.jpg?width=800",
+          "caption": "Stacaravan Cocoon Premium"
+        },
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Terrasse-eines-Mobilheims-auf-dem-Campingplatz-df926e2e-ccd0-49be-b2f7-b89375f4744e.jpg?auto=compress",
+          "caption": "Terras van een stacaravan"
+        }
+      ]
+    }
   },
   {
     "id": "ardennen-camping-bertrix",
@@ -225,7 +425,31 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.838238%2C5.251751"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/ardennen-camping-bertrix"
+      },
+      "photos": [
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:ardennen-camping-bertrix/images/Ardennen-Camping-Bertrix---Blick-von-der-Terrasse-auf-de-Pool-dcaf1319-1441-4ef3-a7ba-abaac70b8ad3.jpg?auto=compress",
+          "caption": "Buitenzwembad bij het terras"
+        },
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:ardennen-camping-bertrix/images/Ardennen-Camping-Bertrix----Luftaufnahme-des-Campingplatzes-bei-Sonnenuntergang-c18298c9-ab55-4c48-a275-d6f943a7f515.jpg?auto=compress",
+          "caption": "Camping bij zonsondergang"
+        },
+        {
+          "src": "https://static.secureholiday.net/static/Pictures/3682/00000519736.jpg?width=800",
+          "caption": "Stacaravan Flores voor zes personen"
+        },
+        {
+          "src": "https://static.secureholiday.net/static/Pictures/3682/00001363371.jpg?width=800",
+          "caption": "Stacaravan Premium Flores voor zes personen"
+        }
+      ]
+    }
   },
   {
     "id": "hu-birkelt-village",
@@ -257,7 +481,39 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.785015%2C6.210217"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "hu Openair · waterpark",
+        "url": "https://birkelt.huopenair.com/facilities/water-park"
+      },
+      "photos": [
+        {
+          "src": "https://cdn.huopenair.com/huopenair/birkelt/shooting-2025/outdoor-swimming-pool-bk-2025.jpg",
+          "caption": "Ondiep buitenbad"
+        },
+        {
+          "src": "https://cdn.huopenair.com/huopenair/birkelt/shooting-2025/indoor-pool5-bk-2025.jpg",
+          "caption": "Zwembad onder de koepel"
+        },
+        {
+          "src": "https://cdn.huopenair.com/huopenair/birkelt/sistemazioni/2023/stay-premium/stay-premium-plus-1.jpg",
+          "caption": "Stacaravan hu stay Excellence XL",
+          "source": {
+            "label": "hu Openair · hu stay Excellence XL",
+            "url": "https://birkelt.huopenair.com/accommodations/hu-stay-excellence-xl"
+          }
+        },
+        {
+          "src": "https://cdn.huopenair.com/huopenair/birkelt/sistemazioni/2023/stay-premium/stay-premium-plus-4.jpg",
+          "caption": "Keuken van de hu stay Excellence XL",
+          "source": {
+            "label": "hu Openair · hu stay Excellence XL",
+            "url": "https://birkelt.huopenair.com/accommodations/hu-stay-excellence-xl"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "la-croix-du-vieux-pont",
@@ -293,7 +549,39 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.41114%2C3.11548"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Homair · camping en waterpark",
+        "url": "https://www.homair.com/en/campsite/la-croix-du-vieux-pont"
+      },
+      "photos": [
+        {
+          "src": "https://cdn-2.homair.com/photos/france/picardie/berny-riviere/la-croix-du-vieux-pont_262760.jpg",
+          "caption": "Overdekt zwembad"
+        },
+        {
+          "src": "https://cdn-2.homair.com/hopal_v2/hv/images/2025-08/aire-de-jeux-OK.jpg?width=486&height=365",
+          "caption": "Speeltuin op de camping"
+        },
+        {
+          "src": "https://www.la-croix-du-vieux-pont.com/wp-content/uploads/sites/8/2021/04/homair_080822_2048px-768x512.jpg",
+          "caption": "Stacaravans tussen het groen",
+          "source": {
+            "label": "La Croix du Vieux Pont · Stacaravans",
+            "url": "https://www.la-croix-du-vieux-pont.com/en/mobile-homes/"
+          }
+        },
+        {
+          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/5cb06a2927df4.webp?version=1708943003",
+          "caption": "Woonkamer van de Premium Lounge",
+          "source": {
+            "label": "Roan · Premium Lounge",
+            "url": "https://www.roan.be/premium-lounge-13"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "capfun-la-dune-fleurie",
@@ -321,7 +609,35 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.318075%2C1.582771"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en waterpark",
+        "url": "https://www.capfun.nl/camping-france-picardie-dune_fleurie-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/01.webp",
+          "caption": "Waterpark met zwembaden en glijbanen"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/07.webp",
+          "caption": "Overdekt zwembad"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/05.webp",
+          "caption": "Stacaravans bij de kinderspeeltuin"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/06042020-040556-num3-hebergement_id_3974.jpg",
+          "caption": "Slaapkamer in de Falabraque Tip Top Presta",
+          "source": {
+            "label": "Capfun · Falabraque Tip Top Presta",
+            "url": "https://www.capfun.nl/hebergements-dune_fleurie-39-1595-NL.html"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "capfun-la-mirabelle",
@@ -349,7 +665,39 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.298659%2C6.270373"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Capfun · camping en stacaravans",
+        "url": "https://www.capfun.nl/camping-la_mirabelle-NL.html"
+      },
+      "photos": [
+        {
+          "src": "https://www.capfun.nl/photo/MIRABELLE/Web/grandes1280/01.webp",
+          "caption": "Waterpark en meer"
+        },
+        {
+          "src": "https://www.capfun.nl/photo/MIRABELLE/Web/grandes1280/13.webp",
+          "caption": "Overdekt zwembad met waterspeeltoestellen"
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/11092025-021648-num1-hebergement_id_2918.jpg",
+          "caption": "Raoul-stacaravan",
+          "source": {
+            "label": "Capfun · Raoul",
+            "url": "https://www.capfun.nl/hebergements-la_mirabelle-31-6593-NL.html"
+          }
+        },
+        {
+          "src": "https://www.capfun.nl/photos/hebergement/11092025-021705-num3-hebergement_id_2918.jpg",
+          "caption": "Interieur van de Raoul-stacaravan",
+          "source": {
+            "label": "Capfun · Raoul",
+            "url": "https://www.capfun.nl/hebergements-la_mirabelle-31-6593-NL.html"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "flower-camping-vitamin",
@@ -385,7 +733,31 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.900277777777774%2C1.0744444444444445"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Normandie Tourisme · Flower Camping Vitamin",
+        "url": "https://en.normandie-tourisme.fr/campsites-and-caravaning/flower-camping-vitamin/"
+      },
+      "photos": [
+        {
+          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/f124fdcded1f1af9.webp",
+          "caption": "Overdekt binnenzwembad"
+        },
+        {
+          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/1e4fb4a3e077f987.webp",
+          "caption": "Kinderbad met waterspeeltoestellen"
+        },
+        {
+          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/c78dbd04aeb7c77e.webp",
+          "caption": "Stacaravan met overdekt terras"
+        },
+        {
+          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/a4a04ac64d793f57.webp",
+          "caption": "Kampeerplaatsen tussen de hagen"
+        }
+      ]
+    }
   },
   {
     "id": "sudsee-camp",
@@ -417,7 +789,43 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.93191667%2C9.96506667"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Eurocamp · zwemmen en camping",
+        "url": "https://www.eurocamp.nl/camping/duitsland/luneburger-heide/camping-sudsee-camp"
+      },
+      "photos": [
+        {
+          "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_GE019_homair_205300_rwpjm4.jpg?_a=BAVMn6E80",
+          "caption": "Overdekt golfslagbad"
+        },
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:suedsee-camp/images/Suedsee-Camp---Campingplatz-aus-der-Vogelperspektive-c6075529-c90f-4e21-8b52-7512d3189283.jpg?auto=compress",
+          "caption": "Luchtfoto van camping en zwemmeer",
+          "source": {
+            "label": "ANWB Camping · accommodaties",
+            "url": "https://www.anwbcamping.nl/campings/suedsee-camp"
+          }
+        },
+        {
+          "src": "https://www.suedsee-camp.de/fileadmin/user_upload/Vermietung/Chalets/chalets_typ3_768x768_01.webp",
+          "caption": "Chalet type 3",
+          "source": {
+            "label": "Südsee-Camp · Chalets",
+            "url": "https://www.suedsee-camp.de/en/accommodations/chalets"
+          }
+        },
+        {
+          "src": "https://www.pincamp.de/campsites/prn:campsite:suedsee-camp/images/Suedsee-Camp---Mobilheime-mit-Terrasse-und-Blick-auf-den-See-caded8d4-dce0-40e9-bba4-470ce1d554b1.jpg?auto=compress",
+          "caption": "Stacaravans met terras aan het water",
+          "source": {
+            "label": "ANWB Camping · accommodaties",
+            "url": "https://www.anwbcamping.nl/campings/suedsee-camp"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "domaine-des-bans",
@@ -449,7 +857,39 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.168902122424065%2C6.880018185269628"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Eurocamp · waterpark",
+        "url": "https://www.eurocamp.nl/camping/frankrijk/vogezen/camping-domaine-des-bans"
+      },
+      "photos": [
+        {
+          "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_ds_domaine-des-bans-pool_waterslides_01_zfkg5m.jpg?_a=BAVMn6E80",
+          "caption": "Zwembad met waterglijbanen"
+        },
+        {
+          "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203574_rx2fyo.jpg?_a=BAVMn6E80",
+          "caption": "Camping Domaine des Bans"
+        },
+        {
+          "src": "https://www.domaine-des-bans.fr/wp-content/uploads/2024/09/1_exterieur_cottage_premium_6p_3ch_avec_spa-1-1024x768.jpg",
+          "caption": "Premium-cottage met privéspa",
+          "source": {
+            "label": "Domaine des Bans · Accommodaties",
+            "url": "https://www.domaine-des-bans.fr/hebergement/"
+          }
+        },
+        {
+          "src": "https://www.domaine-des-bans.fr/wp-content/uploads/2024/09/2025_Romanee_Domaine_des_Bans_Cottage_6p_3ch_4fl_001-1024x683.jpg",
+          "caption": "Cottage voor zes personen met drie slaapkamers",
+          "source": {
+            "label": "Domaine des Bans · Accommodaties",
+            "url": "https://www.domaine-des-bans.fr/hebergement/"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "sandaya-cote-de-nacre",
@@ -481,6 +921,38 @@
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.325806%2C-0.390444"
       }
-    ]
+    ],
+    "gallery": {
+      "source": {
+        "label": "Vacansoleil · camping en waterpark",
+        "url": "https://www.vacansoleil.be/nl/camping/frankrijk/normandie/saint-aubin-sur-mer/camping-sandaya-cote-de-nacre-75814/"
+      },
+      "photos": [
+        {
+          "src": "https://static5.vacansoleil.com/ws-photos/FRANCE/saint-aubin-sur-mer/residences/camping-sandaya-cote-de-nacre/camping-sandaya-cote-de-nacre26.jpeg?w=467&h=240&nw=1&crop=1",
+          "caption": "Waterpark van Sandaya Côte de Nacre"
+        },
+        {
+          "src": "https://static5.vacansoleil.com/ws-photos/FRANCE/saint-aubin-sur-mer/residences/camping-sandaya-cote-de-nacre/camping-sandaya-cote-de-nacre12.jpeg?w=700&h=480&nw=1&crop=1",
+          "caption": "Camping en kust vanuit de lucht"
+        },
+        {
+          "src": "https://img.sandayagroupe.eu/images/_aliases/banner_accomodation_1024x682/5/4/3/2/32345-67-fre-FR/ae79fd52199e-Web_crop-CDN_10_Cottage_Nautilus_6p_3ch_premium_005.jpg",
+          "caption": "Cottage Nautilus Premium voor zes personen",
+          "source": {
+            "label": "Sandaya · Nautilus Premium",
+            "url": "https://www.sandaya.co.uk/our-campsites/cote-de-nacre/rental-units/10213"
+          }
+        },
+        {
+          "src": "https://www.campings.com/img/_/square-medium/85593/283193/c807dda0-7f2f-4ad6-9496-50462aaaf4fe.jpg/camping-sandaya-la-cote-de-nacre-85593-mobilhome-6-personnes-cottage-nautilus-6p-3ch-2sdb-premium-2.jpg",
+          "caption": "Cottage Nautilus Premium",
+          "source": {
+            "label": "Campings.com · Cottage Nautilus",
+            "url": "https://www.campings.com/fr/camping/camping-sandaya-la-cote-de-nacre-85593"
+          }
+        }
+      ]
+    }
   }
 ]

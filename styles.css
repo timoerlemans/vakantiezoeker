@@ -400,10 +400,26 @@ fieldset legend {
 }
 
 .photo-tile img {
-  position: absolute;
   display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-mosaic img {
+  position: absolute;
   width: 300%;
   height: 200%;
+  object-fit: fill;
+}
+
+.photo-unavailable {
+  display: grid;
+  place-items: center;
+  padding: 8px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: center;
 }
 
 .photo-viewer {
@@ -435,13 +451,30 @@ fieldset legend {
 }
 
 .photo-viewer-image {
-  width: min(100%, 64vh);
+  width: min(100%, 76vh);
   margin-inline: auto;
 }
 
+.photo-viewer-image .photo-tile:not(.photo-mosaic) {
+  aspect-ratio: 4 / 3;
+}
+
+.photo-viewer-image .photo-tile:not(.photo-mosaic) img {
+  object-fit: contain;
+}
+
 .photo-viewer-caption {
-  margin: 10px 0;
+  margin: 10px 0 4px;
   color: var(--muted);
+}
+
+.photo-viewer-source {
+  color: var(--green);
+  font-size: 0.85rem;
+}
+
+.photo-viewer-controls {
+  margin-top: 10px;
 }
 
 .photo-viewer button {

@@ -66,6 +66,19 @@ test("the live catalogue contains real campings with unique IDs and HTTPS source
       assert.ok(source.label.trim(), camping.id);
       assert.equal(new URL(source.url).protocol, "https:", camping.id);
     }
+    const gallery = camping.gallery;
+    assert.ok(gallery?.photos?.length >= 3, `${camping.id} heeft minder dan drie foto’s`);
+    assert.ok(gallery.source.label.trim(), camping.id);
+    assert.equal(new URL(gallery.source.url).protocol, "https:", camping.id);
+    assert.equal(new Set(gallery.photos.map(({ src }) => src)).size, gallery.photos.length, camping.id);
+    for (const { src, caption, source } of gallery.photos) {
+      assert.equal(new URL(src).protocol, "https:", camping.id);
+      assert.ok(caption.trim(), camping.id);
+      if (source) {
+        assert.ok(source.label.trim(), camping.id);
+        assert.equal(new URL(source.url).protocol, "https:", camping.id);
+      }
+    }
   }
 });
 

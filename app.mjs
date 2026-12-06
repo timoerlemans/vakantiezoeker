@@ -85,33 +85,48 @@ function formatPrice(price) {
   }).format(price);
 }
 
-function createPhoto(gallery, index, lazy = false) {
+function galleryPhotos(gallery) {
+  return gallery?.photos ?? gallery?.captions?.map((caption, tileIndex) => ({
+    src: gallery.src,
+    caption,
+    tileIndex,
+  })) ?? [];
+}
+
+function createPhoto({ src, caption, tileIndex }, lazy = false) {
   const tile = document.createElement("span");
   tile.className = "photo-tile";
 
   const image = document.createElement("img");
-  image.src = gallery.src;
-  image.alt = gallery.captions[index];
+  image.alt = caption;
   image.decoding = "async";
+  image.referrerPolicy = "no-referrer";
   if (lazy) image.loading = "lazy";
-  image.style.left = `${-(index % 3) * 100}%`;
-  image.style.top = `${-Math.floor(index / 3) * 100}%`;
+  if (tileIndex !== undefined) {
+    tile.classList.add("photo-mosaic");
+    image.style.left = `${-(tileIndex % 3) * 100}%`;
+    image.style.top = `${-Math.floor(tileIndex / 3) * 100}%`;
+  }
+  image.addEventListener("error", () => {
+    tile.classList.add("photo-unavailable");
+    tile.textContent = "Foto tijdelijk niet beschikbaar";
+  });
+  image.src = src;
   tile.append(image);
   return tile;
 }
 
-function createGallery(camping, openPhotos) {
-  const { gallery } = camping;
+function createGallery(camping, photos, openPhotos) {
   const section = document.createElement("div");
   section.className = "card-gallery";
 
   const thumbnails = document.createElement("div");
   thumbnails.className = "photo-thumbnails";
-  gallery.captions.slice(0, 3).forEach((caption, index) => {
+  photos.slice(0, 3).forEach((photo, index) => {
     const button = document.createElement("button");
     button.type = "button";
-    button.setAttribute("aria-label", `Vergroot foto: ${caption}`);
-    button.append(createPhoto(gallery, index, true));
+    button.setAttribute("aria-label", `Vergroot foto: ${photo.caption}`);
+    button.append(createPhoto(photo, true));
     button.addEventListener("click", () => openPhotos(camping, index));
     thumbnails.append(button);
   });
@@ -119,7 +134,7 @@ function createGallery(camping, openPhotos) {
   const allPhotos = document.createElement("button");
   allPhotos.type = "button";
   allPhotos.className = "text-button";
-  allPhotos.textContent = `Bekijk alle ${gallery.captions.length} foto’s`;
+  allPhotos.textContent = photos.length === 1 ? "Bekijk foto" : `Bekijk alle ${photos.length} foto’s`;
   allPhotos.addEventListener("click", () => openPhotos(camping, 0));
   section.append(thumbnails, allPhotos);
   return section;
@@ -129,18 +144,28 @@ function initializePhotoViewer(dialog) {
   const title = dialog.querySelector("#photo-viewer-title");
   const image = dialog.querySelector(".photo-viewer-image");
   const caption = dialog.querySelector(".photo-viewer-caption");
+  const sourceLink = dialog.querySelector(".photo-viewer-source");
   const previous = dialog.querySelector(".photo-previous");
   const next = dialog.querySelector(".photo-next");
-  let gallery;
+  let photos;
+  let gallerySource;
   let index;
 
   function showPhoto() {
-    image.replaceChildren(createPhoto(gallery, index));
-    caption.textContent = `${index + 1} / ${gallery.captions.length} · ${gallery.captions[index]}`;
+    const photo = photos[index];
+    image.replaceChildren(createPhoto(photo));
+    caption.textContent = `${index + 1} / ${photos.length} · ${photo.caption}`;
+
+    const source = photo.source ?? gallerySource;
+    sourceLink.hidden = !source;
+    if (source) {
+      sourceLink.href = source.url;
+      sourceLink.textContent = `Fotobron: ${source.label}`;
+    }
   }
 
   function step(direction) {
-    const count = gallery.captions.length;
+    const count = photos.length;
     index = (index + direction + count) % count;
     showPhoto();
   }
@@ -154,10 +179,11 @@ function initializePhotoViewer(dialog) {
   });
 
   return (camping, firstIndex) => {
-    gallery = camping.gallery;
+    photos = galleryPhotos(camping.gallery);
+    gallerySource = camping.gallery.source;
     index = firstIndex;
     title.textContent = camping.name;
-    previous.hidden = next.hidden = gallery.captions.length < 2;
+    previous.hidden = next.hidden = photos.length < 2;
     showPhoto();
     dialog.showModal();
   };
@@ -224,8 +250,9 @@ function createCampingCard(camping, openPhotos) {
   details.append(extraFacts);
 
   article.append(heading, country, facts);
-  if (camping.gallery?.captions.length) {
-    article.append(createGallery(camping, openPhotos));
+  const photos = galleryPhotos(camping.gallery);
+  if (photos.length) {
+    article.append(createGallery(camping, photos, openPhotos));
   }
   article.append(details);
   return article;
