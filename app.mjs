@@ -11,23 +11,25 @@ export function formatFact(value) {
 export function filterCampings(campings, filters = {}) {
   const {
     country = "",
+    excludedCountries = [],
+    minDistanceKm = null,
     maxDistanceKm = null,
     requiredFeatures = [],
     requiredAccommodation = [],
   } = filters;
   const requirements = [...requiredFeatures, ...requiredAccommodation];
+  const excluded = new Set(excludedCountries);
+  const hasDistanceBounds = minDistanceKm !== null || maxDistanceKm !== null;
 
   return campings.filter((camping) => {
-    if (country === UNKNOWN_COUNTRY_FILTER) {
-      if (camping.country !== null && camping.country !== undefined) return false;
-    } else if (country && camping.country !== country) {
-      return false;
-    }
+    const campingCountry = camping.country ?? UNKNOWN_COUNTRY_FILTER;
+    if (country && campingCountry !== country) return false;
+    if (excluded.has(campingCountry)) return false;
 
-    if (maxDistanceKm !== null && maxDistanceKm !== undefined) {
-      if (camping.distanceKm === null || camping.distanceKm === undefined) return false;
-      if (camping.distanceKm > maxDistanceKm) return false;
-    }
+    const distance = camping.distanceKm;
+    if (hasDistanceBounds && !Number.isFinite(distance)) return false;
+    if (minDistanceKm !== null && distance < minDistanceKm) return false;
+    if (maxDistanceKm !== null && distance > maxDistanceKm) return false;
 
     return requirements.every((field) => camping[field] === true);
   });
@@ -301,32 +303,39 @@ function createCampingCard(camping, openPhotos, arrivalDate) {
 function readFilters(form) {
   const checkedValues = (name) => [...form.querySelectorAll(`input[name="${name}"]:checked`)]
     .map((input) => input.value);
+  const minDistance = form.elements.minDistance;
+  const maxDistance = form.elements.maxDistance;
 
   return {
-    country: form.elements.country.value,
-    maxDistanceKm: form.elements.maxDistance.value === ""
-      ? null
-      : Number(form.elements.maxDistance.value),
+    excludedCountries: [...form.querySelectorAll('input[name="country"]:not(:checked)')]
+      .map((input) => input.value),
+    minDistanceKm: minDistance.value !== "" && minDistance.validity.valid ? minDistance.valueAsNumber : null,
+    maxDistanceKm: maxDistance.value === "" ? null : Number(maxDistance.value),
     requiredFeatures: checkedValues("feature"),
     requiredAccommodation: checkedValues("accommodation"),
   };
 }
 
-function populateCountries(select, campings) {
+function populateCountries(fieldset, campings) {
   const countries = [...new Set(campings.map((camping) => camping.country ?? UNKNOWN_COUNTRY_FILTER))]
     .sort((left, right) => left.localeCompare(right, "nl"));
 
   for (const country of countries) {
-    const option = document.createElement("option");
-    option.value = country;
-    option.textContent = country === UNKNOWN_COUNTRY_FILTER ? "Onbekend land" : country;
-    select.append(option);
+    const label = document.createElement("label");
+    label.className = "check-row";
+    const input = document.createElement("input");
+    input.type = "checkbox";
+    input.name = "country";
+    input.value = country;
+    input.defaultChecked = true;
+    label.append(input, country === UNKNOWN_COUNTRY_FILTER ? "Onbekend land" : country);
+    fieldset.append(label);
   }
 }
 
 async function initialize() {
   const form = document.querySelector("#filters");
-  const countrySelect = form.elements.country;
+  const countryFilters = document.querySelector("#country-filters");
   const sortSelect = document.querySelector("#sort-order");
   const arrivalSelect = document.querySelector("#price-arrival");
   const list = document.querySelector("#camping-list");
@@ -339,10 +348,11 @@ async function initialize() {
     if (!response.ok) throw new Error(`Laden mislukt (${response.status})`);
     const catalogue = await response.json();
     const campings = filterCampings(catalogue, { requiredFeatures: REQUIRED_POOL_FEATURES });
-    populateCountries(countrySelect, campings);
+    populateCountries(countryFilters, campings);
 
     const render = () => {
-      const filtered = filterCampings(campings, readFilters(form));
+      const filters = readFilters(form);
+      const filtered = filterCampings(campings, filters);
       const arrivalDate = arrivalSelect.value;
       const ordered = sortCampings(filtered, sortSelect.value, arrivalDate);
       const cards = ordered.map((camping) => createCampingCard(camping, openPhotos, arrivalDate));
@@ -355,14 +365,21 @@ async function initialize() {
       if (count === 0) {
         const empty = document.createElement("p");
         empty.className = "empty-state";
-        empty.textContent = campings.length
-          ? "Geen campings voldoen aan deze filters."
-          : "Voor geen van de campings is bevestigd dat het peuterbad en alle buitenbaden verwarmd zijn.";
+        const { minDistanceKm, maxDistanceKm } = filters;
+        const reversedDistance = minDistanceKm !== null && maxDistanceKm !== null && minDistanceKm > maxDistanceKm;
+        if (!campings.length) {
+          empty.textContent = "Voor geen van de campings is bevestigd dat het peuterbad en alle buitenbaden verwarmd zijn.";
+        } else if (reversedDistance) {
+          empty.textContent = "De minimumafstand is hoger dan de maximumafstand.";
+        } else {
+          empty.textContent = "Geen campings voldoen aan deze filters.";
+        }
         list.append(empty);
       }
     };
 
-    form.addEventListener("change", render);
+    form.addEventListener("input", render);
+    form.addEventListener("submit", (event) => event.preventDefault());
     form.addEventListener("reset", () => requestAnimationFrame(render));
     sortSelect.addEventListener("change", render);
     arrivalSelect.addEventListener("change", render);

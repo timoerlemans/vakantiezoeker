@@ -45,21 +45,25 @@
             <p class="filter-requirement">Het peuterbad en alle buitenbaden moeten verwarmd zijn.</p>
 
             <form id="filters">
-              <div class="control-group">
-                <label for="country">Land</label>
-                <select id="country" name="country">
-                  <option value="">Alle landen</option>
-                </select>
-              </div>
+              <fieldset>
+                <legend>Afstand vanaf Rijen</legend>
+                <div class="control-group">
+                  <label for="min-distance">Minimumafstand (km)</label>
+                  <input id="min-distance" name="minDistance" type="number" min="0" step="1" inputmode="numeric" placeholder="Geen minimum">
+                </div>
+                <div class="control-group">
+                  <label for="max-distance">Maximumafstand</label>
+                  <select id="max-distance" name="maxDistance">
+                    <option value="">Geen maximum</option>
+                    <option value="600">Maximaal 600 km · voorkeur</option>
+                    <option value="700">Maximaal 700 km</option>
+                  </select>
+                </div>
+              </fieldset>
 
-              <div class="control-group">
-                <label for="max-distance">Afstand vanaf Rijen</label>
-                <select id="max-distance" name="maxDistance">
-                  <option value="">Alle afstanden</option>
-                  <option value="600">Maximaal 600 km · voorkeur</option>
-                  <option value="700">Maximaal 700 km</option>
-                </select>
-              </div>
+              <fieldset id="country-filters">
+                <legend>Landen</legend>
+              </fieldset>
 
               <fieldset>
                 <legend>Voorzieningen</legend>

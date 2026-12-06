@@ -33,6 +33,47 @@ test("combined filters require known matching facility and accommodation facts",
   assert.deepEqual(result.map((camping) => camping.id), ["match"]);
 });
 
+test("distance filters include both boundaries and exclude unknown distances", () => {
+  const campings = [
+    { id: "unknown", distanceKm: null },
+    { id: "missing" },
+    { id: "at-start", distanceKm: 0 },
+    { id: "too-near", distanceKm: 99 },
+    { id: "at-minimum", distanceKm: 100 },
+    { id: "at-maximum", distanceKm: 600 },
+    { id: "too-far", distanceKm: 601 },
+  ];
+
+  const inRange = filterCampings(campings, { minDistanceKm: 100, maxDistanceKm: 600 });
+  assert.deepEqual(inRange.map(({ id }) => id), ["at-minimum", "at-maximum"]);
+  assert.deepEqual(filterCampings(campings, { minDistanceKm: 0 }).map(({ id }) => id), [
+    "at-start", "too-near", "at-minimum", "at-maximum", "too-far",
+  ]);
+  assert.deepEqual(filterCampings(campings, { minDistanceKm: 601, maxDistanceKm: 600 }), []);
+  assert.deepEqual(filterCampings(campings), campings);
+});
+
+test("multiple country exclusions combine with distance and facility filters", () => {
+  const campings = [
+    { id: "excluded-near", country: "Nederland", distanceKm: 200, pool: true },
+    { id: "excluded-far", country: "België", distanceKm: 450, pool: true },
+    { id: "included", country: "Frankrijk", distanceKm: 600, pool: true },
+    { id: "no-pool", country: "Frankrijk", distanceKm: 605, pool: false },
+    { id: "below-minimum", country: "Frankrijk", distanceKm: 199, pool: true },
+    { id: "unknown-country", country: null, distanceKm: 450, pool: true },
+  ];
+
+  const result = filterCampings(campings, {
+    excludedCountries: ["Nederland", "België", "__unknown__"],
+    minDistanceKm: 200,
+    requiredFeatures: ["pool"],
+  });
+  assert.deepEqual(result.map(({ id }) => id), ["included"]);
+  assert.deepEqual(filterCampings(campings, {
+    excludedCountries: ["Nederland", "België", "Frankrijk", "__unknown__"],
+  }), []);
+});
+
 test("distance sorting defaults to shortest first and leaves unknown distances last", () => {
   const campings = [
     { id: "unknown", distanceKm: null },
