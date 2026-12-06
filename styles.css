@@ -172,12 +172,6 @@ h1 {
   margin-bottom: 16px;
 }
 
-.filter-requirement {
-  margin: 0 0 16px;
-  color: var(--secondary);
-  font-size: 0.875rem;
-}
-
 .filter-heading h2,
 .results-heading h2 {
   margin-bottom: 0;
@@ -210,7 +204,8 @@ fieldset legend {
 }
 
 select,
-input[type="number"] {
+input[type="number"],
+input[type="search"] {
   width: 100%;
   min-width: 0;
   min-height: 44px;
@@ -548,6 +543,269 @@ fieldset legend {
   margin: 0;
 }
 
+/* Filterpaneel */
+
+.filter-panel {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+input[type="search"] {
+  padding-inline-end: 12px;
+}
+
+.wish-hint {
+  margin: 8px 0 4px;
+}
+
+.filter-group {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.filter-group > summary {
+  padding: 4px 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.group-active-count {
+  color: var(--green);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.filter-items {
+  display: grid;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.filter-items fieldset {
+  margin: 4px 0 0;
+}
+
+.filter-items fieldset legend {
+  margin-bottom: 4px;
+}
+
+.facet-line {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.option-label {
+  flex: 1 1 auto;
+}
+
+.facet-line .check-row {
+  flex: 1 1 auto;
+}
+
+.option-count {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.check-row.is-empty {
+  color: #9aa59f;
+  cursor: default;
+}
+
+.facet-help {
+  margin: 2px 0 0 24px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+.unknown-row {
+  margin: 4px 0 0 24px;
+  font-size: 0.8125rem;
+}
+
+.unknown-row[hidden] {
+  display: none;
+}
+
+.wish-button {
+  flex: 0 0 auto;
+  min-width: 28px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: #9aa59f;
+  font-size: 0.9375rem;
+  line-height: 1.2;
+  letter-spacing: -0.1em;
+  cursor: pointer;
+}
+
+.wish-button:hover,
+.wish-button.is-wish {
+  color: #b7791f;
+}
+
+.facet-unit {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.histogram {
+  display: flex;
+  gap: 2px;
+  align-items: flex-end;
+  height: 32px;
+  padding-bottom: 1px;
+  border-bottom: 1px solid var(--line);
+}
+
+.histogram-bar {
+  flex: 1 1 0;
+  border-radius: 2px 2px 0 0;
+  background: #8db59b;
+}
+
+.histogram-bar.is-outside {
+  background: var(--line);
+}
+
+.range-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.range-field {
+  display: grid;
+  gap: 2px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.range-field input {
+  min-height: 36px;
+  padding: 4px 8px;
+}
+
+.show-more {
+  justify-self: start;
+  padding-bottom: 0;
+}
+
+/* Actieve filters en wensen */
+
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 12px;
+}
+
+.active-filters[hidden] {
+  display: none;
+}
+
+.filter-chip {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid #b9cfc0;
+  border-radius: 999px;
+  background: var(--green-pale);
+  color: var(--ink);
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+.filter-chip:hover .chip-remove {
+  color: var(--ink);
+}
+
+.chip-remove {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.chip-default {
+  border-style: dashed;
+  background: var(--paper);
+}
+
+.chip-wish {
+  border-color: #e2c48f;
+  background: #fbf3e4;
+}
+
+.clear-all {
+  padding: 4px 0;
+}
+
+.wish-summary {
+  margin: 0 0 12px;
+}
+
+.wish-score {
+  margin: 0 0 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.wish-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8125rem;
+}
+
+.wish-met {
+  color: var(--green);
+}
+
+.wish-missing {
+  color: #a0473b;
+}
+
+.wish-unknown {
+  color: var(--muted);
+}
+
+.fact-filtered dt {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.fact-unknown dd {
+  color: var(--muted);
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.relaxations {
+  display: grid;
+  justify-items: center;
+  gap: 0;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -573,6 +831,8 @@ fieldset legend {
   }
 
   .filter-panel {
+    position: static;
+    max-height: none;
     padding: 16px;
   }
 

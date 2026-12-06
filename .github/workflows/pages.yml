@@ -5,7 +5,6 @@ on:
   push:
     branches: [main]
     paths:
-      - app.mjs
       - campings.json
       - index.html
       - startup.js
@@ -30,7 +29,7 @@ jobs:
       - name: Verzamel sitebestanden
         run: |
           mkdir public
-          cp app.mjs campings.json index.html startup.js styles.css public/
+          cp campings.json index.html startup.js styles.css public/
           cp -r src public/
           if [ -d vendor ]; then cp -r vendor public/; fi
       - uses: actions/upload-pages-artifact@v3

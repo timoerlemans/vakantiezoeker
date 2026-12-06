@@ -39,47 +39,10 @@
           <aside class="filter-panel" aria-labelledby="filter-title">
             <div class="filter-heading">
               <h2 id="filter-title">Filters</h2>
-              <button id="reset-filters" class="text-button" type="button">Wis filters</button>
+              <button id="reset-filters" class="text-button" type="button">Standaardfilters</button>
             </div>
 
-            <p class="filter-requirement">Het peuterbad en alle buitenbaden moeten verwarmd zijn.</p>
-
-            <form id="filters">
-              <fieldset>
-                <legend>Afstand vanaf Rijen</legend>
-                <div class="control-group">
-                  <label for="min-distance">Minimumafstand (km)</label>
-                  <input id="min-distance" name="minDistance" type="number" min="0" step="1" inputmode="numeric" placeholder="Geen minimum">
-                </div>
-                <div class="control-group">
-                  <label for="max-distance">Maximumafstand</label>
-                  <select id="max-distance" name="maxDistance">
-                    <option value="">Geen maximum</option>
-                    <option value="600">Maximaal 600 km · voorkeur</option>
-                    <option value="700">Maximaal 700 km</option>
-                  </select>
-                </div>
-              </fieldset>
-
-              <fieldset id="country-filters">
-                <legend>Landen</legend>
-              </fieldset>
-
-              <fieldset>
-                <legend>Voorzieningen</legend>
-                <label class="check-row"><input type="checkbox" name="feature" value="pool"> Zwembad</label>
-                <label class="check-row"><input type="checkbox" name="feature" value="slides"> Glijbanen</label>
-                <label class="check-row"><input type="checkbox" name="feature" value="toddlerWaterPark"> Peuterwaterpark</label>
-              </fieldset>
-
-              <fieldset>
-                <legend>Accommodatie</legend>
-                <label class="check-row"><input type="checkbox" name="accommodation" value="mobileHome3Bedrooms"> Mobile home met 3 slaapkamers</label>
-                <label class="check-row"><input type="checkbox" name="accommodation" value="airConditioning"> Airco bij 3 slaapkamers</label>
-              </fieldset>
-
-              <p class="filter-hint">Een camping verschijnt alleen als alle aangevinkte wensen bevestigd zijn.</p>
-            </form>
+            <form id="filters" class="filter-form" role="search" aria-label="Campings filteren"></form>
           </aside>
 
           <section class="results" aria-labelledby="results-title">
@@ -91,21 +54,16 @@
               <div class="results-controls">
                 <div class="sort-control">
                   <label for="price-arrival">Periode voor de prijs</label>
-                  <select id="price-arrival">
-                    <option value="2027-08-21">Za 21–28 aug</option>
-                    <option value="2027-08-23">Ma 23–30 aug</option>
-                  </select>
+                  <select id="price-arrival"></select>
                 </div>
                 <div class="sort-control">
                   <label for="sort-order">Sorteren op</label>
-                  <select id="sort-order" name="sort-order">
-                    <option value="distance">Kortste afstand</option>
-                    <option value="price-asc">Laagste prijs</option>
-                    <option value="price-desc">Hoogste prijs</option>
-                  </select>
+                  <select id="sort-order" name="sort-order"></select>
                 </div>
               </div>
             </div>
+
+            <div id="active-filters" class="active-filters" aria-label="Actieve filters" hidden></div>
 
             <p class="price-context">Huurprijzen voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. Gecontroleerd op 6 december 2026. Administratiekosten en toeristenbelasting kunnen erbij komen.</p>
 

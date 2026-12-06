@@ -3,124 +3,16 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { runInNewContext } from "node:vm";
 
-import { filterCampings, formatFact, sortCampings } from "../app.mjs";
 import { coverageReport, validateCatalogue } from "../scripts/check-catalogue.mjs";
 import { migrateCamping, photoCategory } from "../scripts/migrate-v1.mjs";
 import { FACETS, GROUPS, averageReview, factValue } from "../src/facets.mjs";
-
-// Bouwt een camping in schema v2 uit losse kenmerken: { id, country, ...facts }.
-function camping({ id, country, priceQuotes, ...facts }) {
-  return {
-    id,
-    country,
-    priceQuotes,
-    facts: Object.fromEntries(Object.entries(facts).map(([key, value]) => [key, { value }])),
-  };
-}
-const v2 = (list) => list.map(camping);
+import { formatFact } from "../src/ui/format.mjs";
 
 test("unknown facts display as Onbekend and remain distinct from Nee", () => {
   assert.equal(formatFact(null), "Onbekend");
   assert.equal(formatFact(undefined), "Onbekend");
   assert.equal(formatFact(false), "Nee");
   assert.equal(formatFact(true), "Ja");
-});
-
-test("combined filters require known matching facility and accommodation facts", () => {
-  const campings = v2([
-    { id: "match", country: "Frankrijk", distanceKm: 590, pool: true, slides: true, mobileHome3Bedrooms: true, airConditioning: true },
-    { id: "too-far", country: "Frankrijk", distanceKm: 601, pool: true, slides: true, mobileHome3Bedrooms: true, airConditioning: true },
-    { id: "unknown-distance", country: "Frankrijk", distanceKm: null, pool: true, slides: true, mobileHome3Bedrooms: true, airConditioning: true },
-    { id: "unknown-facility", country: "Frankrijk", distanceKm: 500, pool: null, slides: true, mobileHome3Bedrooms: true, airConditioning: true },
-    { id: "no-slides", country: "Frankrijk", distanceKm: 500, pool: true, slides: false, mobileHome3Bedrooms: true, airConditioning: true },
-    { id: "wrong-country", country: "België", distanceKm: 500, pool: true, slides: true, mobileHome3Bedrooms: true, airConditioning: true },
-    { id: "unknown-accommodation", country: "Frankrijk", distanceKm: 500, pool: true, slides: true, mobileHome3Bedrooms: true, airConditioning: null },
-  ]);
-
-  const result = filterCampings(campings, {
-    country: "Frankrijk",
-    maxDistanceKm: 600,
-    requiredFeatures: ["pool", "slides"],
-    requiredAccommodation: ["mobileHome3Bedrooms", "airConditioning"],
-  });
-
-  assert.deepEqual(result.map((camping) => camping.id), ["match"]);
-});
-
-test("distance filters include both boundaries and exclude unknown distances", () => {
-  const campings = v2([
-    { id: "unknown", distanceKm: null },
-    { id: "missing" },
-    { id: "at-start", distanceKm: 0 },
-    { id: "too-near", distanceKm: 99 },
-    { id: "at-minimum", distanceKm: 100 },
-    { id: "at-maximum", distanceKm: 600 },
-    { id: "too-far", distanceKm: 601 },
-  ]);
-
-  const inRange = filterCampings(campings, { minDistanceKm: 100, maxDistanceKm: 600 });
-  assert.deepEqual(inRange.map(({ id }) => id), ["at-minimum", "at-maximum"]);
-  assert.deepEqual(filterCampings(campings, { minDistanceKm: 0 }).map(({ id }) => id), [
-    "at-start", "too-near", "at-minimum", "at-maximum", "too-far",
-  ]);
-  assert.deepEqual(filterCampings(campings, { minDistanceKm: 601, maxDistanceKm: 600 }), []);
-  assert.deepEqual(filterCampings(campings), campings);
-});
-
-test("multiple country exclusions combine with distance and facility filters", () => {
-  const campings = v2([
-    { id: "excluded-near", country: "Nederland", distanceKm: 200, pool: true },
-    { id: "excluded-far", country: "België", distanceKm: 450, pool: true },
-    { id: "included", country: "Frankrijk", distanceKm: 600, pool: true },
-    { id: "no-pool", country: "Frankrijk", distanceKm: 605, pool: false },
-    { id: "below-minimum", country: "Frankrijk", distanceKm: 199, pool: true },
-    { id: "unknown-country", country: null, distanceKm: 450, pool: true },
-  ]);
-
-  const result = filterCampings(campings, {
-    excludedCountries: ["Nederland", "België", "__unknown__"],
-    minDistanceKm: 200,
-    requiredFeatures: ["pool"],
-  });
-  assert.deepEqual(result.map(({ id }) => id), ["included"]);
-  assert.deepEqual(filterCampings(campings, {
-    excludedCountries: ["Nederland", "België", "Frankrijk", "__unknown__"],
-  }), []);
-});
-
-test("distance sorting defaults to shortest first and leaves unknown distances last", () => {
-  const campings = v2([
-    { id: "unknown", distanceKm: null },
-    { id: "far", distanceKm: 700 },
-    { id: "near", distanceKm: 145 },
-  ]);
-
-  assert.deepEqual(sortCampings(campings, "distance").map((camping) => camping.id), ["near", "far", "unknown"]);
-});
-
-test("price sorting supports both directions and leaves unknown prices last", () => {
-  const arrival = "2027-08-21";
-  const campings = v2([
-    { id: "unknown" },
-    { id: "high", priceQuotes: { [arrival]: { amountEUR: 900 } } },
-    { id: "low", priceQuotes: { [arrival]: { amountEUR: 500 } } },
-  ]);
-
-  assert.deepEqual(sortCampings(campings, "price-asc", arrival).map((camping) => camping.id), ["low", "high", "unknown"]);
-  assert.deepEqual(sortCampings(campings, "price-desc", arrival).map((camping) => camping.id), ["high", "low", "unknown"]);
-});
-
-test("price sorting compares only quotes for the selected arrival date", () => {
-  const saturday = "2027-08-21";
-  const monday = "2027-08-23";
-  const campings = v2([
-    { id: "saturday-only", priceQuotes: { [saturday]: { amountEUR: 450 } } },
-    { id: "both", priceQuotes: { [saturday]: { amountEUR: 525 }, [monday]: { amountEUR: 490 } } },
-    { id: "monday-only", priceQuotes: { [monday]: { amountEUR: 520 } } },
-  ]);
-
-  assert.deepEqual(sortCampings(campings, "price-asc", saturday).map(({ id }) => id), ["saturday-only", "both", "monday-only"]);
-  assert.deepEqual(sortCampings(campings, "price-desc", monday).map(({ id }) => id), ["monday-only", "both", "saturday-only"]);
 });
 
 test("the live catalogue passes the catalogue check", async () => {
@@ -317,7 +209,7 @@ test("HTTP startup loads the app as a JavaScript module", async () => {
 
   assert.equal(loadedScripts.length, 1);
   assert.equal(loadedScripts[0].type, "module");
-  assert.equal(loadedScripts[0].src, "./app.mjs");
+  assert.equal(loadedScripts[0].src, "./src/main.mjs");
 });
 
 test("the Node server serves the page and assets without exposing hidden files", async () => {
@@ -353,7 +245,8 @@ test("the Node server serves the page and assets without exposing hidden files",
 
     assert.equal((await fetch(`${baseUrl}/favicon.ico`)).status, 204);
 
-    assert.equal((await fetch(`${baseUrl}/app.mjs`)).status, 200);
+    assert.equal((await fetch(`${baseUrl}/src/main.mjs`)).status, 200);
+    assert.equal((await fetch(`${baseUrl}/app.mjs`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/styles.css`)).status, 200);
     assert.equal((await fetch(`${baseUrl}/src/facets.mjs`)).status, 200);
     assert.equal((await fetch(`${baseUrl}/.env`)).status, 404);
