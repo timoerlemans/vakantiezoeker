@@ -2,6 +2,8 @@
 //   - driveMinutes: rijtijd vanaf Rijen volgens dezelfde OSRM-route als de afstand
 //   - augMaxTempC en augRainDays: augustus 2015–2024 uit de ERA5-heranalyse
 //     (Open-Meteo), op de locatie van de camping
+//   - augSeaTempC: zeewatertemperatuur in augustus 2023–2025 uit de marine-API
+//     van Open-Meteo, alleen voor campings aan of bij de kust
 //
 // Gebruik:
 //   node scripts/enrich-open-data.mjs           # toont wat er zou veranderen
@@ -15,9 +17,13 @@ import { fileURLToPath } from "node:url";
 export const ORIGIN = { lat: 51.589, lon: 4.919 };
 export const CLIMATE_YEARS = { first: 2015, last: 2024 };
 export const RAIN_DAY_MM = 1;
+// De marine-API heeft zeewatertemperaturen vanaf eind 2022.
+export const SEA_YEARS = { first: 2023, last: 2025 };
+export const COASTAL_KM = 10;
 
 const ROUTE_SOURCE = "route";
 const CLIMATE_SOURCE = "klimaat-augustus";
+const SEA_SOURCE = "zeewater-augustus";
 
 export function routeUrl(location) {
   return `https://router.project-osrm.org/route/v1/driving/${ORIGIN.lon},${ORIGIN.lat};${location.lon},${location.lat}?overview=false`;
@@ -33,6 +39,34 @@ export function climateUrl(location, { first = CLIMATE_YEARS.first, last = CLIMA
     timezone: "Europe/Berlin",
   });
   return `https://archive-api.open-meteo.com/v1/archive?${params}`;
+}
+
+export function seaTempUrl(location, { first = SEA_YEARS.first, last = SEA_YEARS.last } = {}) {
+  const params = new URLSearchParams({
+    latitude: location.lat.toFixed(4),
+    longitude: location.lon.toFixed(4),
+    start_date: `${first}-08-01`,
+    end_date: `${last}-08-31`,
+    hourly: "sea_surface_temperature",
+    timezone: "Europe/Berlin",
+  });
+  return `https://marine-api.open-meteo.com/v1/marine?${params}`;
+}
+
+// Een camping aan de kust of tot COASTAL_KM van zee.
+export function isCoastal(camping) {
+  if (camping.facts?.landscape?.value?.includes?.("kust")) return true;
+  const km = camping.facts?.beachDistanceKm?.value;
+  return Number.isFinite(km) && km <= COASTAL_KM;
+}
+
+// Gemiddelde zeewatertemperatuur over de augustusuren met een meting.
+export function augustSeaTemp(hourly) {
+  const values = hourly.time
+    .map((time, index) => (time.slice(5, 7) === "08" ? hourly.sea_surface_temperature[index] : null))
+    .filter(Number.isFinite);
+  if (!values.length) return null;
+  return Math.round((values.reduce((sum, value) => sum + value, 0) / values.length) * 10) / 10;
 }
 
 // Rijtijd in hele minuten, afgerond op 5 minuten zoals routeplanners doen.
@@ -65,7 +99,7 @@ export function augustStats(daily) {
 }
 
 // Zet de berekende waarden in een camping. Geeft de lijst wijzigingen terug.
-export function applyEnrichment(camping, { minutes, climate }) {
+export function applyEnrichment(camping, { minutes, climate, seaTemp }) {
   const changes = [];
   camping.facts ??= {};
   camping.sources ??= {};
@@ -87,6 +121,13 @@ export function applyEnrichment(camping, { minutes, climate }) {
     const period = `Gemiddelde over augustus ${CLIMATE_YEARS.first}–${CLIMATE_YEARS.last}`;
     set("augMaxTempC", climate.augMaxTempC, CLIMATE_SOURCE, `${period} (ERA5-heranalyse, raster van ongeveer 25 km).`);
     set("augRainDays", climate.augRainDays, CLIMATE_SOURCE, `${period}: dagen met ten minste ${RAIN_DAY_MM} mm neerslag.`);
+  }
+  if (seaTemp !== null && seaTemp !== undefined) {
+    camping.sources[SEA_SOURCE] = {
+      label: `Open-Meteo · zeewatertemperatuur, augustus ${SEA_YEARS.first}–${SEA_YEARS.last}`,
+      url: seaTempUrl(camping.location),
+    };
+    set("augSeaTempC", seaTemp, SEA_SOURCE, `Gemiddelde over augustus ${SEA_YEARS.first}–${SEA_YEARS.last} op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km).`);
   }
   return changes;
 }
@@ -115,6 +156,15 @@ async function augustDaily(location) {
   return daily;
 }
 
+async function augustSea(location) {
+  const hourly = { time: [], sea_surface_temperature: [] };
+  for (let year = SEA_YEARS.first; year <= SEA_YEARS.last; year++) {
+    const part = (await getJson(seaTempUrl(location, { first: year, last: year }))).hourly;
+    for (const key of Object.keys(hourly)) hourly[key].push(...(part?.[key] ?? []));
+  }
+  return augustSeaTemp(hourly);
+}
+
 async function main() {
   const write = process.argv.includes("--write");
   const file = fileURLToPath(new URL("../campings.json", import.meta.url));
@@ -128,6 +178,7 @@ async function main() {
     const changes = applyEnrichment(camping, {
       minutes: leg ? driveMinutes(leg.duration) : null,
       climate: augustStats(climateDaily),
+      seaTemp: isCoastal(camping) ? await augustSea(camping.location) : null,
     });
     const routeKm = leg ? Math.round(leg.distance / 1000) : null;
     const storedKm = camping.facts.distanceKm?.value;

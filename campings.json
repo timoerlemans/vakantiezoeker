@@ -90,6 +90,10 @@
           "bos"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -247,6 +251,10 @@
       "supermarket": {
         "value": "op het terrein",
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-waterpark"
       }
     },
     "reviews": [
@@ -415,6 +423,10 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [],
@@ -579,6 +591,11 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "zelfstandig",
+        "source": "eigen-site",
+        "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
       }
     },
     "reviews": [
@@ -627,6 +644,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/limburg/sevenum/rcn-de-schatberg-101568/"
+      },
+      "eigen-site": {
+        "label": "De Schatberg · eigen site",
+        "url": "https://www.schatberg.nl/"
       }
     },
     "photos": [
@@ -753,6 +774,11 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "zelfstandig",
+        "source": "eigen-site",
+        "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
       }
     },
     "reviews": [
@@ -805,6 +831,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/limburg/roggel/recreatiepark-de-leistert-101338/"
+      },
+      "eigen-site": {
+        "label": "De Leistert · eigen site",
+        "url": "https://www.leistert.nl/"
       }
     },
     "photos": [
@@ -933,6 +963,15 @@
           "kust"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-stacaravans"
+      },
+      "augSeaTempC": {
+        "value": 20.8,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       }
     },
     "reviews": [
@@ -967,6 +1006,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/zeeland/oostkapelle/capfun-camping-de-pekelinge-100799/"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5568&longitude=3.5482&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1095,6 +1138,10 @@
           "rivier"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -1210,6 +1257,17 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-l-hirondelle"
+      },
+      "landscape": {
+        "value": [
+          "bos"
+        ],
+        "source": "capfun-camping-l-hirondelle",
+        "note": "Capfun: verscholen in een groen natuurpark met bosrijke landschappen."
       }
     },
     "reviews": [],
@@ -1369,6 +1427,10 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -1535,6 +1597,10 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -1700,6 +1766,11 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "zelfstandig",
+        "source": "eigen-site",
+        "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
       }
     },
     "reviews": [
@@ -1748,6 +1819,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/overijssel/denekamp/papillon-country-resort-105791/"
+      },
+      "eigen-site": {
+        "label": "Papillon Country Resort · eigen site",
+        "url": "https://www.papilloncountryresort.com/nl/"
       }
     },
     "photos": [
@@ -1876,6 +1951,10 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-waterpark-en-stacaravans"
       }
     },
     "reviews": [
@@ -2043,6 +2122,10 @@
           "rivier"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Sandaya",
+        "source": "sandaya-aquapark"
       }
     },
     "reviews": [
@@ -2192,6 +2275,11 @@
           "bos"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "zelfstandig",
+        "source": "eigen-site",
+        "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
       }
     },
     "reviews": [
@@ -2236,6 +2324,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/belgie/luxembourg/bertrix/ardennen-camping-bertrix-101701/"
+      },
+      "eigen-site": {
+        "label": "Camping Bertrix · eigen site",
+        "url": "https://www.campingbertrix.be/"
       }
     },
     "photos": [
@@ -2354,6 +2446,10 @@
           "bos"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Human Company (hu Openair)",
+        "source": "hu-openair-waterpark"
       }
     },
     "reviews": [
@@ -2524,6 +2620,10 @@
           "rivier"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Homair",
+        "source": "la-croix-du-vieux-pont-verwarmd-waterpark-en-zom"
       }
     },
     "reviews": [
@@ -2704,6 +2804,15 @@
           "kust"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "augSeaTempC": {
+        "value": 20.1,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       }
     },
     "reviews": [
@@ -2746,6 +2855,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/picardie/somme/quend-plage/capfun-camping-dune-fleurie-120237/"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=50.3181&longitude=1.5828&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -2875,6 +2988,10 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-stacaravans"
       }
     },
     "reviews": [
@@ -3038,6 +3155,10 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [],
@@ -3183,6 +3304,15 @@
       "supermarket": {
         "value": "op loopafstand",
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Flower Campings",
+        "source": "flower-campings-peuterbad-in-het-verwarmde-buite"
+      },
+      "augSeaTempC": {
+        "value": 20.4,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       }
     },
     "reviews": [
@@ -3231,6 +3361,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/hoog-normandie/seine-maritime/saint-aubin-sur-scie/flower-camping-dieppe-vitamin-114953/"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.9003&longitude=1.0744&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -3346,6 +3480,11 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "zelfstandig",
+        "source": "eigen-site",
+        "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
       }
     },
     "reviews": [
@@ -3390,6 +3529,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/duitsland/nedersaksen/wietzendorf/sudsee-camp-102324/"
+      },
+      "eigen-site": {
+        "label": "Südsee-Camp · eigen site",
+        "url": "https://www.suedsee-camp.de/"
       }
     },
     "photos": [
@@ -3513,6 +3656,10 @@
           "meer"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Yelloh! Village",
+        "source": "yelloh-village-stacaravan-met-airco"
       }
     },
     "reviews": [
@@ -3684,6 +3831,15 @@
           "kust"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Sandaya",
+        "source": "sandaya-zwemvoorzieningen"
+      },
+      "augSeaTempC": {
+        "value": 20.4,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       }
     },
     "reviews": [
@@ -3728,6 +3884,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/laag-normandie/calvados/saint-aubin-sur-mer/camping-sandaya-cote-de-nacre-103499/"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.3258&longitude=-0.3904&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -3859,6 +4019,10 @@
           "rivier"
         ],
         "source": "acsi"
+      },
+      "operator": {
+        "value": "Sandaya",
+        "source": "sandaya-aquapark"
       }
     },
     "reviews": [
@@ -3978,6 +4142,26 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "operator": {
+        "value": "Capfun",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
+        "source": "capfun-camping-en-waterpark"
+      },
+      "beachDistanceKm": {
+        "value": 0.3,
+        "source": "capfun-camping-en-waterpark",
+        "note": "Capfun: op 300 meter van de zandstranden."
+      },
+      "augSeaTempC": {
+        "value": 19.9,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       }
     },
     "reviews": [],
@@ -4004,6 +4188,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3869&longitude=-1.0543&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.3869&longitude=-1.0543&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
       }
     },
     "photos": [

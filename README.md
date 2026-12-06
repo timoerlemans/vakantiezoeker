@@ -34,7 +34,7 @@ De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informat
 
 De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/).
 
-De rijtijd en het weer in augustus komen uit open bronnen en worden met een script berekend:
+De rijtijd, het weer en de zeewatertemperatuur in augustus komen uit open bronnen en worden met een script berekend:
 
 ```sh
 node scripts/enrich-open-data.mjs           # toont wat er zou veranderen
@@ -43,6 +43,7 @@ node scripts/enrich-open-data.mjs --write   # schrijft campings.json bij
 
 - **Rijtijd:** de OSRM-route vanaf Rijen, zonder pauzes en files, afgerond op 5 minuten.
 - **Weer:** het gemiddelde over augustus 2015–2024 uit de ERA5-heranalyse van [Open-Meteo](https://open-meteo.com/), op de locatie van de camping. *Regendagen* zijn dagen met ten minste 1 mm neerslag. ERA5 telt meer lichte regendagen dan weerstations. Gebruik het getal om campings onderling te vergelijken, niet als absolute verwachting.
+- **Zeewatertemperatuur:** het gemiddelde over augustus 2023–2025 uit de [marine-API van Open-Meteo](https://open-meteo.com/en/docs/marine-weather-api), op het dichtstbijzijnde zeepunt. Oudere jaren heeft de API niet. Alleen campings met landschap *kust* of hooguit 10 km van zee krijgen deze waarde.
 
 Het script overschrijft geen waarden die uit een andere bron komen. Open-Meteo heeft een limiet per minuut; bij een 429 wacht het script een minuut en probeert het opnieuw.
 
