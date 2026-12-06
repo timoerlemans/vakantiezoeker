@@ -4,17 +4,43 @@
     "name": "Capfun De Wondermolen",
     "country": "Nederland",
     "region": "Noord-Brabant · Molenschot",
-    "distanceKm": 4,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 51.575858,
+      "lon": 4.894248
+    },
+    "notes": "Verwarmd binnenbad, meerdere waterglijbanen, een apart peuterbad en een grote binnenspeeltuin. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-nederland-brabant-wondermolen-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 4,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 723,
@@ -27,70 +53,89 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=wondermolen&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7378&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Verwarmd binnenbad, meerdere waterglijbanen, een apart peuterbad en een grote binnenspeeltuin. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/camping-nederland-brabant-wondermolen-NL.html"
       },
-      {
+      "capfun-stacaravan": {
         "label": "Capfun · stacaravan",
         "url": "https://www.capfun.nl/hebergements-wondermolen-37-7378-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.575858%2C4.894248"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/camping-nederland-brabant-wondermolen-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/WONDERMOLEN/Web/grandes1280/01.webp",
+        "caption": "Buitenbaden met glijbanen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/WONDERMOLEN/Web/grandes1280/01.webp",
-          "caption": "Buitenbaden met glijbanen"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/WONDERMOLEN/Web/grandes1280/11.webp",
-          "caption": "Overdekt zwembad en waterspeeltoestellen"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/22112024-104949-num1-hebergement_id_5675.jpg",
-          "caption": "Stacaravan Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-wondermolen-37-7378-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/15032021-054622-num3-hebergement_id_4573.jpg",
-          "caption": "Interieur van de Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-wondermolen-37-7378-NL.html"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/WONDERMOLEN/Web/grandes1280/11.webp",
+        "caption": "Overdekt zwembad en waterspeeltoestellen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/22112024-104949-num1-hebergement_id_5675.jpg",
+        "caption": "Stacaravan Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/15032021-054622-num3-hebergement_id_4573.jpg",
+        "caption": "Interieur van de Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      }
+    ]
   },
   {
     "id": "capfun-ponderosa",
     "name": "Capfun Ponderosa",
     "country": "Nederland",
     "region": "Noord-Brabant · Ulicoten",
-    "distanceKm": 21,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 51.4704609,
+      "lon": 4.8780229
+    },
+    "notes": "Verwarmd binnenbad, meerdere glijbanen en een speels buitenpeuterbad voor kinderen jonger dan drie. Volgens de prijstabel heeft de Resort Top Presta voor zes personen drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-nederland-brabant-ponderosa-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 21,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 602,
@@ -103,62 +148,89 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ponderosa&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7548&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Verwarmd binnenbad, meerdere glijbanen en een speels buitenpeuterbad voor kinderen jonger dan drie. Volgens de prijstabel heeft de Resort Top Presta voor zes personen drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-waterpark": {
         "label": "Capfun · waterpark",
         "url": "https://www.capfun.nl/camping-nederland-brabant-ponderosa-NL.html"
       },
-      {
+      "capfun-max-6-engels": {
         "label": "Capfun · Max 6 (Engels)",
         "url": "https://www.capfun.co.uk/camping-france-brabant-ponderosa-EN.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.4704609%2C4.8780229"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · waterpark",
-        "url": "https://www.capfun.nl/camping-nederland-brabant-ponderosa-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/01.webp",
+        "caption": "Buitenbaden met waterglijbanen",
+        "category": "zwemmen",
+        "source": "capfun-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/01.webp",
-          "caption": "Buitenbaden met waterglijbanen"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/03.webp",
-          "caption": "Verwarmd binnenzwembad"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/31.webp",
-          "caption": "Houten stacaravans met terras"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/07.webp",
-          "caption": "Stacaravans bij de speeltuin"
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/03.webp",
+        "caption": "Verwarmd binnenzwembad",
+        "category": "zwemmen",
+        "source": "capfun-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/31.webp",
+        "caption": "Houten stacaravans met terras",
+        "category": "accommodatie",
+        "source": "capfun-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/07.webp",
+        "caption": "Stacaravans bij de speeltuin",
+        "category": "accommodatie",
+        "source": "capfun-waterpark"
+      }
+    ]
   },
   {
     "id": "capfun-rakelbos",
     "name": "Capfun Rakelbos",
     "country": "Nederland",
     "region": "Noord-Brabant · Westelbeers",
-    "distanceKm": 33,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 51.447646,
+      "lon": 5.213196
+    },
+    "notes": "Overdekt zwembad, waterglijbanen en een overdekt peuterbad met speelzone. Er is een recreatievijver met zandstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-nederland-brabant-rakelbos-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 33,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 616,
@@ -171,225 +243,289 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=rakelbos&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7174&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Overdekt zwembad, waterglijbanen en een overdekt peuterbad met speelzone. Er is een recreatievijver met zandstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/camping-nederland-brabant-rakelbos-NL.html"
       },
-      {
+      "capfun-stacaravan": {
         "label": "Capfun · stacaravan",
         "url": "https://www.capfun.nl/hebergements-rakelbos--7174-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.447646%2C5.213196"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/camping-nederland-brabant-rakelbos-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/RAKELBOS/Web/grandes1280/01.webp",
+        "caption": "Buitenbaden met waterglijbanen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/RAKELBOS/Web/grandes1280/01.webp",
-          "caption": "Buitenbaden met waterglijbanen"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/RAKELBOS/Web/grandes1280/03.webp",
-          "caption": "Overdekt zwembad met waterspellen"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/14112023-025630-num1-hebergement_id_5672.jpg",
-          "caption": "Stacaravan Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-rakelbos--7174-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/20112020-115942-num3-hebergement_id_4011.jpg",
-          "caption": "Interieur van de Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-rakelbos--7174-NL.html"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/RAKELBOS/Web/grandes1280/03.webp",
+        "caption": "Overdekt zwembad met waterspellen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/14112023-025630-num1-hebergement_id_5672.jpg",
+        "caption": "Stacaravan Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/20112020-115942-num3-hebergement_id_4011.jpg",
+        "caption": "Interieur van de Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      }
+    ]
   },
   {
     "id": "rcn-de-schatberg",
     "name": "RCN De Schatberg",
     "country": "Nederland",
     "region": "Limburg · Sevenum",
-    "distanceKm": 90,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": false,
-    "poolHeatingNotes": "De Schatberg beschrijft het peuterbad binnen als warm en het buitenzwembad als onverwarmd.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 51.383244,
+      "lon": 5.976197
+    },
     "notes": "Binnen- en buitenzwembad met glijbanen, een apart kinderbad en een zwemmeer met zandstrand. De Premium Lounge bij Roan heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 90,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": false
+      },
+      "poolHeatingNotes": {
+        "value": "De Schatberg beschrijft het peuterbad binnen als warm en het buitenzwembad als onverwarmd."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "roan-camping-en-waterpark": {
         "label": "Roan · camping en waterpark",
         "url": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg"
       },
-      {
+      "roan-accommodaties-op-de-schatberg": {
         "label": "Roan · accommodaties op De Schatberg",
         "url": "https://www.roan.fr/camping/pays-bas/limbourg/camping-de-schatberg?date-offset=3"
       },
-      {
+      "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/recreatiecentrum-de-schatberg"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.383244%2C5.976197"
       },
-      {
+      "de-schatberg-warm-peuterbad": {
         "label": "De Schatberg: warm peuterbad",
         "url": "https://www.schatberg.nl/zwemmen"
       },
-      {
+      "de-schatberg-buitenzwembad-onverwarmd": {
         "label": "De Schatberg: buitenzwembad onverwarmd",
         "url": "https://www.schatberg.nl/kindercamping-met-binnenzwembad"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Roan · camping en waterpark",
-        "url": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg"
       },
-      "photos": [
-        {
-          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/camping/carousel/662622a64e05f.webp?version=1713775430",
-          "caption": "Buitenzwembad met waterglijbaan"
-        },
-        {
-          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/camping/carousel/5c90e231f1bed.webp?version=1708939814",
-          "caption": "Binnenzwembad met stroomversnelling"
-        },
-        {
-          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/64c910735e7ee.webp?version=1708939562",
-          "caption": "Voorbeeld van een Premium Lounge",
-          "source": {
-            "label": "Roan · Premium Lounge",
-            "url": "https://www.roan.be/premium-lounge"
-          }
-        },
-        {
-          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/666affc061ebc.webp?version=1779352685",
-          "caption": "Woonkamer van een Premium Lounge",
-          "source": {
-            "label": "Roan · Premium Lounge",
-            "url": "https://www.roan.be/premium-lounge"
-          }
-        }
-      ]
-    }
+      "roan-premium-lounge": {
+        "label": "Roan · Premium Lounge",
+        "url": "https://www.roan.be/premium-lounge"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/camping/carousel/662622a64e05f.webp?version=1713775430",
+        "caption": "Buitenzwembad met waterglijbaan",
+        "category": "zwemmen",
+        "source": "roan-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/camping/carousel/5c90e231f1bed.webp?version=1708939814",
+        "caption": "Binnenzwembad met stroomversnelling",
+        "category": "zwemmen",
+        "source": "roan-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/64c910735e7ee.webp?version=1708939562",
+        "caption": "Voorbeeld van een Premium Lounge",
+        "category": "accommodatie",
+        "source": "roan-premium-lounge"
+      },
+      {
+        "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/666affc061ebc.webp?version=1779352685",
+        "caption": "Woonkamer van een Premium Lounge",
+        "category": "accommodatie",
+        "source": "roan-premium-lounge"
+      }
+    ]
   },
   {
     "id": "de-leistert",
     "name": "Recreatiepark De Leistert",
     "country": "Nederland",
     "region": "Limburg · Roggel",
-    "distanceKm": 95,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het kinderbad binnen en het buitengolfslagbad zijn verwarmd. De regionale VVV noemt voor het buitenbad medio mei tot begin september.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": null,
-    "price7NightsEUR": null,
-    "bookingUrl": "https://www.leistert.nl/boeken-2027",
+    "location": {
+      "lat": 51.274693,
+      "lon": 5.931329
+    },
     "notes": "Subtropisch binnenbad met glijbanen en een kinderbad. Buiten zijn er een waterspeeltuin en een dagstrand bij de roeivijver. Allcamps vermeldt stacaravans met drie slaapkamers.",
-    "sources": [
-      {
+    "bookingUrl": "https://www.leistert.nl/boeken-2027",
+    "facts": {
+      "distanceKm": {
+        "value": 95,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het kinderbad binnen en het buitengolfslagbad zijn verwarmd. De regionale VVV noemt voor het buitenbad medio mei tot begin september."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "de-leistert-waterpret": {
         "label": "De Leistert · waterpret",
         "url": "https://www.leistert.nl/waterpret"
       },
-      {
+      "allcamps-stacaravans": {
         "label": "Allcamps · stacaravans",
         "url": "https://www.allcamps.nl/camping/nederland/limburg/camping-de-leistert"
       },
-      {
+      "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-de-leistert"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.274693%2C5.931329"
       },
-      {
+      "kids-vakantiegids-verwarmd-kinderbad-en-buitengo": {
         "label": "Kids Vakantiegids: verwarmd kinderbad en buitengolfslagbad",
         "url": "https://www.kidsvakantiegids.nl/recreatiepark-de-leistert/zwembad"
       },
-      {
+      "vvv-hart-van-limburg-seizoen-buitengolfslagbad": {
         "label": "VVV Hart van Limburg: seizoen buitengolfslagbad",
         "url": "https://roggel-leistert.vvvmiddenlimburg.nl/nl/locatie/recreatiepark-de-leistert"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "De Leistert · waterpret",
-        "url": "https://www.leistert.nl/waterpret"
       },
-      "photos": [
-        {
-          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Faciliteiten/Subtropisch-zwembad/_1200x630_crop_center-center_82_none/Subtropisch-Zwembad-28.jpg?mtime=1737724538",
-          "caption": "Subtropisch binnenzwembad"
-        },
-        {
-          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Faciliteiten/Roeivijver-en-Dagstrand/_1200x630_crop_center-center_82_none/Roeivijver-dagstrand-De-Leistert-7.jpg?mtime=1737724174",
-          "caption": "Roeivijver met dagstrand",
-          "source": {
-            "label": "De Leistert · Roeivijver en dagstrand",
-            "url": "https://www.leistert.nl/faciliteiten/waterpret/roeivijver-dagstrand"
-          }
-        },
-        {
-          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Accommodaties/Camping-de-Leistert/Verhuuraccommodaties/6-persoons-Leistert-Lodge/Buiten/_640x320_crop_center-center_80_none/234767/6-persoons-Leistert-Lodge-14.1740750837.webp",
-          "caption": "Terras van de zespersoons Leistert Lodge",
-          "source": {
-            "label": "De Leistert · Leistert Lodge",
-            "url": "https://www.leistert.nl/camping/stacaravan"
-          }
-        },
-        {
-          "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Accommodaties/Camping-de-Leistert/Verhuuraccommodaties/6-persoons-Leistert-Lodge/Binnen/_640x320_crop_center-center_80_none/234647/6-persoons-Leistert-Lodge-13.1774956974.webp",
-          "caption": "Interieur van de zespersoons Leistert Lodge",
-          "source": {
-            "label": "De Leistert · Leistert Lodge",
-            "url": "https://www.leistert.nl/camping/stacaravan"
-          }
-        }
-      ]
-    }
+      "de-leistert-roeivijver-en-dagstrand": {
+        "label": "De Leistert · Roeivijver en dagstrand",
+        "url": "https://www.leistert.nl/faciliteiten/waterpret/roeivijver-dagstrand"
+      },
+      "de-leistert-leistert-lodge": {
+        "label": "De Leistert · Leistert Lodge",
+        "url": "https://www.leistert.nl/camping/stacaravan"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Faciliteiten/Subtropisch-zwembad/_1200x630_crop_center-center_82_none/Subtropisch-Zwembad-28.jpg?mtime=1737724538",
+        "caption": "Subtropisch binnenzwembad",
+        "category": "zwemmen",
+        "source": "de-leistert-waterpret"
+      },
+      {
+        "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Faciliteiten/Roeivijver-en-Dagstrand/_1200x630_crop_center-center_82_none/Roeivijver-dagstrand-De-Leistert-7.jpg?mtime=1737724174",
+        "caption": "Roeivijver met dagstrand",
+        "category": "omgeving",
+        "source": "de-leistert-roeivijver-en-dagstrand"
+      },
+      {
+        "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Accommodaties/Camping-de-Leistert/Verhuuraccommodaties/6-persoons-Leistert-Lodge/Buiten/_640x320_crop_center-center_80_none/234767/6-persoons-Leistert-Lodge-14.1740750837.webp",
+        "caption": "Terras van de zespersoons Leistert Lodge",
+        "category": "accommodatie",
+        "source": "de-leistert-leistert-lodge"
+      },
+      {
+        "src": "https://www.leistert.nl/assets/uploads/Leistert.nl/Accommodaties/Camping-de-Leistert/Verhuuraccommodaties/6-persoons-Leistert-Lodge/Binnen/_640x320_crop_center-center_80_none/234647/6-persoons-Leistert-Lodge-13.1774956974.webp",
+        "caption": "Interieur van de zespersoons Leistert Lodge",
+        "category": "accommodatie",
+        "source": "de-leistert-leistert-lodge"
+      }
+    ]
   },
   {
     "id": "capfun-de-pekelinge",
     "name": "Capfun De Pekelinge",
     "country": "Nederland",
     "region": "Zeeland · Oostkapelle",
-    "distanceKm": 122,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 51.5567552,
+      "lon": 3.548164217
+    },
+    "notes": "Verwarmd zwembad met schuifdak, een lange glijbaan, twee waterspeeltuinen en een peuterbad. Het strand ligt op ongeveer 3 km. De Raoul-stacaravan voor zes personen heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-pays_bas--de_pekelinge-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 122,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-23": {
         "amountEUR": 696,
@@ -397,121 +533,168 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_pekelinge&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7403&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Verwarmd zwembad met schuifdak, een lange glijbaan, twee waterspeeltuinen en een peuterbad. Het strand ligt op ongeveer 3 km. De Raoul-stacaravan voor zes personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-stacaravans": {
         "label": "Capfun · camping en stacaravans",
         "url": "https://www.capfun.nl/camping-pays_bas--de_pekelinge-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.5567552%2C3.548164217"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en stacaravans",
-        "url": "https://www.capfun.nl/camping-pays_bas--de_pekelinge-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/01.webp",
+        "caption": "Buitenzwembad met waterspeeltuin",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-stacaravans"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/01.webp",
-          "caption": "Buitenzwembad met waterspeeltuin"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/16.webp",
-          "caption": "Zwembad met schuifdak"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/09.webp",
-          "caption": "Stacaravans aan een speelveld"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/20.webp",
-          "caption": "Voorbeeld van een stacaravan met privéjacuzzi"
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/16.webp",
+        "caption": "Zwembad met schuifdak",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-stacaravans"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/09.webp",
+        "caption": "Stacaravans aan een speelveld",
+        "category": "accommodatie",
+        "source": "capfun-camping-en-stacaravans"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/DE_PEKELINGE/Web/grandes1280/20.webp",
+        "caption": "Voorbeeld van een stacaravan met privéjacuzzi",
+        "category": "accommodatie",
+        "source": "capfun-camping-en-stacaravans"
+      }
+    ]
   },
   {
     "id": "capfun-ijsselstrand",
     "name": "Capfun IJsselstrand",
     "country": "Nederland",
     "region": "Gelderland · Doesburg",
-    "distanceKm": 124,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": false,
-    "poolHeatingNotes": "Capfun vermeldt een verwarmd buitenpeuterbad én een tweede, onverwarmd buitenpeuterbad.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 52.0314607,
+      "lon": 6.1592692
+    },
     "notes": "Verwarmd binnenbad, buitenzwembad met grote glijbanen en een peuterbad. Er is een recreatiestrand aan de IJssel. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 124,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": false
+      },
+      "poolHeatingNotes": {
+        "value": "Capfun vermeldt een verwarmd buitenpeuterbad én een tweede, onverwarmd buitenpeuterbad."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/camping-nederland-gelderland-ijsselstrand-NL.html"
       },
-      {
+      "capfun-stacaravan": {
         "label": "Capfun · stacaravan",
         "url": "https://www.capfun.nl/hebergements-ijsselstrand--7512-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.0314607%2C6.1592692"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/camping-nederland-gelderland-ijsselstrand-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/IJSSELSTRAND/Web/grandes1280/01.webp",
+        "caption": "Waterpark met binnen- en buitenbaden",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/IJSSELSTRAND/Web/grandes1280/01.webp",
-          "caption": "Waterpark met binnen- en buitenbaden"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/IJSSELSTRAND/Web/grandes1280/04.webp",
-          "caption": "Overdekte waterspeeltuin"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/22112024-031329-num1-hebergement_id_6203.jpg",
-          "caption": "Stacaravan Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-ijsselstrand--7512-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/19032020-033725-num3-hebergement_id_3894.jpg",
-          "caption": "Interieur van de Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-ijsselstrand--7512-NL.html"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/IJSSELSTRAND/Web/grandes1280/04.webp",
+        "caption": "Overdekte waterspeeltuin",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/22112024-031329-num1-hebergement_id_6203.jpg",
+        "caption": "Stacaravan Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/19032020-033725-num3-hebergement_id_3894.jpg",
+        "caption": "Interieur van de Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      }
+    ]
   },
   {
     "id": "capfun-l-hirondelle",
     "name": "Capfun L’Hirondelle",
     "country": "België",
     "region": "Luik · Oteppe",
-    "distanceKm": 177,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenpeuterbad is verwarmd vanaf Hemelvaart. De drie buitenzwembaden zijn verwarmd van Hemelvaart tot 13 september.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 50.582225,
+      "lon": 5.124315
+    },
+    "notes": "Verwarmd binnenbad en een uitgebreid waterpark. Het speelse peuterbad is bedoeld voor kinderen jonger dan drie. De Patau-Splatch heeft kleine glijbanen en waterstralen voor 2–6 jaar. De Resort Top Presta heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-belgique-ardennes-hirondelle-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 177,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenpeuterbad is verwarmd vanaf Hemelvaart. De drie buitenzwembaden zijn verwarmd van Hemelvaart tot 13 september."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1253,
@@ -519,137 +702,170 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=hirondelle&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=4079&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Verwarmd binnenbad en een uitgebreid waterpark. Het speelse peuterbad is bedoeld voor kinderen jonger dan drie. De Patau-Splatch heeft kleine glijbanen en waterstralen voor 2–6 jaar. De Resort Top Presta heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "l-hirondelle-waterpark": {
         "label": "L’Hirondelle · waterpark",
         "url": "https://www.lhirondelle.be/?lang=NL"
       },
-      {
+      "l-hirondelle-resort-top-presta-frans": {
         "label": "L’Hirondelle · Resort Top Presta (Frans)",
         "url": "https://www.lhirondelle.be/index.php?lang=FR"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.582225%2C5.124315"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "L’Hirondelle · waterpark",
-        "url": "https://www.lhirondelle.be/?lang=NL"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/01.webp",
-          "caption": "Waterpark met buitenbaden en glijbanen",
-          "source": {
-            "label": "Capfun · Camping L’Hirondelle",
-            "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/03.webp",
-          "caption": "Overdekt zwembad en waterspeelplek",
-          "source": {
-            "label": "Capfun · Camping L’Hirondelle",
-            "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.com/photos/hebergement/26122023-093134-num1-hebergement_id_8207.jpg",
-          "caption": "Stacaravan Resort Top Presta voor zes tot acht personen"
-        },
-        {
-          "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/11.webp",
-          "caption": "Houten stacaravan met terras",
-          "source": {
-            "label": "Capfun · Camping L’Hirondelle",
-            "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
-          }
-        }
-      ]
-    }
+      "capfun-camping-l-hirondelle": {
+        "label": "Capfun · Camping L’Hirondelle",
+        "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/01.webp",
+        "caption": "Waterpark met buitenbaden en glijbanen",
+        "category": "zwemmen",
+        "source": "capfun-camping-l-hirondelle"
+      },
+      {
+        "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/03.webp",
+        "caption": "Overdekt zwembad en waterspeelplek",
+        "category": "zwemmen",
+        "source": "capfun-camping-l-hirondelle"
+      },
+      {
+        "src": "https://www.capfun.com/photos/hebergement/26122023-093134-num1-hebergement_id_8207.jpg",
+        "caption": "Stacaravan Resort Top Presta voor zes tot acht personen",
+        "category": "accommodatie",
+        "source": "l-hirondelle-waterpark"
+      },
+      {
+        "src": "https://www.capfun.com/photo/HIRONDELLE/Web/grandes1280/11.webp",
+        "caption": "Houten stacaravan met terras",
+        "category": "accommodatie",
+        "source": "capfun-camping-l-hirondelle"
+      }
+    ]
   },
   {
     "id": "capfun-de-eikenhof",
     "name": "Capfun De Eikenhof",
     "country": "Nederland",
     "region": "Overijssel · Paasloo",
-    "distanceKm": 180,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": null,
-    "heatedOutdoorPools": null,
-    "poolHeatingNotes": "Capfun bevestigt dat minimaal één buitenzwembad verwarmd is. Verwarming van het peuterbad en de overige buitenbaden is niet bevestigd.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 52.815758603208366,
+      "lon": 5.997658813145772
+    },
     "notes": "Verwarmd binnenbad, grote glijbanen, een apart peuterbad en een binnenspeeltuin. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 180,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Capfun bevestigt dat minimaal één buitenzwembad verwarmd is. Verwarming van het peuterbad en de overige buitenbaden is niet bevestigd."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/camping-nederland-overijssel-de_eikenhof-NL.html"
       },
-      {
+      "capfun-stacaravan": {
         "label": "Capfun · stacaravan",
         "url": "https://www.capfun.nl/hebergements-de_eikenhof--7775-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.815758603208366%2C5.997658813145772"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/camping-nederland-overijssel-de_eikenhof-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/DE_EIKENHOF/Web/grandes1280/01.webp",
+        "caption": "Waterglijbanen bij het buitenbad",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/DE_EIKENHOF/Web/grandes1280/01.webp",
-          "caption": "Waterglijbanen bij het buitenbad"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/DE_EIKENHOF/Web/grandes1280/05.webp",
-          "caption": "Overdekt zwembad met waterspeeltoestellen"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/11032025-102159-num1-hebergement_id_10131.jpg",
-          "caption": "Stacaravan Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-de_eikenhof--7775-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/24012024-101113-num2-hebergement_id_6197.jpg",
-          "caption": "Interieur van de Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-de_eikenhof--7775-NL.html"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/DE_EIKENHOF/Web/grandes1280/05.webp",
+        "caption": "Overdekt zwembad met waterspeeltoestellen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/11032025-102159-num1-hebergement_id_10131.jpg",
+        "caption": "Stacaravan Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/24012024-101113-num2-hebergement_id_6197.jpg",
+        "caption": "Interieur van de Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      }
+    ]
   },
   {
     "id": "capfun-de-belten",
     "name": "Capfun De Belten",
     "country": "Nederland",
     "region": "Overijssel · Rheeze",
-    "distanceKm": 190,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenzwembad en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 52.5509974,
+      "lon": 6.5766789
+    },
+    "notes": "Verwarmd binnenbad met junglethema, waterglijbanen en peuterbaden. Aan de recreatieplas ligt een speelstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-nederland-overijssel-de_belten-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 190,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenzwembad en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 631,
@@ -662,141 +878,179 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_belten&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=8035&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Verwarmd binnenbad met junglethema, waterglijbanen en peuterbaden. Aan de recreatieplas ligt een speelstrand. De Resort Top Presta voor zes personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/camping-nederland-overijssel-de_belten-NL.html"
       },
-      {
+      "capfun-stacaravan": {
         "label": "Capfun · stacaravan",
         "url": "https://www.capfun.nl/hebergements-de_belten--8035-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.5509974%2C6.5766789"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/camping-nederland-overijssel-de_belten-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/DE_BELTEN/Web/grandes1280/01.webp",
+        "caption": "Luchtfoto van het waterpark",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/DE_BELTEN/Web/grandes1280/01.webp",
-          "caption": "Luchtfoto van het waterpark"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/DE_BELTEN/Web/grandes1280/02.webp",
-          "caption": "Binnenbad met waterspelletjes"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/08012026-033559-num1-hebergement_id_10739.jpg",
-          "caption": "Stacaravan Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-de_belten--8035-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/19112020-105335-num3-hebergement_id_3982.jpg",
-          "caption": "Interieur van de Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-de_belten--8035-NL.html"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/DE_BELTEN/Web/grandes1280/02.webp",
+        "caption": "Binnenbad met waterspelletjes",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/08012026-033559-num1-hebergement_id_10739.jpg",
+        "caption": "Stacaravan Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/19112020-105335-num3-hebergement_id_3982.jpg",
+        "caption": "Interieur van de Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      }
+    ]
   },
   {
     "id": "papillon-country-resort",
     "name": "Papillon Country Resort",
     "country": "Nederland",
     "region": "Overijssel · Denekamp",
-    "distanceKm": 212,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": null,
-    "heatedOutdoorPools": null,
-    "poolHeatingNotes": "De aanbieder noemt een verwarmd zwembad met schuifdak, een apart peuterbad en een spraypark. Verwarming van het aparte peuterbad is niet bevestigd.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": null,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 52.391956,
+      "lon": 7.049141
+    },
     "notes": "Overdekt zwembad met waterspeelplek voor peuters, een glijbaan en een zwemmeer. VacanceSelect vermeldt stacaravans met drie slaapkamers.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 212,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "De aanbieder noemt een verwarmd zwembad met schuifdak, een apart peuterbad en een spraypark. Verwarming van het aparte peuterbad is niet bevestigd."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "eurocamp-zwembaden-en-zwemmeer": {
         "label": "Eurocamp · zwembaden en zwemmeer",
         "url": "https://www.eurocamp.nl/camping/nederland/overijssel/camping-papillon-country-resort"
       },
-      {
+      "vacanceselect-accommodaties": {
         "label": "VacanceSelect · accommodaties",
         "url": "https://www.vacanceselect.com/nl/camping/nederland/overijssel/papillon-country-resort"
       },
-      {
+      "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/papillon-country-resort"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.391956%2C7.049141"
       },
-      {
+      "papillon-country-resort-zwembad-en-peuterbad": {
         "label": "Papillon Country Resort: zwembad en peuterbad",
         "url": "https://www.papilloncountryresort.com/nl/Zwembad-met-glijbaan/"
-      }
-    ],
-    "gallery": {
-      "source": {
+      },
+      "papillon-country-resort-faciliteiten": {
         "label": "Papillon Country Resort · Faciliteiten",
         "url": "https://www.papilloncountryresort.com/nl/Faciliteiten/"
       },
-      "photos": [
-        {
-          "src": "https://www.papilloncountryresort.com/files/box/small/Papillon-spotty-spray-park-klein.jpg",
-          "caption": "Waterspeeltuin met fonteinen"
-        },
-        {
-          "src": "https://www.papilloncountryresort.com/files/box/small/Papillon_country_resort_zwemvijver.jpg",
-          "caption": "Waterglijbaan bij de zwemvijver"
-        },
-        {
-          "src": "https://www.papilloncountryresort.com/files/holiday/accomodations/big/Cottage_Nexl_XL_zonder_lounge.jpg",
-          "caption": "Cottage Next XL met veranda",
-          "source": {
-            "label": "Papillon Country Resort · Cottage Next XL",
-            "url": "https://www.papilloncountryresort.com/nl/Accommodatie/Cottage-Next-XL/"
-          }
-        },
-        {
-          "src": "https://www.papilloncountryresort.com/files/holiday/accomodations/big/Cottage_Nexl_XL_zonder_lounge_2.jpg",
-          "caption": "Cottage Next XL vanaf de tuin",
-          "source": {
-            "label": "Papillon Country Resort · Cottage Next XL",
-            "url": "https://www.papilloncountryresort.com/nl/Accommodatie/Cottage-Next-XL/"
-          }
-        }
-      ]
-    }
+      "papillon-country-resort-cottage-next-xl": {
+        "label": "Papillon Country Resort · Cottage Next XL",
+        "url": "https://www.papilloncountryresort.com/nl/Accommodatie/Cottage-Next-XL/"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.papilloncountryresort.com/files/box/small/Papillon-spotty-spray-park-klein.jpg",
+        "caption": "Waterspeeltuin met fonteinen",
+        "category": "zwemmen",
+        "source": "papillon-country-resort-faciliteiten"
+      },
+      {
+        "src": "https://www.papilloncountryresort.com/files/box/small/Papillon_country_resort_zwemvijver.jpg",
+        "caption": "Waterglijbaan bij de zwemvijver",
+        "category": "zwemmen",
+        "source": "papillon-country-resort-faciliteiten"
+      },
+      {
+        "src": "https://www.papilloncountryresort.com/files/holiday/accomodations/big/Cottage_Nexl_XL_zonder_lounge.jpg",
+        "caption": "Cottage Next XL met veranda",
+        "category": "accommodatie",
+        "source": "papillon-country-resort-cottage-next-xl"
+      },
+      {
+        "src": "https://www.papilloncountryresort.com/files/holiday/accomodations/big/Cottage_Nexl_XL_zonder_lounge_2.jpg",
+        "caption": "Cottage Next XL vanaf de tuin",
+        "category": "accommodatie",
+        "source": "papillon-country-resort-cottage-next-xl"
+      }
+    ]
   },
   {
     "id": "capfun-de-fruithof",
     "name": "Capfun De Fruithof",
     "country": "Nederland",
     "region": "Drenthe · Klijndijk",
-    "distanceKm": 228,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 52.829535,
+      "lon": 6.857442
+    },
+    "notes": "Overdekt zwembad met peuterwaterspeeltuin, meerdere glijbanen en een zwemvijver met zandstrand. De stacaravan Resort Tip Top Presta voor zes personen heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-pays_bas--fruithof-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 228,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 684,
@@ -809,337 +1063,455 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fruithof&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7175&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Overdekt zwembad met peuterwaterspeeltuin, meerdere glijbanen en een zwemvijver met zandstrand. De stacaravan Resort Tip Top Presta voor zes personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-waterpark-en-stacaravans": {
         "label": "Capfun · waterpark en stacaravans",
         "url": "https://www.capfun.nl/camping-pays_bas--fruithof-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.829535%2C6.857442"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · waterpark en stacaravans",
-        "url": "https://www.capfun.nl/camping-pays_bas--fruithof-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/01.webp",
+        "caption": "Buitenzwembad en waterglijbanen",
+        "category": "zwemmen",
+        "source": "capfun-waterpark-en-stacaravans"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/01.webp",
-          "caption": "Buitenzwembad en waterglijbanen"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/02.webp",
-          "caption": "Zwemvijver met zandstrand"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/15.webp",
-          "caption": "Stacaravans met terrassen"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/06.webp",
-          "caption": "Stacaravans bij het water"
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/02.webp",
+        "caption": "Zwemvijver met zandstrand",
+        "category": "zwemmen",
+        "source": "capfun-waterpark-en-stacaravans"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/15.webp",
+        "caption": "Stacaravans met terrassen",
+        "category": "accommodatie",
+        "source": "capfun-waterpark-en-stacaravans"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/06.webp",
+        "caption": "Stacaravans bij het water",
+        "category": "accommodatie",
+        "source": "capfun-waterpark-en-stacaravans"
+      }
+    ]
   },
   {
     "id": "sandaya-parc-la-clusure",
     "name": "Sandaya Parc La Clusure",
     "country": "België",
     "region": "Belgisch Luxemburg · Bure-Tellin",
-    "distanceKm": 230,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "TUI vermeldt twee verwarmde buitenbaden en een verwarmd buitenkinderbad. De opening van de buitenbaden hangt af van het weer.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
-    "bookingUrl": "https://www.sandaya.nl/onze-campings/parc-la-clusure/huuraccommodaties",
+    "location": {
+      "lat": 50.096668,
+      "lon": 5.285717
+    },
     "notes": "Verwarmd overdekt zwembad, glijbanen en een waterspeeltuin in het familiegedeelte. Het park ligt aan de Lomme. ANWB vermeldt de Cocoon Premium-stacaravan met drie slaapkamers en airco.",
-    "sources": [
-      {
+    "bookingUrl": "https://www.sandaya.nl/onze-campings/parc-la-clusure/huuraccommodaties",
+    "facts": {
+      "distanceKm": {
+        "value": 230,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "TUI vermeldt twee verwarmde buitenbaden en een verwarmd buitenkinderbad. De opening van de buitenbaden hangt af van het weer."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "sandaya-aquapark": {
         "label": "Sandaya · aquapark",
         "url": "https://www.sandaya.nl/onze-campings/parc-la-clusure/zwemmen"
       },
-      {
+      "anwb-camping-cocoon-premium": {
         "label": "ANWB Camping · Cocoon Premium",
         "url": "https://www.anwbcamping.nl/campings/camping-sandaya-parc-la-clusure"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.096668%2C5.285717"
       },
-      {
+      "tui-verwarming-van-twee-buitenbaden-en-buitenkin": {
         "label": "TUI: verwarming van twee buitenbaden en buitenkinderbad",
         "url": "https://www.tui.nl/sandaya-parc-la-clusure-50978109/"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "ANWB Camping · Cocoon Premium",
-        "url": "https://www.anwbcamping.nl/campings/camping-sandaya-parc-la-clusure"
+    },
+    "photos": [
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Luftaufnahme-des-Freibades-67c3b8e0-93d9-4856-a016-e7087d9f7c53.jpg?auto=compress",
+        "caption": "Buitenzwembad met ligstoelen",
+        "category": "zwemmen",
+        "source": "anwb-camping-cocoon-premium"
       },
-      "photos": [
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Luftaufnahme-des-Freibades-67c3b8e0-93d9-4856-a016-e7087d9f7c53.jpg?auto=compress",
-          "caption": "Buitenzwembad met ligstoelen"
-        },
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Luftaufnahme-des-Campingplatzes-fb94dacb-5e4b-4c31-9eb8-9cd21a909ddc.jpg?auto=compress",
-          "caption": "Luchtfoto van camping en stacaravans"
-        },
-        {
-          "src": "https://static.secureholiday.net/static/Pictures/2954/00000832829.jpg?width=800",
-          "caption": "Stacaravan Cocoon Premium"
-        },
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Terrasse-eines-Mobilheims-auf-dem-Campingplatz-df926e2e-ccd0-49be-b2f7-b89375f4744e.jpg?auto=compress",
-          "caption": "Terras van een stacaravan"
-        }
-      ]
-    }
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Luftaufnahme-des-Campingplatzes-fb94dacb-5e4b-4c31-9eb8-9cd21a909ddc.jpg?auto=compress",
+        "caption": "Luchtfoto van camping en stacaravans",
+        "category": "accommodatie",
+        "source": "anwb-camping-cocoon-premium"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2954/00000832829.jpg?width=800",
+        "caption": "Stacaravan Cocoon Premium",
+        "category": "accommodatie",
+        "source": "anwb-camping-cocoon-premium"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-parc-la-clusure/images/Camping-Sandaya-Parc-La-Clusure--Camping-Parc-La-Clusure---Terrasse-eines-Mobilheims-auf-dem-Campingplatz-df926e2e-ccd0-49be-b2f7-b89375f4744e.jpg?auto=compress",
+        "caption": "Terras van een stacaravan",
+        "category": "accommodatie",
+        "source": "anwb-camping-cocoon-premium"
+      }
+    ]
   },
   {
     "id": "ardennen-camping-bertrix",
     "name": "Ardennen Camping Bertrix",
     "country": "België",
     "region": "Belgisch Luxemburg · Bertrix",
-    "distanceKm": 255,
-    "pool": true,
-    "slides": null,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "BestCamp vermeldt verwarmde buitenzwembaden van 25 °C. De regionale campinggids bevestigt dat ook het aparte peuterbad verwarmd is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": null,
-    "price7NightsEUR": null,
-    "bookingUrl": "https://www.vacanceselect.com/nl/camping/belgie/ardennen/ardennen-bertrix",
+    "location": {
+      "lat": 49.838238,
+      "lon": 5.251751
+    },
     "notes": "Verwarmde buitenbaden, een apart peuterbad en een speelbos. Er zijn stacaravans met drie slaapkamers. Een waterglijbaan en airco zijn nog niet bevestigd.",
-    "sources": [
-      {
+    "bookingUrl": "https://www.vacanceselect.com/nl/camping/belgie/ardennen/ardennen-bertrix",
+    "facts": {
+      "distanceKm": {
+        "value": 255,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "BestCamp vermeldt verwarmde buitenzwembaden van 25 °C. De regionale campinggids bevestigt dat ook het aparte peuterbad verwarmd is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "vacansoleil-camping-en-zwembaden": {
         "label": "Vacansoleil · camping en zwembaden",
         "url": "https://www.vacansoleil.nl/camping/belgie/wallonie/bertrix/ardennen-camping-bertrix-890071/"
       },
-      {
+      "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/ardennen-camping-bertrix"
       },
-      {
+      "camping-bertrix-accommodatieplattegrond": {
         "label": "Camping Bertrix · accommodatieplattegrond",
         "url": "https://www.campingbertrix.be/media_file/plattegrond-bertrix-2025-nl_67da6fee4b486.pdf"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.838238%2C5.251751"
       },
-      {
+      "bestcamp-verwarmde-buitenzwembaden": {
         "label": "BestCamp: verwarmde buitenzwembaden",
         "url": "https://www.bestcamp.nl/campings/ardennen_camping_bertrix"
       },
-      {
+      "belgische-ardennen-verwarmd-peuterbad": {
         "label": "Belgische Ardennen: verwarmd peuterbad",
         "url": "https://belgischeardennen.nl/camping/ardennen-camping-bertrix/"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "ANWB Camping",
-        "url": "https://www.anwbcamping.nl/campings/ardennen-camping-bertrix"
+    },
+    "photos": [
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:ardennen-camping-bertrix/images/Ardennen-Camping-Bertrix---Blick-von-der-Terrasse-auf-de-Pool-dcaf1319-1441-4ef3-a7ba-abaac70b8ad3.jpg?auto=compress",
+        "caption": "Buitenzwembad bij het terras",
+        "category": "zwemmen",
+        "source": "anwb-camping"
       },
-      "photos": [
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:ardennen-camping-bertrix/images/Ardennen-Camping-Bertrix---Blick-von-der-Terrasse-auf-de-Pool-dcaf1319-1441-4ef3-a7ba-abaac70b8ad3.jpg?auto=compress",
-          "caption": "Buitenzwembad bij het terras"
-        },
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:ardennen-camping-bertrix/images/Ardennen-Camping-Bertrix----Luftaufnahme-des-Campingplatzes-bei-Sonnenuntergang-c18298c9-ab55-4c48-a275-d6f943a7f515.jpg?auto=compress",
-          "caption": "Camping bij zonsondergang"
-        },
-        {
-          "src": "https://static.secureholiday.net/static/Pictures/3682/00000519736.jpg?width=800",
-          "caption": "Stacaravan Flores voor zes personen"
-        },
-        {
-          "src": "https://static.secureholiday.net/static/Pictures/3682/00001363371.jpg?width=800",
-          "caption": "Stacaravan Premium Flores voor zes personen"
-        }
-      ]
-    }
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:ardennen-camping-bertrix/images/Ardennen-Camping-Bertrix----Luftaufnahme-des-Campingplatzes-bei-Sonnenuntergang-c18298c9-ab55-4c48-a275-d6f943a7f515.jpg?auto=compress",
+        "caption": "Camping bij zonsondergang",
+        "category": "park",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/3682/00000519736.jpg?width=800",
+        "caption": "Stacaravan Flores voor zes personen",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/3682/00001363371.jpg?width=800",
+        "caption": "Stacaravan Premium Flores voor zes personen",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      }
+    ]
   },
   {
     "id": "hu-birkelt-village",
     "name": "hu Birkelt village",
     "country": "Luxemburg",
     "region": "Kanton Mersch · Larochette",
-    "distanceKm": 276,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": null,
-    "heatedOutdoorPools": false,
-    "poolHeatingNotes": "De uitbater noemt het overdekte bad verwarmd. Homair vermeldt het buitenbad als onverwarmd.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 49.785015,
+      "lon": 6.210217
+    },
     "notes": "Verwarmd zwembad met schuifdak, glijbanen en een ondiepe buitenzone voor kinderen van 15–30 cm diep. De hu stay Excellence XL is een stacaravan met drie slaapkamers en airco.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 276,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": false
+      },
+      "poolHeatingNotes": {
+        "value": "De uitbater noemt het overdekte bad verwarmd. Homair vermeldt het buitenbad als onverwarmd."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "hu-openair-waterpark": {
         "label": "hu Openair · waterpark",
         "url": "https://birkelt.huopenair.com/facilities/water-park"
       },
-      {
+      "hu-openair-hu-stay-excellence-xl": {
         "label": "hu Openair · hu stay Excellence XL",
         "url": "https://birkelt.huopenair.com/accommodations/hu-stay-excellence-xl"
       },
-      {
+      "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/birkelt-village"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.785015%2C6.210217"
       },
-      {
+      "homair-buitenbad-onverwarmd": {
         "label": "Homair: buitenbad onverwarmd",
         "url": "https://www.homair.com/camping/hu-birkelt-village"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "hu Openair · waterpark",
-        "url": "https://birkelt.huopenair.com/facilities/water-park"
+    },
+    "photos": [
+      {
+        "src": "https://cdn.huopenair.com/huopenair/birkelt/shooting-2025/outdoor-swimming-pool-bk-2025.jpg",
+        "caption": "Ondiep buitenbad",
+        "category": "zwemmen",
+        "source": "hu-openair-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://cdn.huopenair.com/huopenair/birkelt/shooting-2025/outdoor-swimming-pool-bk-2025.jpg",
-          "caption": "Ondiep buitenbad"
-        },
-        {
-          "src": "https://cdn.huopenair.com/huopenair/birkelt/shooting-2025/indoor-pool5-bk-2025.jpg",
-          "caption": "Zwembad onder de koepel"
-        },
-        {
-          "src": "https://cdn.huopenair.com/huopenair/birkelt/sistemazioni/2023/stay-premium/stay-premium-plus-1.jpg",
-          "caption": "Stacaravan hu stay Excellence XL",
-          "source": {
-            "label": "hu Openair · hu stay Excellence XL",
-            "url": "https://birkelt.huopenair.com/accommodations/hu-stay-excellence-xl"
-          }
-        },
-        {
-          "src": "https://cdn.huopenair.com/huopenair/birkelt/sistemazioni/2023/stay-premium/stay-premium-plus-4.jpg",
-          "caption": "Keuken van de hu stay Excellence XL",
-          "source": {
-            "label": "hu Openair · hu stay Excellence XL",
-            "url": "https://birkelt.huopenair.com/accommodations/hu-stay-excellence-xl"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://cdn.huopenair.com/huopenair/birkelt/shooting-2025/indoor-pool5-bk-2025.jpg",
+        "caption": "Zwembad onder de koepel",
+        "category": "zwemmen",
+        "source": "hu-openair-waterpark"
+      },
+      {
+        "src": "https://cdn.huopenair.com/huopenair/birkelt/sistemazioni/2023/stay-premium/stay-premium-plus-1.jpg",
+        "caption": "Stacaravan hu stay Excellence XL",
+        "category": "accommodatie",
+        "source": "hu-openair-hu-stay-excellence-xl"
+      },
+      {
+        "src": "https://cdn.huopenair.com/huopenair/birkelt/sistemazioni/2023/stay-premium/stay-premium-plus-4.jpg",
+        "caption": "Keuken van de hu stay Excellence XL",
+        "category": "accommodatie",
+        "source": "hu-openair-hu-stay-excellence-xl"
+      }
+    ]
   },
   {
     "id": "la-croix-du-vieux-pont",
     "name": "La Croix du Vieux Pont",
     "country": "Frankrijk",
     "region": "Hauts-de-France · Berny-Rivière",
-    "distanceKm": 352,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het peuterbad hoort bij het verwarmde overdekte waterpark. Het buitenzwembad wordt alleen in juli en augustus verwarmd.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
-    "bookingUrl": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont#prijzen",
+    "location": {
+      "lat": 49.41114,
+      "lon": 3.11548
+    },
     "notes": "Verwarmde binnenbaden, grote glijbanen, een peuterbad met kleine glijbanen en een lagune met zandstrand. Roan biedt op deze Homair-camping de Premium Lounge-stacaravan met drie slaapkamers en airco.",
-    "sources": [
-      {
+    "bookingUrl": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont#prijzen",
+    "facts": {
+      "distanceKm": {
+        "value": 352,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het peuterbad hoort bij het verwarmde overdekte waterpark. Het buitenzwembad wordt alleen in juli en augustus verwarmd."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "homair-camping-en-waterpark": {
         "label": "Homair · camping en waterpark",
         "url": "https://www.homair.com/en/campsite/la-croix-du-vieux-pont"
       },
-      {
+      "roan-stacaravans": {
         "label": "Roan · stacaravans",
         "url": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont"
       },
-      {
+      "roan-plattegrond-accommodaties": {
         "label": "Roan · plattegrond accommodaties",
         "url": "https://www.roan.co.uk/camping/france/picardy/camping-la-croix-du-vieux-pont/download-map"
       },
-      {
+      "roan-premium-lounge": {
         "label": "Roan · Premium Lounge",
         "url": "https://www.roan.be/premium-lounge-13"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.41114%2C3.11548"
       },
-      {
+      "la-croix-du-vieux-pont-verwarmd-waterpark-en-zom": {
         "label": "La Croix du Vieux Pont: verwarmd waterpark en zomerverwarming buitenbad",
         "url": "https://www.la-croix-du-vieux-pont.com/en/swimming-pool-and-beach-area/"
       },
-      {
+      "marvilla-parks-peuterbad-in-het-verwarmde-binnen": {
         "label": "Marvilla Parks: peuterbad in het verwarmde binnenwaterpark",
         "url": "https://www.marvilla-parks.com/en/campsite/la-croix-du-vieux-pont"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Homair · camping en waterpark",
-        "url": "https://www.homair.com/en/campsite/la-croix-du-vieux-pont"
       },
-      "photos": [
-        {
-          "src": "https://cdn-2.homair.com/photos/france/picardie/berny-riviere/la-croix-du-vieux-pont_262760.jpg",
-          "caption": "Overdekt zwembad"
-        },
-        {
-          "src": "https://cdn-2.homair.com/hopal_v2/hv/images/2025-08/aire-de-jeux-OK.jpg?width=486&height=365",
-          "caption": "Speeltuin op de camping"
-        },
-        {
-          "src": "https://www.la-croix-du-vieux-pont.com/wp-content/uploads/sites/8/2021/04/homair_080822_2048px-768x512.jpg",
-          "caption": "Stacaravans tussen het groen",
-          "source": {
-            "label": "La Croix du Vieux Pont · Stacaravans",
-            "url": "https://www.la-croix-du-vieux-pont.com/en/mobile-homes/"
-          }
-        },
-        {
-          "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/5cb06a2927df4.webp?version=1708943003",
-          "caption": "Woonkamer van de Premium Lounge",
-          "source": {
-            "label": "Roan · Premium Lounge",
-            "url": "https://www.roan.be/premium-lounge-13"
-          }
-        }
-      ]
-    }
+      "la-croix-du-vieux-pont-stacaravans": {
+        "label": "La Croix du Vieux Pont · Stacaravans",
+        "url": "https://www.la-croix-du-vieux-pont.com/en/mobile-homes/"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn-2.homair.com/photos/france/picardie/berny-riviere/la-croix-du-vieux-pont_262760.jpg",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "homair-camping-en-waterpark"
+      },
+      {
+        "src": "https://cdn-2.homair.com/hopal_v2/hv/images/2025-08/aire-de-jeux-OK.jpg?width=486&height=365",
+        "caption": "Speeltuin op de camping",
+        "category": "park",
+        "source": "homair-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.la-croix-du-vieux-pont.com/wp-content/uploads/sites/8/2021/04/homair_080822_2048px-768x512.jpg",
+        "caption": "Stacaravans tussen het groen",
+        "category": "accommodatie",
+        "source": "la-croix-du-vieux-pont-stacaravans"
+      },
+      {
+        "src": "https://www.roan.be/uploads/cache/camping_carousel/uploads/accommodation-type/carousel/5cb06a2927df4.webp?version=1708943003",
+        "caption": "Woonkamer van de Premium Lounge",
+        "category": "accommodatie",
+        "source": "roan-premium-lounge"
+      }
+    ]
   },
   {
     "id": "capfun-la-dune-fleurie",
     "name": "Capfun La Dune Fleurie",
     "country": "Frankrijk",
     "region": "Hauts-de-France · Quend-Plage",
-    "distanceKm": 363,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Twee buitenzwembaden en het buitenpeuterbad zijn verwarmd. Ook het overdekte peuterbad is verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 50.318075,
+      "lon": 1.582771
+    },
+    "notes": "Twee binnenbaden, grote glijbanen en een speelpeuterbad. De waterspeelzone met kleine glijbanen is gericht op 3–6 jaar. Het strand ligt op ongeveer 3 km. De Resort Tip Top Presta heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-france-picardie-dune_fleurie-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 363,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Twee buitenzwembaden en het buitenpeuterbad zijn verwarmd. Ook het overdekte peuterbad is verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1169,
@@ -1147,66 +1519,93 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=dune_fleurie&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=1595&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Twee binnenbaden, grote glijbanen en een speelpeuterbad. De waterspeelzone met kleine glijbanen is gericht op 3–6 jaar. Het strand ligt op ongeveer 3 km. De Resort Tip Top Presta heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/camping-france-picardie-dune_fleurie-NL.html"
       },
-      {
+      "capfun-accommodaties-frans": {
         "label": "Capfun · accommodaties (Frans)",
         "url": "https://www.capfun.com/campsite-france-picardie-dune_fleurie-FR.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.318075%2C1.582771"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/camping-france-picardie-dune_fleurie-NL.html"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/01.webp",
-          "caption": "Waterpark met zwembaden en glijbanen"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/07.webp",
-          "caption": "Overdekt zwembad"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/05.webp",
-          "caption": "Stacaravans bij de kinderspeeltuin"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/06042020-040556-num3-hebergement_id_3974.jpg",
-          "caption": "Slaapkamer in de Falabraque Tip Top Presta",
-          "source": {
-            "label": "Capfun · Falabraque Tip Top Presta",
-            "url": "https://www.capfun.nl/hebergements-dune_fleurie-39-1595-NL.html"
-          }
-        }
-      ]
-    }
+      "capfun-falabraque-tip-top-presta": {
+        "label": "Capfun · Falabraque Tip Top Presta",
+        "url": "https://www.capfun.nl/hebergements-dune_fleurie-39-1595-NL.html"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/01.webp",
+        "caption": "Waterpark met zwembaden en glijbanen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/07.webp",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/DUNE_FLEURIE/Web/grandes1280/05.webp",
+        "caption": "Stacaravans bij de kinderspeeltuin",
+        "category": "accommodatie",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/06042020-040556-num3-hebergement_id_3974.jpg",
+        "caption": "Slaapkamer in de Falabraque Tip Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-falabraque-tip-top-presta"
+      }
+    ]
   },
   {
     "id": "capfun-la-mirabelle",
     "name": "Capfun La Mirabelle",
     "country": "Frankrijk",
     "region": "Grand Est · Volstroff",
-    "distanceKm": 364,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 49.298659,
+      "lon": 6.270373
+    },
+    "notes": "Binnen- en buitenzwembad, glijbanen en een overdekt speelpeuterbad. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-la_mirabelle-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 364,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1106,
@@ -1214,70 +1613,93 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=la_mirabelle&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=6593&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Binnen- en buitenzwembad, glijbanen en een overdekt speelpeuterbad. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-stacaravans": {
         "label": "Capfun · camping en stacaravans",
         "url": "https://www.capfun.nl/camping-la_mirabelle-NL.html"
       },
-      {
+      "acsi-eurocampings": {
         "label": "ACSI Eurocampings",
         "url": "https://www.eurocampings.nl/frankrijk/lotharingen/moselle/volstroff/capfun-camping-la-mirabelle-111115"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.298659%2C6.270373"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en stacaravans",
-        "url": "https://www.capfun.nl/camping-la_mirabelle-NL.html"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/MIRABELLE/Web/grandes1280/01.webp",
-          "caption": "Waterpark en meer"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/MIRABELLE/Web/grandes1280/13.webp",
-          "caption": "Overdekt zwembad met waterspeeltoestellen"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/11092025-021648-num1-hebergement_id_2918.jpg",
-          "caption": "Raoul-stacaravan",
-          "source": {
-            "label": "Capfun · Raoul",
-            "url": "https://www.capfun.nl/hebergements-la_mirabelle-31-6593-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/11092025-021705-num3-hebergement_id_2918.jpg",
-          "caption": "Interieur van de Raoul-stacaravan",
-          "source": {
-            "label": "Capfun · Raoul",
-            "url": "https://www.capfun.nl/hebergements-la_mirabelle-31-6593-NL.html"
-          }
-        }
-      ]
-    }
+      "capfun-raoul": {
+        "label": "Capfun · Raoul",
+        "url": "https://www.capfun.nl/hebergements-la_mirabelle-31-6593-NL.html"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/MIRABELLE/Web/grandes1280/01.webp",
+        "caption": "Waterpark en meer",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-stacaravans"
+      },
+      {
+        "src": "https://www.capfun.nl/photo/MIRABELLE/Web/grandes1280/13.webp",
+        "caption": "Overdekt zwembad met waterspeeltoestellen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-stacaravans"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/11092025-021648-num1-hebergement_id_2918.jpg",
+        "caption": "Raoul-stacaravan",
+        "category": "accommodatie",
+        "source": "capfun-raoul"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/11092025-021705-num3-hebergement_id_2918.jpg",
+        "caption": "Interieur van de Raoul-stacaravan",
+        "category": "accommodatie",
+        "source": "capfun-raoul"
+      }
+    ]
   },
   {
     "id": "capfun-fredland",
     "name": "Capfun Fredland",
     "country": "Frankrijk",
     "region": "Île-de-France · Tournan-en-Brie",
-    "distanceKm": 437,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 48.734422,
+      "lon": 2.764357
+    },
+    "notes": "Verwarmde binnen- en buitenbaden, een overdekt peuterspeelbad en vijf glijbanen. De Raoul-stacaravan voor zes personen heeft drie slaapkamers, twee badkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/camping-frankrijk-ile_de_france-fredland-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 437,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 938,
@@ -1285,414 +1707,534 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fredland&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=734&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Verwarmde binnen- en buitenbaden, een overdekt peuterspeelbad en vijf glijbanen. De Raoul-stacaravan voor zes personen heeft drie slaapkamers, twee badkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/camping-frankrijk-ile_de_france-fredland-NL.html"
       },
-      {
+      "capfun-stacaravan": {
         "label": "Capfun · stacaravan",
         "url": "https://www.capfun.nl/hebergements-fredland--734-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.734422%2C2.764357"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/camping-frankrijk-ile_de_france-fredland-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/FREDLAND/Web/grandes1280/01.webp",
+        "caption": "Camping en waterpark vanuit de lucht",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/FREDLAND/Web/grandes1280/01.webp",
-          "caption": "Camping en waterpark vanuit de lucht"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/FREDLAND/Web/grandes1280/13.webp",
-          "caption": "Overdekt zwembad met glijbanen"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/26112024-084052-num1-hebergement_id_8180.jpg",
-          "caption": "Raoul-stacaravan voor zes personen",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-fredland--734-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/20112020-123501-num3-hebergement_id_3822.jpg",
-          "caption": "Interieur van de Raoul-stacaravan",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-fredland--734-NL.html"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/FREDLAND/Web/grandes1280/13.webp",
+        "caption": "Overdekt zwembad met glijbanen",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/26112024-084052-num1-hebergement_id_8180.jpg",
+        "caption": "Raoul-stacaravan voor zes personen",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/20112020-123501-num3-hebergement_id_3822.jpg",
+        "caption": "Interieur van de Raoul-stacaravan",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      }
+    ]
   },
   {
     "id": "flower-camping-vitamin",
     "name": "Flower Camping Vitamin",
     "country": "Frankrijk",
     "region": "Normandië · Saint-Aubin-sur-Scie",
-    "distanceKm": 439,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "De camping vermeldt voor alle baden 24 tot 28 °C en noemt 15 maart tot 20 september als openingsperiode van het waterpark in 2027.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": null,
-    "price7NightsEUR": null,
-    "bookingUrl": "https://www.camping-vitamin.com/location-mobil-home-saint-aubin-sur-scie/",
+    "location": {
+      "lat": 49.900277777777774,
+      "lon": 1.0744444444444445
+    },
     "notes": "Overdekt bad, waterglijbanen en een peuterbad bij Dieppe. De camping vermeldt bij de Premium-stacaravan met drie slaapkamers een luchtkoeler. Airconditioning is nog niet bevestigd.",
-    "sources": [
-      {
+    "bookingUrl": "https://www.camping-vitamin.com/location-mobil-home-saint-aubin-sur-scie/",
+    "facts": {
+      "distanceKm": {
+        "value": 439,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "De camping vermeldt voor alle baden 24 tot 28 °C en noemt 15 maart tot 20 september als openingsperiode van het waterpark in 2027."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "vacansoleil-camping": {
         "label": "Vacansoleil · camping",
         "url": "https://www.vacansoleil.nl/camping/frankrijk/normandie/saint-aubin-sur-scie/flower-camping-vitamine-60496/"
       },
-      {
+      "flower-camping-vitamin-waterpark": {
         "label": "Flower Camping Vitamin · waterpark",
         "url": "https://www.camping-vitamin.com/camping-espace-aquatique-saint-aubin-sur-scie/"
       },
-      {
+      "flower-camping-vitamin-stacaravans": {
         "label": "Flower Camping Vitamin · stacaravans",
         "url": "https://www.camping-vitamin.com/location-mobil-home-saint-aubin-sur-scie/"
       },
-      {
+      "campingnavigator-locatie": {
         "label": "Campingnavigator · locatie",
         "url": "https://campingnavigator.com/fr/campings-france/la-normandie/camping-vitamin"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.900277777777774%2C1.0744444444444445"
       },
-      {
+      "flower-campings-peuterbad-in-het-verwarmde-buite": {
         "label": "Flower Campings: peuterbad in het verwarmde buitenbad",
         "url": "https://www.flowercampings.com/camping-haute-normandie/camping-vitamin"
-      }
-    ],
-    "gallery": {
-      "source": {
+      },
+      "normandie-tourisme-flower-camping-vitamin": {
         "label": "Normandie Tourisme · Flower Camping Vitamin",
         "url": "https://en.normandie-tourisme.fr/campsites-and-caravaning/flower-camping-vitamin/"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/f124fdcded1f1af9.webp",
+        "caption": "Overdekt binnenzwembad",
+        "category": "zwemmen",
+        "source": "normandie-tourisme-flower-camping-vitamin"
       },
-      "photos": [
-        {
-          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/f124fdcded1f1af9.webp",
-          "caption": "Overdekt binnenzwembad"
-        },
-        {
-          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/1e4fb4a3e077f987.webp",
-          "caption": "Kinderbad met waterspeeltoestellen"
-        },
-        {
-          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/c78dbd04aeb7c77e.webp",
-          "caption": "Stacaravan met overdekt terras"
-        },
-        {
-          "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/a4a04ac64d793f57.webp",
-          "caption": "Kampeerplaatsen tussen de hagen"
-        }
-      ]
-    }
+      {
+        "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/1e4fb4a3e077f987.webp",
+        "caption": "Kinderbad met waterspeeltoestellen",
+        "category": "zwemmen",
+        "source": "normandie-tourisme-flower-camping-vitamin"
+      },
+      {
+        "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/c78dbd04aeb7c77e.webp",
+        "caption": "Stacaravan met overdekt terras",
+        "category": "accommodatie",
+        "source": "normandie-tourisme-flower-camping-vitamin"
+      },
+      {
+        "src": "https://cdn.iris-etourism.io/media/normandie_tourisme/HPANOR076FS00049/a4a04ac64d793f57.webp",
+        "caption": "Kampeerplaatsen tussen de hagen",
+        "category": "park",
+        "source": "normandie-tourisme-flower-camping-vitamin"
+      }
+    ]
   },
   {
     "id": "sudsee-camp",
     "name": "Südsee-Camp",
     "country": "Duitsland",
     "region": "Nedersaksen · Wietzendorf",
-    "distanceKm": 486,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": null,
-    "heatedOutdoorPools": null,
-    "poolHeatingNotes": "De camping toont een overdekt zwemparadijs en een zwemmeer. Een verwarmd peuterbad en verwarmde buitenbaden zijn niet afzonderlijk bevestigd.",
-    "mobileHome3Bedrooms": null,
-    "airConditioning": null,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 52.93191667,
+      "lon": 9.96506667
+    },
     "notes": "Subtropisch binnenbad met glijbanen, een peuterbad met piratenschip en een zwemmeer met zandstrand. Voor het binnenbad betaal je apart. ANWB vermeldt een chalet met drie slaapkamers.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 486,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "De camping toont een overdekt zwemparadijs en een zwemmeer. Een verwarmd peuterbad en verwarmde buitenbaden zijn niet afzonderlijk bevestigd."
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "eurocamp-zwemmen-en-camping": {
         "label": "Eurocamp · zwemmen en camping",
         "url": "https://www.eurocamp.nl/camping/duitsland/luneburger-heide/camping-sudsee-camp"
       },
-      {
+      "anwb-camping-accommodaties": {
         "label": "ANWB Camping · accommodaties",
         "url": "https://www.anwbcamping.nl/campings/suedsee-camp"
       },
-      {
+      "luneburger-heide-peuterbad": {
         "label": "Lüneburger Heide · peuterbad",
         "url": "https://www.lueneburger-heide-attraktionen.de/suedsee-camp-wietzendorf.php"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.93191667%2C9.96506667"
       },
-      {
+      "sudsee-camp-zwembad-en-zwemmeer": {
         "label": "Südsee-Camp: zwembad en zwemmeer",
         "url": "https://www.suedsee-camp.de/freizeit-gastro/schwimmbad-see/"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Eurocamp · zwemmen en camping",
-        "url": "https://www.eurocamp.nl/camping/duitsland/luneburger-heide/camping-sudsee-camp"
       },
-      "photos": [
-        {
-          "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_GE019_homair_205300_rwpjm4.jpg?_a=BAVMn6E80",
-          "caption": "Overdekt golfslagbad"
-        },
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:suedsee-camp/images/Suedsee-Camp---Campingplatz-aus-der-Vogelperspektive-c6075529-c90f-4e21-8b52-7512d3189283.jpg?auto=compress",
-          "caption": "Luchtfoto van camping en zwemmeer",
-          "source": {
-            "label": "ANWB Camping · accommodaties",
-            "url": "https://www.anwbcamping.nl/campings/suedsee-camp"
-          }
-        },
-        {
-          "src": "https://www.suedsee-camp.de/fileadmin/user_upload/Vermietung/Chalets/chalets_typ3_768x768_01.webp",
-          "caption": "Chalet type 3",
-          "source": {
-            "label": "Südsee-Camp · Chalets",
-            "url": "https://www.suedsee-camp.de/en/accommodations/chalets"
-          }
-        },
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:suedsee-camp/images/Suedsee-Camp---Mobilheime-mit-Terrasse-und-Blick-auf-den-See-caded8d4-dce0-40e9-bba4-470ce1d554b1.jpg?auto=compress",
-          "caption": "Stacaravans met terras aan het water",
-          "source": {
-            "label": "ANWB Camping · accommodaties",
-            "url": "https://www.anwbcamping.nl/campings/suedsee-camp"
-          }
-        }
-      ]
-    }
+      "sudsee-camp-chalets": {
+        "label": "Südsee-Camp · Chalets",
+        "url": "https://www.suedsee-camp.de/en/accommodations/chalets"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_GE019_homair_205300_rwpjm4.jpg?_a=BAVMn6E80",
+        "caption": "Overdekt golfslagbad",
+        "category": "zwemmen",
+        "source": "eurocamp-zwemmen-en-camping"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:suedsee-camp/images/Suedsee-Camp---Campingplatz-aus-der-Vogelperspektive-c6075529-c90f-4e21-8b52-7512d3189283.jpg?auto=compress",
+        "caption": "Luchtfoto van camping en zwemmeer",
+        "category": "zwemmen",
+        "source": "anwb-camping-accommodaties"
+      },
+      {
+        "src": "https://www.suedsee-camp.de/fileadmin/user_upload/Vermietung/Chalets/chalets_typ3_768x768_01.webp",
+        "caption": "Chalet type 3",
+        "category": "accommodatie",
+        "source": "sudsee-camp-chalets"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:suedsee-camp/images/Suedsee-Camp---Mobilheime-mit-Terrasse-und-Blick-auf-den-See-caded8d4-dce0-40e9-bba4-470ce1d554b1.jpg?auto=compress",
+        "caption": "Stacaravans met terras aan het water",
+        "category": "accommodatie",
+        "source": "anwb-camping-accommodaties"
+      }
+    ]
   },
   {
     "id": "domaine-des-bans",
     "name": "Domaine des Bans",
     "country": "Frankrijk",
     "region": "Grand Est · Corcieux",
-    "distanceKm": 540,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": null,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "De camping bevestigt het verwarmde buitenzwembad. De huidige campingpagina bevestigt niet afzonderlijk dat het ondiepe peuterbad verwarmd wordt.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 48.168902122424065,
+      "lon": 6.880018185269628
+    },
     "notes": "Afdekbaar zwembad, glijbanen in juli en augustus en een apart pierenbadje. Yelloh! Village biedt een stacaravan voor zes personen met drie slaapkamers en airco.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 540,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "De camping bevestigt het verwarmde buitenzwembad. De huidige campingpagina bevestigt niet afzonderlijk dat het ondiepe peuterbad verwarmd wordt."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "eurocamp-waterpark": {
         "label": "Eurocamp · waterpark",
         "url": "https://www.eurocamp.nl/camping/frankrijk/vogezen/camping-domaine-des-bans"
       },
-      {
+      "yelloh-village-stacaravan-met-airco": {
         "label": "Yelloh! Village · stacaravan met airco",
         "url": "https://www.yellohvillage.fr/camping/le_domaine_des_bans/nos_locations/68381"
       },
-      {
+      "domaine-des-bans-locatie": {
         "label": "Domaine des Bans · locatie",
         "url": "https://www.domaine-des-bans.fr/contact-acces/"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.168902122424065%2C6.880018185269628"
       },
-      {
+      "domaine-des-bans-verwarmd-buitenbad-en-overdekt": {
         "label": "Domaine des Bans: verwarmd buitenbad en overdekt peuterbad",
         "url": "https://www.domaine-des-bans.fr/quelles-animations-au-camping-le-domaine-des-bans/"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Eurocamp · waterpark",
-        "url": "https://www.eurocamp.nl/camping/frankrijk/vogezen/camping-domaine-des-bans"
       },
-      "photos": [
-        {
-          "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_ds_domaine-des-bans-pool_waterslides_01_zfkg5m.jpg?_a=BAVMn6E80",
-          "caption": "Zwembad met waterglijbanen"
-        },
-        {
-          "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203574_rx2fyo.jpg?_a=BAVMn6E80",
-          "caption": "Camping Domaine des Bans"
-        },
-        {
-          "src": "https://www.domaine-des-bans.fr/wp-content/uploads/2024/09/1_exterieur_cottage_premium_6p_3ch_avec_spa-1-1024x768.jpg",
-          "caption": "Premium-cottage met privéspa",
-          "source": {
-            "label": "Domaine des Bans · Accommodaties",
-            "url": "https://www.domaine-des-bans.fr/hebergement/"
-          }
-        },
-        {
-          "src": "https://www.domaine-des-bans.fr/wp-content/uploads/2024/09/2025_Romanee_Domaine_des_Bans_Cottage_6p_3ch_4fl_001-1024x683.jpg",
-          "caption": "Cottage voor zes personen met drie slaapkamers",
-          "source": {
-            "label": "Domaine des Bans · Accommodaties",
-            "url": "https://www.domaine-des-bans.fr/hebergement/"
-          }
-        }
-      ]
-    }
+      "domaine-des-bans-accommodaties": {
+        "label": "Domaine des Bans · Accommodaties",
+        "url": "https://www.domaine-des-bans.fr/hebergement/"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_ds_domaine-des-bans-pool_waterslides_01_zfkg5m.jpg?_a=BAVMn6E80",
+        "caption": "Zwembad met waterglijbanen",
+        "category": "zwemmen",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203574_rx2fyo.jpg?_a=BAVMn6E80",
+        "caption": "Camping Domaine des Bans",
+        "category": "park",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://www.domaine-des-bans.fr/wp-content/uploads/2024/09/1_exterieur_cottage_premium_6p_3ch_avec_spa-1-1024x768.jpg",
+        "caption": "Premium-cottage met privéspa",
+        "category": "accommodatie",
+        "source": "domaine-des-bans-accommodaties"
+      },
+      {
+        "src": "https://www.domaine-des-bans.fr/wp-content/uploads/2024/09/2025_Romanee_Domaine_des_Bans_Cottage_6p_3ch_4fl_001-1024x683.jpg",
+        "caption": "Cottage voor zes personen met drie slaapkamers",
+        "category": "accommodatie",
+        "source": "domaine-des-bans-accommodaties"
+      }
+    ]
   },
   {
     "id": "sandaya-cote-de-nacre",
     "name": "Sandaya Côte de Nacre",
     "country": "Frankrijk",
     "region": "Normandië · Saint-Aubin-sur-Mer",
-    "distanceKm": 595,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": null,
-    "heatedOutdoorPools": false,
-    "poolHeatingNotes": "Sandaya vermeldt verwarming voor het overdekte zwembad. Campings.com en E.Leclerc vermelden dat het buitenbad onverwarmd is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 49.325806,
+      "lon": -0.390444
+    },
     "notes": "Net als in Houlgate kun je naar zee en bij minder weer binnen zwemmen. Het strand ligt op 500 meter. Het waterpark heeft glijbanen, peuterbaden en waterstralen. De Nautilus Premium-stacaravan heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 595,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": false
+      },
+      "poolHeatingNotes": {
+        "value": "Sandaya vermeldt verwarming voor het overdekte zwembad. Campings.com en E.Leclerc vermelden dat het buitenbad onverwarmd is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "vacansoleil-camping-en-waterpark": {
         "label": "Vacansoleil · camping en waterpark",
         "url": "https://www.vacansoleil.be/nl/camping/frankrijk/normandie/saint-aubin-sur-mer/camping-sandaya-cote-de-nacre-75814/"
       },
-      {
+      "sandaya-zwemvoorzieningen": {
         "label": "Sandaya · zwemvoorzieningen",
         "url": "https://www.sandaya.nl/onze-campings/cote-de-nacre/zwemmen"
       },
-      {
+      "sandaya-nautilus-premium": {
         "label": "Sandaya · Nautilus Premium",
         "url": "https://www.sandaya.co.uk/our-campsites/cote-de-nacre/rental-units/10213"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.325806%2C-0.390444"
       },
-      {
+      "e-leclerc-buitenbad-onverwarmd": {
         "label": "E.Leclerc: buitenbad onverwarmd",
         "url": "https://www.voyages.leclerc/product/987511?c.desti=FR.NOD.SAM"
-      }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Vacansoleil · camping en waterpark",
-        "url": "https://www.vacansoleil.be/nl/camping/frankrijk/normandie/saint-aubin-sur-mer/camping-sandaya-cote-de-nacre-75814/"
       },
-      "photos": [
-        {
-          "src": "https://static5.vacansoleil.com/ws-photos/FRANCE/saint-aubin-sur-mer/residences/camping-sandaya-cote-de-nacre/camping-sandaya-cote-de-nacre26.jpeg?w=467&h=240&nw=1&crop=1",
-          "caption": "Waterpark van Sandaya Côte de Nacre"
-        },
-        {
-          "src": "https://static5.vacansoleil.com/ws-photos/FRANCE/saint-aubin-sur-mer/residences/camping-sandaya-cote-de-nacre/camping-sandaya-cote-de-nacre12.jpeg?w=700&h=480&nw=1&crop=1",
-          "caption": "Camping en kust vanuit de lucht"
-        },
-        {
-          "src": "https://img.sandayagroupe.eu/images/_aliases/banner_accomodation_1024x682/5/4/3/2/32345-67-fre-FR/ae79fd52199e-Web_crop-CDN_10_Cottage_Nautilus_6p_3ch_premium_005.jpg",
-          "caption": "Cottage Nautilus Premium voor zes personen",
-          "source": {
-            "label": "Sandaya · Nautilus Premium",
-            "url": "https://www.sandaya.co.uk/our-campsites/cote-de-nacre/rental-units/10213"
-          }
-        },
-        {
-          "src": "https://www.campings.com/img/_/square-medium/85593/283193/c807dda0-7f2f-4ad6-9496-50462aaaf4fe.jpg/camping-sandaya-la-cote-de-nacre-85593-mobilhome-6-personnes-cottage-nautilus-6p-3ch-2sdb-premium-2.jpg",
-          "caption": "Cottage Nautilus Premium",
-          "source": {
-            "label": "Campings.com · Cottage Nautilus",
-            "url": "https://www.campings.com/fr/camping/camping-sandaya-la-cote-de-nacre-85593"
-          }
-        }
-      ]
-    }
+      "campings-com-cottage-nautilus": {
+        "label": "Campings.com · Cottage Nautilus",
+        "url": "https://www.campings.com/fr/camping/camping-sandaya-la-cote-de-nacre-85593"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://static5.vacansoleil.com/ws-photos/FRANCE/saint-aubin-sur-mer/residences/camping-sandaya-cote-de-nacre/camping-sandaya-cote-de-nacre26.jpeg?w=467&h=240&nw=1&crop=1",
+        "caption": "Waterpark van Sandaya Côte de Nacre",
+        "category": "zwemmen",
+        "source": "vacansoleil-camping-en-waterpark"
+      },
+      {
+        "src": "https://static5.vacansoleil.com/ws-photos/FRANCE/saint-aubin-sur-mer/residences/camping-sandaya-cote-de-nacre/camping-sandaya-cote-de-nacre12.jpeg?w=700&h=480&nw=1&crop=1",
+        "caption": "Camping en kust vanuit de lucht",
+        "category": "omgeving",
+        "source": "vacansoleil-camping-en-waterpark"
+      },
+      {
+        "src": "https://img.sandayagroupe.eu/images/_aliases/banner_accomodation_1024x682/5/4/3/2/32345-67-fre-FR/ae79fd52199e-Web_crop-CDN_10_Cottage_Nautilus_6p_3ch_premium_005.jpg",
+        "caption": "Cottage Nautilus Premium voor zes personen",
+        "category": "accommodatie",
+        "source": "sandaya-nautilus-premium"
+      },
+      {
+        "src": "https://www.campings.com/img/_/square-medium/85593/283193/c807dda0-7f2f-4ad6-9496-50462aaaf4fe.jpg/camping-sandaya-la-cote-de-nacre-85593-mobilhome-6-personnes-cottage-nautilus-6p-3ch-2sdb-premium-2.jpg",
+        "caption": "Cottage Nautilus Premium",
+        "category": "accommodatie",
+        "source": "campings-com-cottage-nautilus"
+      }
+    ]
   },
   {
     "id": "sandaya-les-alicourts",
     "name": "Sandaya Les Alicourts",
     "country": "Frankrijk",
     "region": "Centre-Val de Loire · Pierrefitte-sur-Sauldre",
-    "distanceKm": 601,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": null,
-    "heatedOutdoorPools": null,
-    "poolHeatingNotes": "Sandaya noemt een verwarmd buitenzwembad en een peuterbad. Verwarming van het peuterbad en van alle buitenbaden is niet afzonderlijk bevestigd.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 47.544212,
+      "lon": 2.191726
+    },
     "notes": "Overdekt zwembad, glijbanen, een kleuterbad en een zwemmeer met zandstrand. De Cottage Key West Premium met drie slaapkamers en twee badkamers wordt met airco aangeboden.",
-    "sources": [
-      {
+    "facts": {
+      "distanceKm": {
+        "value": 601,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Sandaya noemt een verwarmd buitenzwembad en een peuterbad. Verwarming van het peuterbad en van alle buitenbaden is niet afzonderlijk bevestigd."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
+    "priceQuotes": {},
+    "sources": {
+      "anwb-camping-les-alicourts": {
         "label": "ANWB Camping · Les Alicourts",
         "url": "https://www.anwbcamping.nl/campings/les-alicourts-resort"
       },
-      {
+      "sandaya-aquapark": {
         "label": "Sandaya · aquapark",
         "url": "https://www.sandaya.nl/onze-campings/les-alicourts/zwemmen-en-wellness"
       },
-      {
+      "campingspotter-cottage-key-west-premium": {
         "label": "Campingspotter · Cottage Key West Premium",
         "url": "https://www.campingspotter.nl/campings/camping-sandaya-les-alicourts-resort/"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B47.544212%2C2.191726"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "ANWB Camping · Les Alicourts",
-        "url": "https://www.anwbcamping.nl/campings/les-alicourts-resort"
+    },
+    "photos": [
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Poolbereich-auf-dem-Campingplatz-786db93c-171c-43d1-a732-530448ef0e46.jpg?auto=compress",
+        "caption": "Zwembaden bij het meer",
+        "category": "zwemmen",
+        "source": "anwb-camping-les-alicourts"
       },
-      "photos": [
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Poolbereich-auf-dem-Campingplatz-786db93c-171c-43d1-a732-530448ef0e46.jpg?auto=compress",
-          "caption": "Zwembaden bij het meer"
-        },
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Poolbereich-auf-dem-Campingplatz-ca5aaf43-5be7-40c5-b462-11a978006f00.jpg?auto=compress",
-          "caption": "Overdekt zwembad"
-        },
-        {
-          "src": "https://static.secureholiday.net/static/Pictures/1840/00000915254.jpg?width=800",
-          "caption": "Cottage Key West Premium voor zes personen"
-        },
-        {
-          "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Aussenansicht-der-Mobilheime-9a4aed75-71ce-4bdc-ab57-a419bcde401d.jpg?auto=compress",
-          "caption": "Stacaravans op Les Alicourts"
-        }
-      ]
-    }
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Poolbereich-auf-dem-Campingplatz-ca5aaf43-5be7-40c5-b462-11a978006f00.jpg?auto=compress",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "anwb-camping-les-alicourts"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/1840/00000915254.jpg?width=800",
+        "caption": "Cottage Key West Premium voor zes personen",
+        "category": "accommodatie",
+        "source": "anwb-camping-les-alicourts"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Aussenansicht-der-Mobilheime-9a4aed75-71ce-4bdc-ab57-a419bcde401d.jpg?auto=compress",
+        "caption": "Stacaravans op Les Alicourts",
+        "category": "accommodatie",
+        "source": "anwb-camping-les-alicourts"
+      }
+    ]
   },
   {
     "id": "capfun-joncal",
     "name": "Capfun Joncal",
     "country": "Frankrijk",
     "region": "Normandië · Grandcamp-Maisy",
-    "distanceKm": 640,
-    "pool": true,
-    "slides": true,
-    "toddlerWaterPark": true,
-    "heatedToddlerPool": true,
-    "heatedOutdoorPools": true,
-    "poolHeatingNotes": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.",
-    "mobileHome3Bedrooms": true,
-    "airConditioning": true,
-    "price7NightsEUR": null,
+    "location": {
+      "lat": 49.386871,
+      "lon": -1.054301
+    },
+    "notes": "Aan de kust van Normandië, met toegang tot zee, een verwarmd binnenbad en twee verwarmde peuterbaden. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
     "bookingUrl": "https://www.capfun.nl/campsite-frankrijk-basse_normandie-joncal-NL.html#jereserve",
+    "facts": {
+      "distanceKm": {
+        "value": 640,
+        "source": "route"
+      },
+      "pool": {
+        "value": true
+      },
+      "slides": {
+        "value": true
+      },
+      "toddlerWaterPark": {
+        "value": true
+      },
+      "heatedToddlerPool": {
+        "value": true
+      },
+      "heatedOutdoorPools": {
+        "value": true
+      },
+      "poolHeatingNotes": {
+        "value": "Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true
+      },
+      "airConditioning": {
+        "value": true
+      }
+    },
+    "reviews": [],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 994,
@@ -1700,52 +2242,45 @@
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=joncal&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=6534&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
-    "notes": "Aan de kust van Normandië, met toegang tot zee, een verwarmd binnenbad en twee verwarmde peuterbaden. De Resort Top Presta voor zes tot acht personen heeft drie slaapkamers en airco.",
-    "sources": [
-      {
+    "sources": {
+      "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
         "url": "https://www.capfun.nl/campsite-frankrijk-basse_normandie-joncal-NL.html"
       },
-      {
+      "capfun-stacaravan": {
         "label": "Capfun · stacaravan",
         "url": "https://www.capfun.nl/hebergements-joncal--6534-NL.html"
       },
-      {
+      "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.386871%2C-1.054301"
       }
-    ],
-    "gallery": {
-      "source": {
-        "label": "Capfun · camping en waterpark",
-        "url": "https://www.capfun.nl/campsite-frankrijk-basse_normandie-joncal-NL.html"
+    },
+    "photos": [
+      {
+        "src": "https://www.capfun.nl/photo/JONCAL/Web/grandes1280/01.webp",
+        "caption": "Waterpark aan de Normandische kust",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
       },
-      "photos": [
-        {
-          "src": "https://www.capfun.nl/photo/JONCAL/Web/grandes1280/01.webp",
-          "caption": "Waterpark aan de Normandische kust"
-        },
-        {
-          "src": "https://www.capfun.nl/photo/JONCAL/Web/grandes1280/10.webp",
-          "caption": "Kinderbad met kleine glijbaan"
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/14122021-120532-num1-hebergement_id_3918.jpg",
-          "caption": "Stacaravan Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-joncal--6534-NL.html"
-          }
-        },
-        {
-          "src": "https://www.capfun.nl/photos/hebergement/03022020-051937-num3-hebergement_id_3585.jpg",
-          "caption": "Interieur van de Resort Top Presta",
-          "source": {
-            "label": "Capfun · stacaravan",
-            "url": "https://www.capfun.nl/hebergements-joncal--6534-NL.html"
-          }
-        }
-      ]
-    }
+      {
+        "src": "https://www.capfun.nl/photo/JONCAL/Web/grandes1280/10.webp",
+        "caption": "Kinderbad met kleine glijbaan",
+        "category": "zwemmen",
+        "source": "capfun-camping-en-waterpark"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/14122021-120532-num1-hebergement_id_3918.jpg",
+        "caption": "Stacaravan Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      },
+      {
+        "src": "https://www.capfun.nl/photos/hebergement/03022020-051937-num3-hebergement_id_3585.jpg",
+        "caption": "Interieur van de Resort Top Presta",
+        "category": "accommodatie",
+        "source": "capfun-stacaravan"
+      }
+    ]
   }
 ]

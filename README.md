@@ -34,20 +34,42 @@ De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informat
 
 De resultaten bevatten alleen campings waarvan is bevestigd dat ze een verwarmd peuterbad hebben en alle buitenbaden verwarmen. Een onverwarmd buitenpeuterbad valt ook onder deze eis. Natuurlijke zwemvijvers en sproeiplekken zonder bad vallen buiten deze controle. De kaarten vermelden de bron en, waar beschikbaar, het gepubliceerde verwarmingsseizoen.
 
-De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/). Onbevestigde gegevens hebben de waarde `null` en verschijnen als **Onbekend**.
+De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/).
+
+### Opbouw van een camping
+
+`src/facets.mjs` beschrijft elk kenmerk: het label, de groep, het type (`bool`, `number`, `enum`, `multi` of `text`) en of het filter standaard aanstaat. Een camping in `campings.json` heeft deze velden:
+
+- `id`, `name`, `country`, `region`, `notes` en `bookingUrl`.
+- `location`: `lat` en `lon` van de camping.
+- `facts`: per kenmerk een object met `value`, optioneel `source` (een sleutel uit `sources`) en optioneel `note`. Een onbekend gegeven laat je weg; het verschijnt dan als **Onbekend**.
+- `reviews`: per reviewbron `score`, `scale`, `count`, `checked` (datum) en `source`. De app rekent de scores om naar een 10-puntsschaal en weegt ze naar het aantal reviews.
+- `priceQuotes`: zie hieronder.
+- `sources`: bronnen per sleutel, elk met `label` en een https-`url`.
+- `photos`: per foto `src`, `caption`, `category` (`zwemmen`, `accommodatie`, `park` of `omgeving`) en `source`.
+
+Controleer de catalogus na elke wijziging. Het script meldt fouten in het schema en toont per kenmerk hoeveel campings een bekende waarde en een eigen bron hebben:
+
+```sh
+node scripts/check-catalogue.mjs
+node scripts/check-catalogue.mjs --verbose   # toont ook de gegevens zonder eigen bron
+```
+
+`scripts/migrate-v1.mjs` heeft de catalogus eenmalig omgezet van het oude platte schema. Op een omgezet bestand verandert het script niets.
 
 De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
 
-De vijf fictieve voorbeelden en hun gegenereerde afbeeldingen staan als testgegevens in `tests/fixtures/campings-demo.json` en `photos/`.
+De vijf fictieve voorbeelden (in hetzelfde schema) en hun gegenereerde afbeeldingen staan als testgegevens in `tests/fixtures/campings-demo.json` en `photos/`.
 
 ## Verificatie
 
-Voer de JavaScript-tests uit:
+Voer de JavaScript-tests uit en controleer de catalogus:
 
 ```sh
 node --test tests/app.test.mjs
+node scripts/check-catalogue.mjs
 ```
 
 Controleer ook de patch op witruimtefouten:
