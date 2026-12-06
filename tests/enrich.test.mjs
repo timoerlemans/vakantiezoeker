@@ -75,3 +75,15 @@ test("sea temperature is stored with the marine source", () => {
   assert.equal(url.searchParams.get("hourly"), "sea_surface_temperature");
   assert.equal(url.searchParams.get("start_date"), "2023-08-01");
 });
+
+test("a new camping gets the route source, distance and drive time", () => {
+  const camping = { id: "nieuwpark", location: { lat: 50.5, lon: 5.5 }, facts: {}, sources: {} };
+  const changes = applyEnrichment(camping, { minutes: 130, km: 182.4, climate: null });
+  assert.equal(camping.facts.distanceKm.value, 182);
+  assert.equal(camping.facts.distanceKm.source, "route");
+  assert.equal(camping.facts.driveMinutes.value, 130);
+  assert.match(camping.sources.route.url, /^https:\/\/www\.openstreetmap\.org\/directions\?engine=fossgis_osrm_car&route=51\.589%2C4\.919%3B50\.5%2C5\.5$/);
+  assert.equal(changes.length, 2);
+  applyEnrichment(camping, { minutes: 130, km: 190, climate: null });
+  assert.equal(camping.facts.distanceKm.value, 182, "a stored distance stays");
+});

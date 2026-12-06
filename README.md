@@ -34,13 +34,15 @@ De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informat
 
 De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/).
 
-De rijtijd, het weer en de zeewatertemperatuur in augustus komen uit open bronnen en worden met een script berekend:
+De afstand, de rijtijd, het weer en de zeewatertemperatuur in augustus komen uit open bronnen en worden met een script berekend:
 
 ```sh
 node scripts/enrich-open-data.mjs           # toont wat er zou veranderen
 node scripts/enrich-open-data.mjs --write   # schrijft campings.json bij
+node scripts/enrich-open-data.mjs <id> ...  # alleen deze campings
 ```
 
+- **Afstand:** een camping zonder afstand krijgt de lengte van de OSRM-route en de bron `route`. Een opgeslagen afstand blijft staan; wijkt de route meer dan 5% af, dan meldt het script dat.
 - **Rijtijd:** de OSRM-route vanaf Rijen, zonder pauzes en files, afgerond op 5 minuten.
 - **Weer:** het gemiddelde over augustus 2015–2024 uit de ERA5-heranalyse van [Open-Meteo](https://open-meteo.com/), op de locatie van de camping. *Regendagen* zijn dagen met ten minste 1 mm neerslag. ERA5 telt meer lichte regendagen dan weerstations. Gebruik het getal om campings onderling te vergelijken, niet als absolute verwachting.
 - **Zeewatertemperatuur:** het gemiddelde over augustus 2023–2025 uit de [marine-API van Open-Meteo](https://open-meteo.com/en/docs/marine-weather-api), op het dichtstbijzijnde zeepunt. Oudere jaren heeft de API niet. Alleen campings met landschap *kust* of hooguit 10 km van zee krijgen deze waarde.
@@ -55,7 +57,7 @@ node scripts/import-acsi.mjs --write      # schrijft campings.json bij
 node scripts/import-acsi.mjs --list <id>  # toont alle ACSI-voorzieningen van één camping
 ```
 
-Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken die ACSI eenduidig vastlegt: zwembaden, verwarmd peuterbad, waterspeeltuin, glijbanen, natuurlijk zwemwater, zwemkledingregels, afstand tot de zee, landschap (kust tot 3 km van zee, bos, meer, rivier), miniclub en de taal van de animatie, speeltuinen, restaurant en winkel. Een voorziening die ACSI niet noemt, blijft onbekend. Is een waarde al bekend zonder bron en zegt ACSI hetzelfde, dan wordt ACSI de bron. Spreekt ACSI een bestaande waarde tegen, dan blijft die staan en meldt het script een conflict om na te kijken. De score staat in `reviews` met bron `acsi`, op een schaal van 10.
+Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken die ACSI eenduidig vastlegt: zwembaden, verwarmd peuterbad, waterspeeltuin, glijbanen, natuurlijk zwemwater, zwemkledingregels, afstand tot de zee, landschap (kust tot 3 km van zee, bos, meer, rivier), het aantal plaatsen (toerplaatsen, vaste plaatsen en huuraccommodaties samen, met de verdeling als toelichting), miniclub en de taal van de animatie, speeltuinen, restaurant en winkel. Een voorziening die ACSI niet noemt, blijft onbekend. Is een waarde al bekend zonder bron en zegt ACSI hetzelfde, dan wordt ACSI de bron. Spreekt ACSI een bestaande waarde tegen, dan blijft die staan en meldt het script een conflict om na te kijken. De score staat in `reviews` met bron `acsi`, op een schaal van 10.
 
 ### Opbouw van een camping
 

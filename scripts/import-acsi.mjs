@@ -62,6 +62,34 @@ function flag(amenities, pattern) {
   return found.some(([, { present }]) => present);
 }
 
+// Het blok met de omvang van de camping: kop en waarde, zoals
+// { Toerplaatsen: "450 (100–150 m²)", "Vaste jaarplaatsen": "420" }.
+const SIZE_HEADINGS = ["Gebied", "Toerplaatsen", "Vaste jaarplaatsen", "Huuraccommodaties"];
+export function extractSize(html) {
+  const size = {};
+  for (const [, heading, value] of html.matchAll(/role="heading">([^<]+)<\/h4>\s*<p[^>]*>([^<]+)<\/p>/g)) {
+    if (SIZE_HEADINGS.includes(heading.trim()) && !(heading.trim() in size)) size[heading.trim()] = value.trim();
+  }
+  return size;
+}
+
+// Het aantal plaatsen is het totaal van toerplaatsen, vaste plaatsen en
+// huuraccommodaties; de note geeft de verdeling.
+export function mapSize(size) {
+  const parts = [
+    ["Toerplaatsen", "toerplaatsen"],
+    ["Vaste jaarplaatsen", "vaste plaatsen"],
+    ["Huuraccommodaties", "huuraccommodaties"],
+  ]
+    .map(([heading, label]) => [Number.parseInt(size[heading] ?? "", 10), label])
+    .filter(([count]) => Number.isFinite(count) && count > 0);
+  if (!parts.length) return null;
+  const list = parts.map(([count, label]) => `${count} ${label}`);
+  const text = list.length > 1 ? `${list.slice(0, -1).join(", ")} en ${list.at(-1)}` : list[0];
+  const area = size.Gebied ? ` op ${size.Gebied}` : "";
+  return { value: parts.reduce((sum, [count]) => sum + count, 0), note: `${text}${area}.` };
+}
+
 const parseKm = (text) => {
   const match = /([0-9]+(?:[.,][0-9]+)?)\s*(k?m)\b/i.exec(String(text ?? ""));
   if (!match) return null;
@@ -153,7 +181,7 @@ const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 // - Bekend zonder bron en ACSI zegt hetzelfde: ACSI wordt de bron.
 // - Een andere bron of een tegenstrijdige waarde zonder bron blijft staan en
 //   komt in conflicts, zodat iemand het met de hand kan nakijken.
-export function applyAcsi(camping, { facts, review }) {
+export function applyAcsi(camping, { facts, notes = {}, review }) {
   const changes = [];
   const conflicts = [];
   camping.facts ??= {};
@@ -168,9 +196,9 @@ export function applyAcsi(camping, { facts, review }) {
       }
       continue;
     }
-    if (same(current?.value, value)) continue;
+    if (same(current?.value, value) && (!notes[key] || current.note === notes[key])) continue;
     changes.push(`${key}: ${current?.value ?? "onbekend"} → ${value}`);
-    camping.facts[key] = { ...current, value, source: ACSI_SOURCE };
+    camping.facts[key] = { ...current, value, source: ACSI_SOURCE, ...(notes[key] ? { note: notes[key] } : {}) };
   }
   if (review) {
     const previous = camping.reviews?.find((item) => item.source === ACSI_SOURCE);
@@ -204,7 +232,8 @@ async function main() {
   for (const camping of campings) {
     const url = camping.sources?.[ACSI_SOURCE]?.url;
     if (!url || (listId && camping.id !== listId)) continue;
-    const { rating, amenities } = extractAcsi(await fetchPage(url));
+    const html = await fetchPage(url);
+    const { rating, amenities } = extractAcsi(html);
     if (listId) {
       for (const [name, { present, properties }] of amenities) {
         console.log(`${present ? "+" : "-"} ${name}${Object.keys(properties).length ? ` ${JSON.stringify(properties)}` : ""}`);
@@ -216,7 +245,14 @@ async function main() {
       console.log(`${camping.id}: geen voorzieningen gevonden op ${url}`);
       continue;
     }
-    const { changes, conflicts } = applyAcsi(camping, { facts: mapAmenities(amenities), review: mapRating(rating, checked) });
+    const facts = mapAmenities(amenities);
+    const notes = {};
+    const size = mapSize(extractSize(html));
+    if (size) {
+      facts.pitchCount = size.value;
+      notes.pitchCount = size.note;
+    }
+    const { changes, conflicts } = applyAcsi(camping, { facts, notes, review: mapRating(rating, checked) });
     console.log(`${camping.id}: ${changes.length ? changes.join(", ") : "geen wijzigingen"}`);
     for (const conflict of conflicts) console.log(`  let op: ${conflict}`);
     total += changes.length;

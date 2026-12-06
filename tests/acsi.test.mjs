@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { applyAcsi, extractAcsi, mapAmenities, mapRating } from "../scripts/import-acsi.mjs";
+import { applyAcsi, extractAcsi, extractSize, mapAmenities, mapRating, mapSize } from "../scripts/import-acsi.mjs";
 
 // Fictieve pagina: de schema.org-JSON staat ge-escaped in een Next.js-stream,
 // zoals op Eurocampings.
@@ -82,4 +82,23 @@ test("ACSI fills unknowns, sources agreeing values and reports conflicts", () =>
   assert.deepEqual(camping.reviews.map(({ source }) => source), ["acsi", "zoover"]);
   assert.equal(changes.length, 3);
   assert.deepEqual(applyAcsi(camping, { facts: { slides: true, pool: true }, review }).changes, [], "a second run changes nothing");
+});
+
+test("park size counts touring, seasonal and rental pitches", () => {
+  const html = `
+    <h4 class="x" role="heading">Gebied</h4><p class="y">12 ha</p>
+    <h4 class="x" role="heading">Toerplaatsen</h4><p class="y">150 (80–100 m²)</p>
+    <h4 class="x" role="heading">Vaste jaarplaatsen</h4><p class="y">40</p>
+    <h4 class="x" role="heading">Huuraccommodaties</h4><p class="y">60</p>`;
+  const size = extractSize(html);
+  assert.deepEqual(size, { Gebied: "12 ha", Toerplaatsen: "150 (80–100 m²)", "Vaste jaarplaatsen": "40", Huuraccommodaties: "60" });
+  assert.deepEqual(mapSize(size), { value: 250, note: "150 toerplaatsen, 40 vaste plaatsen en 60 huuraccommodaties op 12 ha." });
+  assert.deepEqual(mapSize({ Toerplaatsen: "80" }), { value: 80, note: "80 toerplaatsen." });
+  assert.equal(mapSize({ Gebied: "3 ha" }), null);
+});
+
+test("an ACSI note travels with a changed fact", () => {
+  const camping = { facts: {} };
+  applyAcsi(camping, { facts: { pitchCount: 250 }, notes: { pitchCount: "150 toerplaatsen." } });
+  assert.deepEqual(camping.facts.pitchCount, { value: 250, source: "acsi", note: "150 toerplaatsen." });
 });

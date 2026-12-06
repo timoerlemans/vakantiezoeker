@@ -94,6 +94,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-camping-en-waterpark"
+      },
+      "pitchCount": {
+        "value": 708,
+        "source": "acsi",
+        "note": "708 huuraccommodaties op 27 ha."
       }
     },
     "reviews": [
@@ -321,6 +326,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-waterpark"
+      },
+      "pitchCount": {
+        "value": 595,
+        "source": "acsi",
+        "note": "132 toerplaatsen, 161 vaste plaatsen en 302 huuraccommodaties op 22 ha."
       }
     },
     "reviews": [
@@ -559,6 +569,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-camping-en-waterpark"
+      },
+      "pitchCount": {
+        "value": 566,
+        "source": "acsi",
+        "note": "230 vaste plaatsen en 336 huuraccommodaties op 24 ha."
       }
     },
     "reviews": [],
@@ -794,6 +809,11 @@
         "value": "zelfstandig",
         "source": "eigen-site",
         "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
+      },
+      "pitchCount": {
+        "value": 1060,
+        "source": "acsi",
+        "note": "450 toerplaatsen, 420 vaste plaatsen en 190 huuraccommodaties op 96 ha."
       }
     },
     "reviews": [
@@ -1043,6 +1063,11 @@
         "value": "zelfstandig",
         "source": "eigen-site",
         "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
+      },
+      "pitchCount": {
+        "value": 1278,
+        "source": "acsi",
+        "note": "632 toerplaatsen, 250 vaste plaatsen en 396 huuraccommodaties op 100 ha."
       }
     },
     "reviews": [
@@ -1302,6 +1327,11 @@
         "value": 20.8,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "pitchCount": {
+        "value": 490,
+        "source": "acsi",
+        "note": "41 toerplaatsen, 50 vaste plaatsen en 399 huuraccommodaties op 10 ha."
       }
     },
     "reviews": [
@@ -1538,6 +1568,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-camping-en-waterpark"
+      },
+      "pitchCount": {
+        "value": 657,
+        "source": "acsi",
+        "note": "119 toerplaatsen en 538 huuraccommodaties op 65 ha."
       }
     },
     "reviews": [
@@ -1959,6 +1994,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-camping-en-waterpark"
+      },
+      "pitchCount": {
+        "value": 365,
+        "source": "acsi",
+        "note": "72 toerplaatsen, 158 vaste plaatsen en 135 huuraccommodaties op 18 ha."
       }
     },
     "reviews": [
@@ -2195,6 +2235,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-camping-en-waterpark"
+      },
+      "pitchCount": {
+        "value": 366,
+        "source": "acsi",
+        "note": "27 toerplaatsen, 14 vaste plaatsen en 325 huuraccommodaties op 26 ha."
       }
     },
     "reviews": [
@@ -2431,6 +2476,11 @@
         "value": "zelfstandig",
         "source": "eigen-site",
         "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
+      },
+      "pitchCount": {
+        "value": 322,
+        "source": "acsi",
+        "note": "143 toerplaatsen, 37 vaste plaatsen en 142 huuraccommodaties op 16.5 ha."
       }
     },
     "reviews": [
@@ -2681,6 +2731,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-waterpark-en-stacaravans"
+      },
+      "pitchCount": {
+        "value": 478,
+        "source": "acsi",
+        "note": "58 toerplaatsen, 40 vaste plaatsen en 380 huuraccommodaties op 18 ha."
       }
     },
     "reviews": [
@@ -2918,6 +2973,11 @@
       "operator": {
         "value": "Sandaya",
         "source": "sandaya-aquapark"
+      },
+      "pitchCount": {
+        "value": 428,
+        "source": "acsi",
+        "note": "147 toerplaatsen en 281 huuraccommodaties op 15 ha."
       }
     },
     "reviews": [
@@ -3138,6 +3198,11 @@
         "value": "zelfstandig",
         "source": "eigen-site",
         "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
+      },
+      "pitchCount": {
+        "value": 515,
+        "source": "acsi",
+        "note": "273 toerplaatsen, 125 vaste plaatsen en 117 huuraccommodaties op 16 ha."
       }
     },
     "reviews": [
@@ -3374,6 +3439,11 @@
       "operator": {
         "value": "Human Company (hu Openair)",
         "source": "hu-openair-waterpark"
+      },
+      "pitchCount": {
+        "value": 551,
+        "source": "acsi",
+        "note": "124 toerplaatsen en 427 huuraccommodaties op 12 ha."
       }
     },
     "reviews": [
@@ -3614,6 +3684,11 @@
       "operator": {
         "value": "Homair",
         "source": "la-croix-du-vieux-pont-verwarmd-waterpark-en-zom"
+      },
+      "pitchCount": {
+        "value": 770,
+        "source": "acsi",
+        "note": "94 toerplaatsen en 676 huuraccommodaties op 44 ha."
       }
     },
     "reviews": [
@@ -3839,6 +3914,11 @@
         "value": 20.1,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "pitchCount": {
+        "value": 1060,
+        "source": "acsi",
+        "note": "1060 huuraccommodaties op 46 ha."
       }
     },
     "reviews": [
@@ -4084,6 +4164,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-camping-en-stacaravans"
+      },
+      "pitchCount": {
+        "value": 271,
+        "source": "acsi",
+        "note": "271 huuraccommodaties op 5.5 ha."
       }
     },
     "reviews": [
@@ -4317,6 +4402,11 @@
       "operator": {
         "value": "Capfun",
         "source": "capfun-camping-en-waterpark"
+      },
+      "pitchCount": {
+        "value": 203,
+        "source": "acsi",
+        "note": "203 huuraccommodaties op 35 ha."
       }
     },
     "reviews": [],
@@ -4537,6 +4627,11 @@
         "value": 20.4,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "pitchCount": {
+        "value": 186,
+        "source": "acsi",
+        "note": "45 toerplaatsen, 42 vaste plaatsen en 99 huuraccommodaties op 5 ha."
       }
     },
     "reviews": [
@@ -4775,6 +4870,11 @@
         "value": "zelfstandig",
         "source": "eigen-site",
         "note": "Geen keten of touroperator als eigenaar genoemd op de eigen site."
+      },
+      "pitchCount": {
+        "value": 1508,
+        "source": "acsi",
+        "note": "726 toerplaatsen, 579 vaste plaatsen en 203 huuraccommodaties op 90 ha."
       }
     },
     "reviews": [
@@ -5016,6 +5116,11 @@
       "operator": {
         "value": "Yelloh! Village",
         "source": "yelloh-village-stacaravan-met-airco"
+      },
+      "pitchCount": {
+        "value": 321,
+        "source": "acsi",
+        "note": "71 toerplaatsen en 250 huuraccommodaties op 35 ha."
       }
     },
     "reviews": [
@@ -5226,6 +5331,11 @@
         "value": 20.4,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "pitchCount": {
+        "value": 489,
+        "source": "acsi",
+        "note": "129 toerplaatsen en 360 huuraccommodaties op 10 ha."
       }
     },
     "reviews": [
@@ -5475,6 +5585,11 @@
       "operator": {
         "value": "Sandaya",
         "source": "sandaya-aquapark"
+      },
+      "pitchCount": {
+        "value": 639,
+        "source": "acsi",
+        "note": "133 toerplaatsen en 506 huuraccommodaties op 60 ha."
       }
     },
     "reviews": [

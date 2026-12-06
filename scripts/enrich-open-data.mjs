@@ -1,4 +1,5 @@
 // Vult kenmerken aan die uit open bronnen te berekenen zijn:
+//   - distanceKm: afstand vanaf Rijen over de OSRM-route, alleen als die nog ontbreekt
 //   - driveMinutes: rijtijd vanaf Rijen volgens dezelfde OSRM-route als de afstand
 //   - augMaxTempC en augRainDays: augustus 2015–2024 uit de ERA5-heranalyse
 //     (Open-Meteo), op de locatie van de camping
@@ -8,6 +9,7 @@
 // Gebruik:
 //   node scripts/enrich-open-data.mjs           # toont wat er zou veranderen
 //   node scripts/enrich-open-data.mjs --write   # schrijft campings.json bij
+//   node scripts/enrich-open-data.mjs <id> ...  # alleen deze campings
 //
 // Bestaande waarden met een andere bron dan deze scripts blijven staan.
 
@@ -27,6 +29,11 @@ const SEA_SOURCE = "zeewater-augustus";
 
 export function routeUrl(location) {
   return `https://router.project-osrm.org/route/v1/driving/${ORIGIN.lon},${ORIGIN.lat};${location.lon},${location.lat}?overview=false`;
+}
+
+// De route op openstreetmap.org, voor de bronlink bij de afstand.
+export function directionsUrl(location) {
+  return `https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=${encodeURIComponent(`${ORIGIN.lat},${ORIGIN.lon};${location.lat},${location.lon}`)}`;
 }
 
 export function climateUrl(location, { first = CLIMATE_YEARS.first, last = CLIMATE_YEARS.last } = {}) {
@@ -99,7 +106,7 @@ export function augustStats(daily) {
 }
 
 // Zet de berekende waarden in een camping. Geeft de lijst wijzigingen terug.
-export function applyEnrichment(camping, { minutes, climate, seaTemp }) {
+export function applyEnrichment(camping, { minutes, km, climate, seaTemp }) {
   const changes = [];
   camping.facts ??= {};
   camping.sources ??= {};
@@ -110,6 +117,12 @@ export function applyEnrichment(camping, { minutes, climate, seaTemp }) {
     changes.push(`${key}: ${current?.value ?? "onbekend"} → ${value}`);
     camping.facts[key] = note ? { value, source, note } : { value, source };
   };
+  // Een nieuwe camping krijgt de route en de afstand; een opgeslagen afstand
+  // blijft staan (het script meldt alleen een verschil).
+  if (Number.isFinite(km) && !camping.facts.distanceKm) {
+    camping.sources[ROUTE_SOURCE] ??= { label: "Autoroute vanaf Rijen", url: directionsUrl(camping.location) };
+    set("distanceKm", Math.round(km), ROUTE_SOURCE);
+  }
   if (minutes !== null && minutes !== undefined && camping.sources[ROUTE_SOURCE]) {
     set("driveMinutes", minutes, ROUTE_SOURCE, "Zonder pauzes en files, volgens OSRM.");
   }
@@ -167,16 +180,18 @@ async function augustSea(location) {
 
 async function main() {
   const write = process.argv.includes("--write");
+  const only = new Set(process.argv.slice(2).filter((arg) => !arg.startsWith("--")));
   const file = fileURLToPath(new URL("../campings.json", import.meta.url));
   const campings = JSON.parse(await readFile(file, "utf8"));
   let total = 0;
   for (const camping of campings) {
-    if (!camping.location) continue;
+    if (!camping.location || (only.size && !only.has(camping.id))) continue;
     const route = await getJson(routeUrl(camping.location));
     const leg = route.routes?.[0];
     const climateDaily = await augustDaily(camping.location);
     const changes = applyEnrichment(camping, {
       minutes: leg ? driveMinutes(leg.duration) : null,
+      km: leg ? leg.distance / 1000 : null,
       climate: augustStats(climateDaily),
       seaTemp: isCoastal(camping) ? await augustSea(camping.location) : null,
     });
