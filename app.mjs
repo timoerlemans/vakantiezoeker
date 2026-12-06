@@ -212,8 +212,10 @@ function createCampingCard(camping, openPhotos) {
 
   const facts = document.createElement("dl");
   facts.className = "facts-grid";
+  const distance = fact("Afstand vanaf Rijen", formatDistance(camping.distanceKm));
+  distance.classList.add("distance-fact");
   facts.append(
-    fact("Afstand vanaf Rijen", formatDistance(camping.distanceKm)),
+    distance,
     fact("Prijs voor 7 nachten", formatPrice(camping.price7NightsEUR)),
     fact("Zwembad", formatFact(camping.pool)),
     fact("Glijbanen", formatFact(camping.slides)),
