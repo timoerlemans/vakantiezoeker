@@ -38,6 +38,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 5,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.3,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -65,6 +80,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.575858%2C4.894248"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5759&longitude=4.8942&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -133,6 +152,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 25,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.4,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 12,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -160,6 +194,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.4704609%2C4.8780229"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4705&longitude=4.8780&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -228,6 +266,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 35,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.5,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -255,6 +308,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.447646%2C5.213196"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4476&longitude=5.2132&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -322,6 +379,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 70,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -354,6 +426,10 @@
       "roan-premium-lounge": {
         "label": "Roan · Premium Lounge",
         "url": "https://www.roan.be/premium-lounge"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3832&longitude=5.9762&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -419,6 +495,21 @@
       },
       "mobileHome3Bedrooms": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 80,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 12,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -455,6 +546,10 @@
       "de-leistert-leistert-lodge": {
         "label": "De Leistert · Leistert Lodge",
         "url": "https://www.leistert.nl/camping/stacaravan"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.2747&longitude=5.9313&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -523,6 +618,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 105,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.6,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 14,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -541,6 +651,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.5567552%2C3.548164217"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5568&longitude=3.5482&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -608,6 +722,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 105,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.2,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -624,6 +753,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.0314607%2C6.1592692"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.0315&longitude=6.1593&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -692,6 +825,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 130,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.2,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -718,6 +866,10 @@
       "capfun-camping-l-hirondelle": {
         "label": "Capfun · Camping L’Hirondelle",
         "url": "https://www.capfun.nl/camping-belgie-ardennes-hirondelle-NL.html"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.5822&longitude=5.1243&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -779,6 +931,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 145,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 22.3,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -795,6 +962,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.815758603208366%2C5.997658813145772"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.8158&longitude=5.9977&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -863,6 +1034,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 150,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 22.8,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -890,6 +1076,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.5509974%2C6.5766789"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5510&longitude=6.5767&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -948,6 +1138,21 @@
       },
       "mobileHome3Bedrooms": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 170,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.2,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -980,6 +1185,10 @@
       "papillon-country-resort-cottage-next-xl": {
         "label": "Papillon Country Resort · Cottage Next XL",
         "url": "https://www.papilloncountryresort.com/nl/Accommodatie/Cottage-Next-XL/"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.3920&longitude=7.0491&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1048,6 +1257,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 175,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 22.6,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 14,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1071,6 +1295,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B52.829535%2C6.857442"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.8295&longitude=6.8574&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1139,6 +1367,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 165,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 22.8,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1159,6 +1402,10 @@
       "tui-verwarming-van-twee-buitenbaden-en-buitenkin": {
         "label": "TUI: verwarming van twee buitenbaden en buitenkinderbad",
         "url": "https://www.tui.nl/sandaya-parc-la-clusure-50978109/"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0967&longitude=5.2857&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1221,6 +1468,21 @@
       },
       "mobileHome3Bedrooms": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 175,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 22.2,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1249,6 +1511,10 @@
       "belgische-ardennen-verwarmd-peuterbad": {
         "label": "Belgische Ardennen: verwarmd peuterbad",
         "url": "https://belgischeardennen.nl/camping/ardennen-camping-bertrix/"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.8382&longitude=5.2518&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1313,6 +1579,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 220,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.5,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 11,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1337,6 +1618,10 @@
       "homair-buitenbad-onverwarmd": {
         "label": "Homair: buitenbad onverwarmd",
         "url": "https://www.homair.com/camping/hu-birkelt-village"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7850&longitude=6.2102&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1405,6 +1690,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 255,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 24.5,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 11,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1441,6 +1741,10 @@
       "la-croix-du-vieux-pont-stacaravans": {
         "label": "La Croix du Vieux Pont · Stacaravans",
         "url": "https://www.la-croix-du-vieux-pont.com/en/mobile-homes/"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.4111&longitude=3.1155&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1509,6 +1813,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 250,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.7,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1535,6 +1854,10 @@
       "capfun-falabraque-tip-top-presta": {
         "label": "Capfun · Falabraque Tip Top Presta",
         "url": "https://www.capfun.nl/hebergements-dune_fleurie-39-1595-NL.html"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.3181&longitude=1.5828&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1603,6 +1926,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 250,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 25.2,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 10,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1629,6 +1967,10 @@
       "capfun-raoul": {
         "label": "Capfun · Raoul",
         "url": "https://www.capfun.nl/hebergements-la_mirabelle-31-6593-NL.html"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.2987&longitude=6.2704&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1697,6 +2039,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 295,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 25,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 10,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1719,6 +2076,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.734422%2C2.764357"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7344&longitude=2.7644&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1784,6 +2145,21 @@
       },
       "mobileHome3Bedrooms": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 300,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.7,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 12,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1816,6 +2192,10 @@
       "normandie-tourisme-flower-camping-vitamin": {
         "label": "Normandie Tourisme · Flower Camping Vitamin",
         "url": "https://en.normandie-tourisme.fr/campsites-and-caravaning/flower-camping-vitamin/"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.9003&longitude=1.0744&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1871,6 +2251,21 @@
       },
       "poolHeatingNotes": {
         "value": "De camping toont een overdekt zwemparadijs en een zwemmeer. Een verwarmd peuterbad en verwarmde buitenbaden zijn niet afzonderlijk bevestigd."
+      },
+      "driveMinutes": {
+        "value": 305,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.6,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 12,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1899,6 +2294,10 @@
       "sudsee-camp-chalets": {
         "label": "Südsee-Camp · Chalets",
         "url": "https://www.suedsee-camp.de/en/accommodations/chalets"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.9319&longitude=9.9651&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -1963,6 +2362,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 375,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.5,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -1991,6 +2405,10 @@
       "domaine-des-bans-accommodaties": {
         "label": "Domaine des Bans · Accommodaties",
         "url": "https://www.domaine-des-bans.fr/hebergement/"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1689&longitude=6.8800&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -2055,6 +2473,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 395,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 11,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -2083,6 +2516,10 @@
       "campings-com-cottage-nautilus": {
         "label": "Campings.com · Cottage Nautilus",
         "url": "https://www.campings.com/fr/camping/camping-sandaya-la-cote-de-nacre-85593"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3258&longitude=-0.3904&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -2144,6 +2581,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 405,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 26,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 8,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -2164,6 +2616,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B47.544212%2C2.191726"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.5442&longitude=2.1917&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
@@ -2232,6 +2688,21 @@
       },
       "airConditioning": {
         "value": true
+      },
+      "driveMinutes": {
+        "value": 425,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.3,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 12,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
       }
     },
     "reviews": [],
@@ -2254,6 +2725,10 @@
       "route": {
         "label": "Autoroute vanaf Rijen",
         "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.386871%2C-1.054301"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3869&longitude=-1.0543&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       }
     },
     "photos": [
