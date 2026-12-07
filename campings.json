@@ -11621,6 +11621,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.3980&longitude=0.2086&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "briquerie-site": {
+        "label": "Camping La Briquerie (eigen site)",
+        "url": "https://www.campinglabriquerie.com/"
       }
     },
     "photos": [
@@ -11677,6 +11681,42 @@
         "caption": "Oude haven van Honfleur",
         "category": "omgeving",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/themes/krea3-briquerie/assets/images/briquerie1.jpg",
+        "caption": "Waterspeelplek met regenboogbogen en fonteinen",
+        "category": "zwemmen",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/themes/krea3-briquerie/assets/images/briquerie3.jpg",
+        "caption": "Houten chalet met terras",
+        "category": "accommodatie",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/uploads/2020/01/diapo2-1.jpg",
+        "caption": "Stacaravan tussen de bloemen",
+        "category": "accommodatie",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/themes/krea3-briquerie/assets/images/briquerie4.jpg",
+        "caption": "Ingang van de camping met hortensia’s",
+        "category": "park",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/uploads/2020/01/diapo5-1.jpg",
+        "caption": "Kinderanimatie met mascottes",
+        "category": "park",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/uploads/2020/01/diapo1-3.jpg",
+        "caption": "Uitzicht over Honfleur en de Seinemonding",
+        "category": "omgeving",
+        "source": "briquerie-site"
       }
     ]
   },
