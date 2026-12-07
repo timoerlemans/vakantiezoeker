@@ -12682,5 +12682,226 @@
         "source": "acsi"
       }
     ]
+  },
+  {
+    "id": "domaine-de-longemer",
+    "name": "Camping Domaine de Longemer",
+    "country": "Frankrijk",
+    "region": "Vogezen · Xonrupt-Longemer",
+    "location": {
+      "lat": 48.07822,
+      "lon": 6.94253
+    },
+    "notes": "",
+    "facts": {
+      "distanceKm": {
+        "value": 549,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 385,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 206,
+        "source": "acsi",
+        "note": "172 toerplaatsen, 16 vaste plaatsen en 18 huuraccommodaties op 4 ha."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd overdekt bad (14,5 × 5,5 m) met peuterbad, het hele jaar open van 10 tot 18 uur. Geen buitenbad; zwemmen kan onbewaakt in het Lac de Longemer.",
+        "source": "longemer-baignade"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "longemer-villa",
+        "note": "Villa Classique en Villa à étage voor 6/8 personen: 3 slaapkamers (2-persoonsbed, twee losse bedden, stapelbed)."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.3,
+        "scale": 10,
+        "count": 2173,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/lotharingen/vosges/xonrupt-longemer/camping-domaine-de-longemer-109294/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.07822%2C6.94253"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.0782&longitude=6.9425&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "longemer-baignade": {
+        "label": "Domaine de Longemer · zwembad en meer",
+        "url": "https://www.domaine-longemer.com/fr/baignade"
+      },
+      "longemer-villa": {
+        "label": "Domaine de Longemer · Villa Classique 6/8 pers",
+        "url": "https://www.domaine-longemer.com/fr/villa-classique-6-8-pers,location"
+      },
+      "longemer-fotos": {
+        "label": "Domaine de Longemer · eigen site en fototheek",
+        "url": "https://www.domaine-longemer.com/fr/phototheque"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/994-editeur_page_bloc_element-piscinehdd2-1600x560.jpg",
+        "caption": "Overdekt zwembad met grote ramen en een houten dak",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/690-galerie-piscine-630x630.jpg",
+        "caption": "Het binnenbad met uitzicht naar buiten",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/631-galerie-aquagym-630x630.jpg",
+        "caption": "Aquagym in het overdekte bad",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/650-galerie-longemer-2019-0022-630x630.jpg",
+        "caption": "Grasoever met zwemplek aan het Lac de Longemer",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/653-galerie-longemer-2019-0029-630x630.jpg",
+        "caption": "Opblaasboten op de oever van het meer",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/648-galerie-longemer-2019-0024-630x630.jpg",
+        "caption": "Kajakken op het Lac de Longemer",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/1056-hebergement-villa-etage-1600x560.jpg",
+        "caption": "Villa met houten gevel en terras",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/709-galerie-img-4399-630x630.jpg",
+        "caption": "Terras van een villa met tuinset en parasol",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/891-galerie-277319053-1006046639999873-4537755792121117990-n-630x630.jpg",
+        "caption": "Woonkamer met open keuken in een villa",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/871-galerie-277331618-496985075212024-5315394477361333050-n-630x630.jpg",
+        "caption": "Slaapkamer met twee bedden",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/355-editeur_page_bloc_element-lac-longemer-1600x560.jpg",
+        "caption": "Luchtfoto van de camping aan het meer",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/641-galerie-cc1biq-630x630.jpg",
+        "caption": "Kampeerplaatsen op het gras met bos op de achtergrond",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/706-galerie-bbq-retouche-2-630x630.jpg",
+        "caption": "Overdekte barbecueplek met picknicktafels",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/704-galerie-img-0378-630x630.jpg",
+        "caption": "Spelruimte met tafelvoetbal en pooltafel",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/633-galerie-randonnee1-630x630.jpg",
+        "caption": "Kinderen bij een waterval tijdens een wandeling",
+        "category": "omgeving",
+        "source": "longemer-fotos"
+      }
+    ],
+    "bookingUrl": "https://www.domaine-longemer.com/fr/dispo-tarifs"
   }
 ]
