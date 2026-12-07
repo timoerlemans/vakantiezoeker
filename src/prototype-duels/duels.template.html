@@ -49,10 +49,43 @@
   .status { display: inline-block; padding: 2px 10px; border-radius: 99px; font-size: .8rem; font-weight: 700; background: #eee; }
   .status.stable { background: #d8eedd; color: #1d4a33; }
   @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+
+  /* rustige weergave: wat een deelnemer ziet */
+  #calm { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  #calm .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; color: #62706a; font-size: .9rem; }
+  #calm .top button, #calm .link { background: none; border: 0; color: var(--accent); cursor: pointer; font: inherit; text-decoration: underline; padding: 8px 0; }
+  #calm h2 { font-size: 1.6rem; margin: 0 0 4px; line-height: 1.15; }
+  #calm .sub { color: #62706a; margin: 0 0 18px; }
+  .dots { display: flex; gap: 5px; } .dots i { width: 22px; height: 5px; border-radius: 3px; background: #d5ddd6; } .dots i.on { background: var(--accent); }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card { border: 0; padding: 0; text-align: left; background: #fff; border-radius: 16px; overflow: hidden; cursor: pointer; box-shadow: 0 1px 3px #0002; font: inherit; color: inherit; transition: transform .15s; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px #0002; }
+  .card img, .card .ph { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; background: #cfd8d0; }
+  .card .t { display: block; padding: 12px 14px 14px; } .card b { display: block; font-size: 1.05rem; } .card small { color: #62706a; }
+  .chips { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+  .chip { font-size: .88rem; padding: 5px 10px; border-radius: 8px; background: #f2f4ef; }
+  .chip.win { background: #dcefe2; color: #1d4a33; font-weight: 600; }
+  .center { text-align: center; margin-top: 14px; }
+  .top3 { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 10px; }
+  .top3 li { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: center; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px #0002; }
+  .top3 img, .top3 .ph { width: 96px; height: 72px; object-fit: cover; background: #cfd8d0; }
+  .top3 small { color: #62706a; display: block; }
+  .say { font-size: 1.05rem; background: #fff; border-radius: 14px; padding: 14px 16px; margin: 0 0 14px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { padding: 11px 18px; border-radius: 99px; border: 1px solid var(--accent); background: #fff; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
+  .btn.main { background: var(--accent); color: #fff; }
+  .tweak { background: #fff; border-radius: 14px; padding: 6px 16px; margin: 0 0 14px; }
+  .tweak div { display: grid; grid-template-columns: 1fr auto 44px 44px; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid #eef1ec; }
+  .tweak div:last-child { border: 0; } .tweak em { color: #62706a; font-style: normal; font-size: .88rem; }
+  .tweak button { height: 44px; border-radius: 10px; border: 1px solid var(--line); background: #fff; font-size: 1.2rem; cursor: pointer; }
+  body:not(.lab) main { display: none; } body.lab #calm { display: none; }
+  @media (max-width: 560px) { .pair { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
+<div id="calm"></div>
 <main>
+  <p><button class="tie" style="margin:0 0 10px" onclick="document.body.classList.remove('lab')">← Terug naar de rustige weergave</button></p>
   <h1>Duels en afgeleide gewichten <small style="font-size:.9rem;color:#b05a00">· PROTOTYPE</small></h1>
   <p class="intro">
     <b>De vraag:</b> als je alleen tussen twee gematchte campings kiest (“liever A of B?”), kan de app dan afleiden hoe zwaar jullie
@@ -324,6 +357,7 @@ function render() {
     return `<li><b>${esc(byId[id].name)}</b> ${move > 0 ? `<span class="moved-up">▲${move}</span>` : move < 0 ? `<span class="moved-down">▼${-move}</span>` : ""}<br><small>${Math.round(score * 100)} punten · sterk in ${contrib}${unknown.length ? ` · onbekend: ${unknown.join(", ")}` : ""}</small></li>`;
   }).join("");
   $("stab").innerHTML = `<small style="font-weight:400;color:#62706a">(${S.view === "samen" ? "samen" : S.view})</small>`;
+  renderCalm();
   $("log").innerHTML = S.log.slice(-30).map((l) => `<li>${esc(l)}</li>`).join("");
 }
 
@@ -355,6 +389,67 @@ function renderScenario() {
 }
 function startScenario(i) { active = i; stepAt = 0; reset(); S.log.push(`Scenario “${SCENARIOS[i].name}” gestart.`); render(); renderScenario(); }
 function runStep(i) { SCENARIOS[active].steps[i].run(); stepAt = i + 1; renderScenario(); }
+
+
+/* ---------- rustige weergave ---------- */
+const GOAL = 10;
+let calm = { view: "duel", extraFrom: null };
+const firstName = (w) => (w === "jij" ? "Jij" : "Partner");
+function photo(c, cls = "") { return c.photo ? `<img src="${esc(c.photo)}" alt="" class="${cls}">` : `<div class="ph ${cls}"></div>`; }
+function differences(a, b) {
+  return Duels.CRITERIA.filter(({ key }) => RAW[a][key] != null && RAW[b][key] != null)
+    .map(({ key }) => ({ key, d: RAW[a][key] - RAW[b][key] }))
+    .filter(({ d }) => Math.abs(d) > 0.08)
+    .sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).slice(0, 3);
+}
+const CHIP = { zwemmen: "Zwemmen", rijtijd: "Rijden", prijs: "Week", reviews: "Reviews", kinderen: "Voor kinderen", accommodatie: "Accommodatie", weer: "Augustus" };
+function card(id, diffs, sign, which) {
+  const c = byId[id];
+  const chips = diffs.map(({ key, d }) => `<span class="chip ${d * sign > 0 ? "win" : ""}">${CHIP[key]}: ${esc(fmt(c, key))}</span>`).join("");
+  return `<button class="card" onclick="choose('${which}')">${photo(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small><span class="chips">${chips}</span></span></button>`;
+}
+function verdict(w) {
+  const sorted = Object.entries(w).sort((a, b) => b[1] - a[1]);
+  const heavy = sorted.filter(([, v]) => v * 7 >= 1.4).map(([k]) => LABEL[k].toLowerCase());
+  const light = sorted.filter(([, v]) => v * 7 < 0.5).map(([k]) => LABEL[k].toLowerCase());
+  const list = (xs) => xs.length > 1 ? xs.slice(0, -1).join(", ") + " en " + xs.at(-1) : xs[0];
+  return `${heavy.length ? `Voor ${S.me === "jij" ? "jou" : "je partner"} tellen vooral <b>${list(heavy)}</b>.` : "Alles telt ongeveer even zwaar."}${light.length ? ` ${list(light)[0].toUpperCase() + list(light).slice(1)} ${light.length > 1 ? "tellen" : "telt"} nauwelijks.` : ""}`;
+}
+const LEVEL = (v) => (v * 7 >= 1.4 ? "telt zwaar" : v * 7 < 0.5 ? "telt nauwelijks" : "telt gewoon");
+function nudge(key, f) {
+  const p = P(); const w = { ...(p.manual ?? p.learned) };
+  w[key] = Math.max(0.005, w[key] * f);
+  const sum = Object.values(w).reduce((a, b) => a + b, 0);
+  for (const k in w) w[k] /= sum;
+  p.manual = w; S.log.push(`${LABEL[key]} ${f > 1 ? "zwaarder" : "lichter"} gemaakt.`); render();
+}
+function renderCalm() {
+  const p = P(), n = p.duels.length, st = Duels.stability(p.history);
+  const done = calm.extraFrom == null ? (st.stable && n >= 6) || n >= 12 : n >= calm.extraFrom + 5;
+  if (calm.view === "duel" && (done || !p.pair)) calm.view = "result";
+  const top = `<div class="top"><span>${firstName(S.me)} · <button onclick="switchMe();calm.view='duel';calm.extraFrom=null;render()">wissel naar ${S.me === "jij" ? "partner" : "jij"}</button></span><button onclick="document.body.classList.add('lab')">Toon rekenkant</button></div>`;
+  let html = top;
+  if (calm.view === "duel" && p.pair) {
+    const { a, b } = p.pair, diffs = differences(a, b);
+    const dots = Array.from({ length: GOAL }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("");
+    html += `<h2>Waar ga je liever heen?</h2><p class="sub" style="display:flex;gap:10px;align-items:center"><span class="dots">${dots}</span> ${n < GOAL ? `nog ongeveer ${GOAL - n}` : "bijna klaar"}</p>
+      <div class="pair">${card(a, diffs, 1, "a")}${card(b, diffs, -1, "b")}</div>
+      <p class="center"><button class="link" onclick="choose('tie')">Maakt me niet uit</button></p>`;
+  } else {
+    const w = eff(S.me), r = Duels.ranking(w, X, IDS).slice(0, 3);
+    html += `<h2>${firstName(S.me) === "Jij" ? "Jouw" : "Partners"} top 3</h2><p class="sub">Na ${n} duels.</p>
+      <ol class="top3">${r.map(({ id }, i) => { const c = byId[id]; const strong = Duels.CRITERIA.map(({ key }) => [key, w[key] * X[id][key]]).sort((x, y) => y[1] - x[1]).slice(0, 2).map(([k]) => LABEL[k].toLowerCase()).join(" en "); return `<li>${photo(c)}<span><b>${i + 1}. ${esc(c.name)}</b><small>sterk in ${strong}</small></span></li>`; }).join("")}</ol>
+      <p class="say">${verdict(w)}</p>
+      ${calm.view === "tweak" ? `<div class="tweak">${Duels.CRITERIA.map(({ key, label }) => `<div><span>${label}</span><em>${LEVEL(w[key])}</em><button onclick="nudge('${key}',1/1.6)" aria-label="minder">−</button><button onclick="nudge('${key}',1.6)" aria-label="meer">+</button></div>`).join("")}</div>` : ""}
+      <div class="actions">
+        <button class="btn main" onclick="S.log.push('Uitkomst goedgekeurd.');alertish()">Klopt</button>
+        ${calm.view === "tweak" ? `<button class="btn" onclick="calm.view='result';render()">Klaar met bijstellen</button>` : `<button class="btn" onclick="calm.view='tweak';render()">Bijstellen</button>`}
+        <button class="btn" onclick="calm.view='duel';calm.extraFrom=P().duels.length;render()">Nog een paar duels</button>
+      </div><p id="ok" class="sub" style="margin-top:12px"></p>`;
+  }
+  $("calm").innerHTML = html;
+}
+function alertish() { $("ok").textContent = "Mooi. In de echte app gaat deze ranglijst mee naar de matchpagina en de finale."; }
 
 reset(); render(); renderScenario();
 </script>
