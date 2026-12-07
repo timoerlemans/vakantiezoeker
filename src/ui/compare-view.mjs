@@ -1,5 +1,5 @@
-// Vaste balk onderin met de campings die je vergelijkt, en een dialoog met de
-// vergelijkingstabel per kenmerkgroep.
+// Vaste balk onderin met de campings die je vergelijkt, en een pagina
+// (#vergelijken) met de vergelijkingstabel per kenmerkgroep.
 
 import { MAX_COMPARE, bestIndexes, compareRows } from "../compare.mjs";
 import { detailHref, element, link } from "./dom.mjs";
@@ -12,12 +12,12 @@ function cellText(facet, value) {
   return formatValue(facet, value);
 }
 
-export function createCompareView({ bar, dialog }) {
+export function createCompareView({ bar, page }) {
   const barList = bar.querySelector(".compare-names");
   const openButton = bar.querySelector(".compare-open");
   const clearButton = bar.querySelector(".compare-clear");
-  const table = dialog.querySelector(".compare-table");
-  const differencesOnly = dialog.querySelector("#compare-differences");
+  const table = page.querySelector(".compare-table");
+  const differencesOnly = page.querySelector("#compare-differences");
   let campings = [];
   let context;
 
@@ -74,8 +74,7 @@ export function createCompareView({ bar, dialog }) {
   }
 
   openButton.addEventListener("click", () => {
-    renderTable();
-    dialog.showModal();
+    window.location.hash = "vergelijken";
   });
   clearButton.addEventListener("click", () => context.clearCompare());
   differencesOnly.addEventListener("change", renderTable);
@@ -84,16 +83,27 @@ export function createCompareView({ bar, dialog }) {
     update(selected, nextContext) {
       campings = selected;
       context = nextContext;
-      bar.hidden = selected.length === 0;
-      document.body.classList.toggle("has-compare-bar", selected.length > 0);
+      bar.hidden = selected.length === 0 || !page.hidden;
+      document.body.classList.toggle("has-compare-bar", !bar.hidden);
       barList.replaceChildren(...selected.map((camping) => element("li", "", camping.name)));
       openButton.textContent = `Vergelijk ${selected.length} van ${MAX_COMPARE}`;
       openButton.disabled = selected.length < 2;
       openButton.title = selected.length < 2 ? "Kies minstens twee campings" : "";
-      if (dialog.open) {
-        if (selected.length < 2) dialog.close();
-        else renderTable();
-      }
+      if (!page.hidden) renderTable();
+    },
+    // De pagina kan alleen open met minstens twee campings.
+    open() {
+      if (campings.length < 2) return false;
+      page.hidden = false;
+      bar.hidden = true;
+      document.body.classList.remove("has-compare-bar");
+      renderTable();
+      return true;
+    },
+    close() {
+      page.hidden = true;
+      bar.hidden = campings.length === 0;
+      document.body.classList.toggle("has-compare-bar", !bar.hidden);
     },
   };
 }

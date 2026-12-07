@@ -83,7 +83,7 @@ node scripts/check-catalogue.mjs --verbose   # toont ook de gegevens zonder eige
 
 De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
 
-De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
+De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De foto’s staan in een strook die je op mobiel opzij veegt en op een computer met de pijltjes of de knoppen ‹ › doorloopt. De app laadt ze via de openbare links van de aanbieders. Op de detailpagina staat bij elke foto de fotobron.
 
 Een camping heeft tot 15 foto’s. Voor campings met een Capfun-campingpagina vult een script de galerij aan:
 
@@ -113,9 +113,9 @@ Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets
 ## Weergaven, bewaren en vergelijken
 
 - **Weergaven:** *Kaartjes* (grote sfeerfoto’s), *Tabel* (de belangrijkste kenmerken naast elkaar) en *Kaart* (de gefilterde campings en Rijen als vertrekpunt). De keuze staat in de URL als `?weergave=tabel` of `?weergave=kaart`.
-- **Detailweergave:** de naam van een camping opent `#camping/<id>`, met foto’s per categorie, prijzen per aankomstdag, reviews, alle kenmerken met hun bron, een minikaart en de bronnen. Deze link is deelbaar. Sluiten of de terugknop brengt je terug naar de resultaten.
-- **Bewaren en notities:** ♡ Bewaar zet een camping op je bewaarlijst. In de detailweergave schrijf je er een notitie bij. Beide staan alleen in deze browser (`localStorage`, sleutel `vakantiezoeker:persoonlijk`). Met **Alleen bewaard** zie je alleen je bewaarlijst.
-- **Vergelijken:** vink bij maximaal vier campings *Vergelijk* aan. Onderin verschijnt een balk. De vergelijking zet de kenmerken per groep naast elkaar, markeert verschillen en maakt de beste waarde vet. Met **Alleen verschillen** verberg je wat gelijk is. De selectie staat in de URL als `?vergelijk=id,id`.
+- **Detailpagina:** de naam van een camping opent `#camping/<id>`, met foto’s per categorie, prijzen per aankomstdag, reviews, alle kenmerken met hun bron, een minikaart en de bronnen. De pagina vervangt de resultaten; er zijn geen pop-upvensters. Deze link is deelbaar. **← Terug naar de resultaten**, Esc of de terugknop van de browser brengt je terug naar de resultaten, op dezelfde plek in de lijst.
+- **Bewaren en notities:** ♡ Bewaar zet een camping op je bewaarlijst. Op de detailpagina schrijf je er een notitie bij. Beide staan alleen in deze browser (`localStorage`, sleutel `vakantiezoeker:persoonlijk`). Met **Alleen bewaard** zie je alleen je bewaarlijst.
+- **Vergelijken:** vink bij maximaal vier campings *Vergelijk* aan. Onderin verschijnt een balk. **Vergelijk** opent de pagina `#vergelijken`. Die zet de kenmerken per groep naast elkaar, markeert verschillen en maakt de beste waarde vet. Met **Alleen verschillen** verberg je wat gelijk is. De selectie staat in de URL als `?vergelijk=id,id`.
 
 ## Mobiel en toegankelijkheid
 

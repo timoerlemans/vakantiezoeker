@@ -69,77 +69,50 @@ export function createPhoto({ src, caption, tile }, lazy = false) {
   return frame;
 }
 
-function createGallery(camping, photos, openPhotos) {
-  const section = document.createElement("div");
-  section.className = "card-gallery";
+// Een horizontale strook foto's met bijschrift: vegen op mobiel, pijltjes of
+// de knoppen op een computer. Geen modal: de foto's staan in de pagina zelf.
+export function createPhotoStrip(camping, photos, { label, showSource = false } = {}) {
+  const wrapper = document.createElement("div");
+  wrapper.className = "photo-strip-wrapper";
 
-  const thumbnails = document.createElement("div");
-  thumbnails.className = "photo-thumbnails";
-  photos.slice(0, 3).forEach((photo, index) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.setAttribute("aria-label", `Vergroot foto: ${photo.caption}`);
-    button.append(createPhoto(photo, true));
-    button.addEventListener("click", () => openPhotos(camping, index));
-    thumbnails.append(button);
-  });
-
-  const allPhotos = document.createElement("button");
-  allPhotos.type = "button";
-  allPhotos.className = "text-button";
-  allPhotos.textContent = photos.length === 1 ? "Bekijk foto" : `Bekijk alle ${photos.length} foto’s`;
-  allPhotos.addEventListener("click", () => openPhotos(camping, 0));
-  section.append(thumbnails, allPhotos);
-  return section;
-}
-
-export function initializePhotoViewer(dialog) {
-  const title = dialog.querySelector("#photo-viewer-title");
-  const image = dialog.querySelector(".photo-viewer-image");
-  const caption = dialog.querySelector(".photo-viewer-caption");
-  const sourceLink = dialog.querySelector(".photo-viewer-source");
-  const previous = dialog.querySelector(".photo-previous");
-  const next = dialog.querySelector(".photo-next");
-  let photos;
-  let sources;
-  let index;
-
-  function showPhoto() {
-    const photo = photos[index];
-    image.replaceChildren(createPhoto(photo));
-    caption.textContent = `${index + 1} / ${photos.length} · ${photo.caption}`;
-
-    const source = sources[photo.source];
-    sourceLink.hidden = !source;
+  const strip = document.createElement("ul");
+  strip.className = "photo-strip";
+  strip.tabIndex = 0;
+  strip.setAttribute("aria-label", label ?? `Foto’s van ${camping.name}`);
+  photos.forEach((photo, index) => {
+    const item = document.createElement("li");
+    const figure = document.createElement("figure");
+    const caption = document.createElement("figcaption");
+    caption.textContent = `${index + 1}/${photos.length} · ${photo.caption}`;
+    const source = showSource ? camping.sources?.[photo.source] : null;
     if (source) {
-      sourceLink.href = source.url;
-      sourceLink.textContent = `Fotobron: ${source.label}`;
+      caption.append(" · ");
+      caption.append(link(source.url, source.label, "photo-source"));
     }
-  }
-
-  function step(direction) {
-    const count = photos.length;
-    index = (index + direction + count) % count;
-    showPhoto();
-  }
-
-  previous.addEventListener("click", () => step(-1));
-  next.addEventListener("click", () => step(1));
-  dialog.addEventListener("keydown", (event) => {
-    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-    event.preventDefault();
-    step(event.key === "ArrowLeft" ? -1 : 1);
+    figure.append(createPhoto(photo, true), caption);
+    item.append(figure);
+    strip.append(item);
   });
 
-  return (camping, firstIndex) => {
-    photos = camping.photos;
-    sources = camping.sources ?? {};
-    index = firstIndex;
-    title.textContent = camping.name;
-    previous.hidden = next.hidden = photos.length < 2;
-    showPhoto();
-    dialog.showModal();
-  };
+  wrapper.append(strip);
+  if (photos.length > 1) {
+    const controls = document.createElement("div");
+    controls.className = "photo-strip-controls";
+    for (const [direction, text] of [[-1, "Vorige foto’s"], [1, "Volgende foto’s"]]) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "photo-strip-button";
+      button.setAttribute("aria-label", text);
+      button.textContent = direction < 0 ? "‹" : "›";
+      button.addEventListener("click", () => {
+        const step = strip.querySelector("li")?.getBoundingClientRect().width ?? strip.clientWidth;
+        strip.scrollBy({ left: direction * step, behavior: "smooth" });
+      });
+      controls.append(button);
+    }
+    wrapper.append(controls);
+  }
+  return wrapper;
 }
 
 const CARD_FACTS = [
@@ -176,7 +149,7 @@ export function wishSummary(match) {
   return wrapper;
 }
 
-export function createCampingCard(camping, { openPhotos, arrivalDate, match, highlighted = new Set(), context }) {
+export function createCampingCard(camping, { arrivalDate, match, highlighted = new Set(), context }) {
   const article = document.createElement("article");
   article.className = "camping-card";
 
@@ -263,7 +236,10 @@ export function createCampingCard(camping, { openPhotos, arrivalDate, match, hig
   article.append(facts);
   const photos = camping.photos ?? [];
   if (photos.length) {
-    article.append(createGallery(camping, photos, openPhotos));
+    const gallery = document.createElement("div");
+    gallery.className = "card-gallery";
+    gallery.append(createPhotoStrip(camping, photos));
+    article.append(gallery);
   }
   article.append(details, link(detailHref(camping), "Alle details en foto’s", "detail-link"));
   return article;
