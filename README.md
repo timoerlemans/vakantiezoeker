@@ -67,7 +67,7 @@ Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken d
 - `id`, `name`, `country`, `region`, `notes` en `bookingUrl`.
 - `location`: `lat` en `lon` van de camping.
 - `facts`: per kenmerk een object met `value`, optioneel `source` (een sleutel uit `sources`) en optioneel `note`. Een onbekend gegeven laat je weg; het verschijnt dan als **Onbekend**.
-- `reviews`: per reviewbron `score`, `scale`, `count`, `checked` (datum) en `source`. De app rekent de scores om naar een 10-puntsschaal en weegt ze naar het aantal reviews.
+- `reviews`: per reviewbron `score`, `scale`, `count`, `checked` (datum) en `source`. De app rekent de scores om naar een 10-puntsschaal en weegt ze naar het aantal reviews. Er zijn nu twee bronnen: `acsi` (via het importscript) en `zoover`. De Zoover-score staat op de pagina van de camping op zoover.nl ("Score uit N reviews"). Een Zoover-pagina telt alleen mee als naam en plaats overeenkomen met de camping. Bij twijfel, zoals twee pagina's voor dezelfde camping met verschillende scores, blijft Zoover weg.
 - `priceQuotes`: zie hieronder.
 - `sources`: bronnen per sleutel, elk met `label` en een https-`url`.
 - `photos`: per foto `src`, `caption`, `category` (`zwemmen`, `accommodatie`, `park` of `omgeving`) en `source`.

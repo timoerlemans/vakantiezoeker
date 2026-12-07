@@ -156,6 +156,13 @@
         "scale": 10,
         "count": 4,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 359,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -190,6 +197,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/noord-brabant/molenschot/capfun-camping-wondermolen-121786/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Wondermolen",
+        "url": "https://www.zoover.nl/a/200107/capfun-wondermolen"
       }
     },
     "photos": [
@@ -408,6 +419,13 @@
         "scale": 10,
         "count": 2,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.9,
+        "scale": 10,
+        "count": 170,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -442,6 +460,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/noord-brabant/ulicoten/capfun-camping-ponderosa-105483/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Ponderosa",
+        "url": "https://www.zoover.nl/a/102616/capfun-ponderosa"
       }
     },
     "photos": [
@@ -684,7 +706,15 @@
         "note": "In de bar en bij de receptie."
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "zoover",
+        "score": 8.4,
+        "scale": 10,
+        "count": 173,
+        "checked": "2026-12-07"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 616,
@@ -717,6 +747,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/noord-brabant/westelbeers/capfun-rakelbos-110825/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Rakelbos",
+        "url": "https://www.zoover.nl/a/102905/capfun-rakelbos"
       }
     },
     "photos": [
@@ -1220,6 +1254,13 @@
         "scale": 10,
         "count": 20,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 443,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -1281,6 +1322,10 @@
       "leistert-verblijf": {
         "label": "De Leistert · verblijfsmogelijkheden 23–30 aug 2027, 4 personen",
         "url": "https://www.leistert.nl/blijven-slapen"
+      },
+      "zoover": {
+        "label": "Zoover · Camping De Leistert",
+        "url": "https://www.zoover.nl/a/102438/camping-de-leistert"
       }
     },
     "photos": [
@@ -1517,6 +1562,13 @@
         "scale": 10,
         "count": 8,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 143,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -1546,6 +1598,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5568&longitude=3.5482&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun De Pekelinge",
+        "url": "https://www.zoover.nl/a/104035/capfun-de-pekelinge"
       }
     },
     "photos": [
@@ -1802,6 +1858,13 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6.6,
+        "scale": 10,
+        "count": 96,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -1836,6 +1899,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/gelderland/doesburg/capfun-camping-ijsselstrand-108306/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun IJsselstrand",
+        "url": "https://www.zoover.nl/a/101769/capfun-ijsselstrand"
       }
     },
     "photos": [
@@ -2020,7 +2087,15 @@
         "source": "l-hirondelle-waterpark"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "zoover",
+        "score": 4.2,
+        "scale": 10,
+        "count": 93,
+        "checked": "2026-12-07"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1253,
@@ -2052,6 +2127,10 @@
       "anwb-camping": {
         "label": "ANWB Camping · Capfun L’Hirondelle",
         "url": "https://www.anwbcamping.nl/campings/camping-l-hirondelle-oteppe"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun L'Hirondelle",
+        "url": "https://www.zoover.nl/a/239366/capfun-lhirondelle"
       }
     },
     "photos": [
@@ -2310,6 +2389,13 @@
         "scale": 10,
         "count": 2,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.1,
+        "scale": 10,
+        "count": 102,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -2339,6 +2425,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/overijssel/oldemarkt/capfun-camping-de-eikenhof-100733/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Eikenhof",
+        "url": "https://www.zoover.nl/a/103735/capfun-eikenhof"
       }
     },
     "photos": [
@@ -2601,6 +2691,13 @@
         "scale": 10,
         "count": 1,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 292,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -2635,6 +2732,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/overijssel/rheeze/capfun-de-belten-108259/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun de Belten",
+        "url": "https://www.zoover.nl/a/103641/capfun-de-belten"
       }
     },
     "photos": [
@@ -2847,6 +2948,13 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6.7,
+        "scale": 10,
+        "count": 46,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -2890,6 +2998,10 @@
       "eigen-site": {
         "label": "Papillon Country Resort · eigen site",
         "url": "https://www.papilloncountryresort.com/nl/"
+      },
+      "zoover": {
+        "label": "Zoover · Papillon Country Resort",
+        "url": "https://www.zoover.nl/a/103590/papillon-country-resort"
       }
     },
     "photos": [
@@ -3112,6 +3224,13 @@
         "scale": 10,
         "count": 5,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.5,
+        "scale": 10,
+        "count": 191,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -3142,6 +3261,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/drenthe/klijndijk/capfun-vakantiepark-de-fruithof-100750/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun De Fruithof",
+        "url": "https://www.zoover.nl/a/101344/capfun-de-fruithof"
       }
     },
     "photos": [
@@ -3369,6 +3492,13 @@
         "scale": 10,
         "count": 116,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.4,
+        "scale": 10,
+        "count": 67,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -3406,6 +3536,10 @@
       "sandaya-cottage-cocoon": {
         "label": "Sandaya · Cottage Cocoon (6 pers.), 21–28 aug 2027, 4 personen",
         "url": "https://www.sandaya.nl/onze-campings/parc-la-clusure/huuraccommodaties/14362?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Sandaya Parc la Clusure",
+        "url": "https://www.zoover.nl/a/72039/sandaya-parc-la-clusure"
       }
     },
     "photos": [
@@ -3610,6 +3744,13 @@
         "scale": 10,
         "count": 72,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.7,
+        "scale": 10,
+        "count": 64,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -3653,6 +3794,10 @@
       "camping-bertrix-faciliteiten": {
         "label": "Ardennen Camping Bertrix · faciliteiten",
         "url": "https://www.campingbertrix.be/faciliteiten"
+      },
+      "zoover": {
+        "label": "Zoover · Ardennen Camping Bertrix",
+        "url": "https://www.zoover.nl/a/72031/bertrix"
       }
     },
     "photos": [
@@ -3856,6 +4001,13 @@
         "scale": 10,
         "count": 98,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.4,
+        "scale": 10,
+        "count": 88,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -3887,6 +4039,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/luxemburg/larochette/hu-birkelt-village-105342/"
+      },
+      "zoover": {
+        "label": "Zoover · hu Birkelt Village",
+        "url": "https://www.zoover.nl/a/100673/hu-birkelt-village"
       }
     },
     "photos": [
@@ -4101,6 +4257,13 @@
         "scale": 10,
         "count": 13,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 5.4,
+        "scale": 10,
+        "count": 40,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -4144,6 +4307,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/picardie/aisne/berny-riviere/camping-homair-la-croix-du-vieux-pont-103932/"
+      },
+      "zoover": {
+        "label": "Zoover · Camping La Croix du Vieux Pont",
+        "url": "https://www.zoover.nl/a/88029/la-croix-du-vieux-pont"
       }
     },
     "photos": [
@@ -5114,6 +5281,13 @@
         "scale": 10,
         "count": 247,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 5.9,
+        "scale": 10,
+        "count": 6,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -5157,6 +5331,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.9003&longitude=1.0744&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Flower Vitamin",
+        "url": "https://www.zoover.nl/a/235023/camping-flower-vitamin"
       }
     },
     "photos": [
@@ -5613,6 +5791,13 @@
         "scale": 10,
         "count": 927,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6,
+        "scale": 10,
+        "count": 16,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -5648,6 +5833,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/lotharingen/vosges/corcieux/camping-yelloh-village-domaine-des-bans-100283/"
+      },
+      "zoover": {
+        "label": "Zoover · Village Le Domaine des Bans",
+        "url": "https://www.zoover.nl/a/87176/village-le-domaine-des-bans"
       }
     },
     "photos": [
@@ -5880,6 +6069,13 @@
         "scale": 10,
         "count": 13,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.2,
+        "scale": 10,
+        "count": 41,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -5929,6 +6125,10 @@
       "sandaya-cottage-nautilus": {
         "label": "Sandaya · Cottage Nautilus (6 pers.), 21–28 aug 2027, 4 personen",
         "url": "https://www.sandaya.nl/onze-campings/cote-de-nacre/huuraccommodaties/10213?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Côte de Nacre",
+        "url": "https://www.zoover.nl/a/87631/camping-cote-de-nacre"
       }
     },
     "photos": [
@@ -6159,6 +6359,13 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6,
+        "scale": 10,
+        "count": 64,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -6196,6 +6403,10 @@
       "sandaya-chalet": {
         "label": "Sandaya · Chalet (6 pers.), 21–28 aug 2027, 4 personen",
         "url": "https://www.sandaya.nl/onze-campings/les-alicourts/huuraccommodaties/2080?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Sandaya Les Alicourts",
+        "url": "https://www.zoover.nl/a/84059/sandaya-les-alicourts"
       }
     },
     "photos": [
@@ -6641,6 +6852,13 @@
         "scale": 10,
         "count": 7,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.5,
+        "scale": 10,
+        "count": 32,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -6683,6 +6901,10 @@
       "campingdirect-la-vallee": {
         "label": "Camping Direct: Homair La Vallée",
         "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/calvados/campsite-houlgate/homair-vacances-la-vallee"
+      },
+      "zoover": {
+        "label": "Zoover · Camping La Vallée",
+        "url": "https://www.zoover.nl/a/87563/la-vallee"
       }
     },
     "photos": [
@@ -7328,6 +7550,13 @@
         "scale": 10,
         "count": 32,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.7,
+        "scale": 10,
+        "count": 13,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -7359,6 +7588,10 @@
       "westhove-zeelandia": {
         "label": "Westhove · chalet Zeelandia",
         "url": "https://www.westhove.nl/nl/reserveren/chalet-zeelandia"
+      },
+      "zoover": {
+        "label": "Zoover · Ardoer Camping Westhove",
+        "url": "https://www.zoover.nl/a/103960/ardoer-camping-westhove"
       }
     },
     "photos": [
@@ -7589,6 +7822,13 @@
         "scale": 10,
         "count": 279,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7,
+        "scale": 10,
+        "count": 30,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -7626,6 +7866,10 @@
       "flower-verhuur": {
         "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
         "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-aubepines?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Flower Camping Les Aubépines",
+        "url": "https://www.zoover.nl/a/88042/les-aubepines"
       }
     },
     "photos": [
@@ -7822,6 +8066,13 @@
         "scale": 10,
         "count": 41,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 6.7,
+        "scale": 10,
+        "count": 14,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -7837,6 +8088,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.2633&longitude=4.3468&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Le Lac d'Orient",
+        "url": "https://www.zoover.nl/a/238953/kawan-resort-le-lac-dorient"
       }
     },
     "photos": [
@@ -8069,6 +8324,13 @@
         "scale": 10,
         "count": 123,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.6,
+        "scale": 10,
+        "count": 16,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -8098,6 +8360,10 @@
       "flower-verhuur": {
         "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
         "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-la-steniole?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Flower Camping La Steniole",
+        "url": "https://www.zoover.nl/a/87187/flower-camping-la-steniole"
       }
     },
     "photos": [
@@ -8288,6 +8554,13 @@
         "scale": 10,
         "count": 70,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.8,
+        "scale": 10,
+        "count": 75,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -8307,6 +8580,10 @@
       "nommerlayen-zwembaden": {
         "label": "Europacamping Nommerlayen, zwembaden",
         "url": "https://www.nommerlayen-ec.lu/nl/zwembaden.html"
+      },
+      "zoover": {
+        "label": "Zoover · Nommerlayen",
+        "url": "https://www.zoover.nl/a/100676/nommerlayen"
       }
     },
     "photos": [
@@ -8483,6 +8760,13 @@
         "scale": 10,
         "count": 264,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8,
+        "scale": 10,
+        "count": 2,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -8502,6 +8786,10 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-le-clos-de-balleroy"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Le Clos de Balleroy",
+        "url": "https://www.zoover.nl/a/236242/camping-le-clos-de-balleroy"
       }
     },
     "photos": [
@@ -8705,6 +8993,13 @@
         "scale": 10,
         "count": 44,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 5.6,
+        "scale": 10,
+        "count": 12,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -8724,6 +9019,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.1300&longitude=2.7722&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Kompas Nieuwpoort",
+        "url": "https://www.zoover.nl/a/143451/camping-kompas-nieuwpoort"
       }
     },
     "photos": [
@@ -9111,6 +9410,13 @@
         "scale": 10,
         "count": 21,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 213,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -9126,6 +9432,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.9589&longitude=6.4245&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Prümtal-Camping Oberweis",
+        "url": "https://www.zoover.nl/a/138713/prumtal-camping-oberweis"
       }
     },
     "photos": [
@@ -9556,6 +9866,13 @@
         "scale": 10,
         "count": 371,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.2,
+        "scale": 10,
+        "count": 120,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -9585,6 +9902,10 @@
       "flower-verhuur": {
         "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
         "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-l-ile-des-trois-rois?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Camping L'Ile des Trois Rois",
+        "url": "https://www.zoover.nl/a/87589/camping-l-ile-des-trois-rois"
       }
     },
     "photos": [
@@ -9770,6 +10091,13 @@
         "scale": 10,
         "count": 677,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.3,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -9789,6 +10117,10 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-du-vivier-aux-carpes"
+      },
+      "zoover": {
+        "label": "Zoover · Le Vivier aux Carpes",
+        "url": "https://www.zoover.nl/a/88053/le-vivier-aux-carpes"
       }
     },
     "photos": [
@@ -10207,6 +10539,13 @@
         "scale": 10,
         "count": 27,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8,
+        "scale": 10,
+        "count": 24,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -10234,6 +10573,10 @@
       "de-vogel-huur": {
         "label": "Recreatiecentrum De Vogel, huuraccommodaties",
         "url": "https://www.de-vogel.nl/nl/huur-een-accommodatie"
+      },
+      "zoover": {
+        "label": "Zoover · Camping De Vogel",
+        "url": "https://www.zoover.nl/a/103975/de-vogel"
       }
     },
     "photos": [
@@ -10820,6 +11163,13 @@
         "scale": 10,
         "count": 175,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 9.2,
+        "scale": 10,
+        "count": 15,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -10835,6 +11185,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.2417&longitude=6.0931&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Hohenbusch",
+        "url": "https://www.zoover.nl/a/143096/hohenbusch"
       }
     },
     "photos": [
@@ -11427,6 +11781,13 @@
         "scale": 10,
         "count": 49,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.2,
+        "scale": 10,
+        "count": 29,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -11442,6 +11803,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7999&longitude=6.1979&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Auf Kengert",
+        "url": "https://www.zoover.nl/a/100672/auf-kengert"
       }
     },
     "photos": [
@@ -12043,6 +12408,13 @@
         "scale": 10,
         "count": 585,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 5.2,
+        "scale": 10,
+        "count": 13,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -12066,6 +12438,10 @@
       "catiniere-site": {
         "label": "Domaine de la Catinière (eigen site)",
         "url": "https://www.camping-honfleur.com/"
+      },
+      "zoover": {
+        "label": "Zoover · Domaine La Catiniere",
+        "url": "https://www.zoover.nl/a/236546/domaine-la-catiniere"
       }
     },
     "photos": [
@@ -12297,6 +12673,13 @@
         "scale": 10,
         "count": 15,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.3,
+        "scale": 10,
+        "count": 155,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -12334,6 +12717,10 @@
       "rcn-schotsman-roerganger": {
         "label": "RCN de Schotsman, Chalet de Roerganger",
         "url": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman/verhuur/chalet-de-roerganger"
+      },
+      "zoover": {
+        "label": "Zoover · RCN De Schotsman",
+        "url": "https://www.zoover.nl/a/103984/rcn-de-schotsman"
       }
     },
     "photos": [
@@ -12511,6 +12898,13 @@
         "scale": 10,
         "count": 649,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 6.6,
+        "scale": 10,
+        "count": 23,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -12526,6 +12920,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1682&longitude=6.8900&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Sites et Paysages Au Clos de la Chaume",
+        "url": "https://www.zoover.nl/a/87178/le-clos-de-la-chaume"
       }
     },
     "photos": [
@@ -12744,6 +13142,13 @@
         "scale": 10,
         "count": 275,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 6.3,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -12773,6 +13178,10 @@
       "flower-verhuur": {
         "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
         "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-bouleaux?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Camping Flower les Bouleaux",
+        "url": "https://www.zoover.nl/a/82971/camping-flower-les-bouleaux"
       }
     },
     "photos": [
@@ -12941,6 +13350,13 @@
         "scale": 10,
         "count": 805,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 4.1,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -12956,6 +13372,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.4350&longitude=0.8289&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping de La Forêt",
+        "url": "https://www.zoover.nl/a/131512/camping-de-la-foret"
       }
     },
     "photos": [
@@ -13124,6 +13544,13 @@
         "scale": 10,
         "count": 578,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7,
+        "scale": 10,
+        "count": 1,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -13143,6 +13570,10 @@
       "pincamp-portes-d-alsace": {
         "label": "PiNCAMP: Les Portes de l’Alsace",
         "url": "https://www.pincamp.de/campingplaetze/camping-les-portes-de-lalsace"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Les Portes d'Alsace Saverne",
+        "url": "https://www.zoover.nl/a/82974/camping-les-portes-d-alsace-saverne"
       }
     },
     "photos": [
@@ -13311,6 +13742,13 @@
         "scale": 10,
         "count": 669,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7,
+        "scale": 10,
+        "count": 1,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -13338,6 +13776,10 @@
       "pincamp-point-du-jour": {
         "label": "PiNCAMP: Le Point du Jour",
         "url": "https://www.pincamp.de/campingplaetze/camping-le-point-du-jour"
+      },
+      "zoover": {
+        "label": "Zoover · Le Point du Jour",
+        "url": "https://www.zoover.nl/a/234444/le-point-du-jour"
       }
     },
     "photos": [
@@ -13478,6 +13920,13 @@
         "scale": 10,
         "count": 732,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -13493,6 +13942,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.7797&longitude=1.9477&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Pommiers Des 3 Pays",
+        "url": "https://www.zoover.nl/a/159024/camping-pommiers-des-3-pays"
       }
     },
     "photos": [
@@ -13691,6 +14144,13 @@
         "scale": 10,
         "count": 435,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 17,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -13706,6 +14166,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.1572&longitude=-0.7602&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping L' Escapade",
+        "url": "https://www.zoover.nl/a/237581/camping-l-escapade"
       }
     },
     "photos": [
