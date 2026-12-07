@@ -35,17 +35,30 @@ De campinglijst staat in `campings.json`. Elke kaart toont onder **Meer informat
 
 De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afgerond op hele kilometers. De routegegevens komen van [OSRM op basis van OpenStreetMap](https://project-osrm.org/).
 
-De rijtijd en het weer in augustus komen uit open bronnen en worden met een script berekend:
+De afstand, de rijtijd, het weer en de zeewatertemperatuur in augustus komen uit open bronnen en worden met een script berekend:
 
 ```sh
 node scripts/enrich-open-data.mjs           # toont wat er zou veranderen
 node scripts/enrich-open-data.mjs --write   # schrijft campings.json bij
+node scripts/enrich-open-data.mjs <id> ...  # alleen deze campings
 ```
 
+- **Afstand:** een camping zonder afstand krijgt de lengte van de OSRM-route en de bron `route`. Een opgeslagen afstand blijft staan; wijkt de route meer dan 5% af, dan meldt het script dat.
 - **Rijtijd:** de OSRM-route vanaf Rijen, zonder pauzes en files, afgerond op 5 minuten.
 - **Weer:** het gemiddelde over augustus 2015–2024 uit de ERA5-heranalyse van [Open-Meteo](https://open-meteo.com/), op de locatie van de camping. *Regendagen* zijn dagen met ten minste 1 mm neerslag. ERA5 telt meer lichte regendagen dan weerstations. Gebruik het getal om campings onderling te vergelijken, niet als absolute verwachting.
+- **Zeewatertemperatuur:** het gemiddelde over augustus 2023–2025 uit de [marine-API van Open-Meteo](https://open-meteo.com/en/docs/marine-weather-api), op het dichtstbijzijnde zeepunt. Oudere jaren heeft de API niet. Alleen campings met landschap *kust* of hooguit 10 km van zee krijgen deze waarde.
 
 Het script overschrijft geen waarden die uit een andere bron komen. Open-Meteo heeft een limiet per minuut; bij een 429 wacht het script een minuut en probeert het opnieuw.
+
+Reviewscores en geïnspecteerde voorzieningen komen van [ACSI Eurocampings](https://www.eurocampings.nl/). Een camping doet mee als hij een bron `acsi` heeft met de URL van zijn Eurocampings-pagina:
+
+```sh
+node scripts/import-acsi.mjs              # toont wat er zou veranderen
+node scripts/import-acsi.mjs --write      # schrijft campings.json bij
+node scripts/import-acsi.mjs --list <id>  # toont alle ACSI-voorzieningen van één camping
+```
+
+Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken die ACSI eenduidig vastlegt: zwembaden, verwarmd peuterbad, waterspeeltuin, glijbanen, natuurlijk zwemwater, zwemkledingregels, afstand tot de zee, landschap (kust tot 3 km van zee, bos, meer, rivier), het aantal plaatsen (toerplaatsen, vaste plaatsen en huuraccommodaties samen, met de verdeling als toelichting), miniclub en de taal van de animatie, speeltuinen, restaurant en winkel. Een voorziening die ACSI niet noemt, blijft onbekend. Is een waarde al bekend zonder bron en zegt ACSI hetzelfde, dan wordt ACSI de bron. Spreekt ACSI een bestaande waarde tegen, dan blijft die staan en meldt het script een conflict om na te kijken. De score staat in `reviews` met bron `acsi`, op een schaal van 10.
 
 ### Opbouw van een camping
 
@@ -72,6 +85,18 @@ De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 decemb
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
 
+Een camping heeft tot 15 foto’s. Voor campings met een Capfun-campingpagina vult een script de galerij aan:
+
+```sh
+node scripts/import-photos.mjs                     # toont wat er zou veranderen
+node scripts/import-photos.mjs --write             # schrijft campings.json bij
+node scripts/import-photos.mjs <id>:<bronsleutel>  # leest de galerij van één gekozen bronpagina
+```
+
+Het script neemt de foto’s met een alt-tekst uit de map met de meeste galerijfoto’s. De alt-tekst wordt het bijschrift, zonder de naam en de plaats van de camping. Het eerste trefwoord in de tekst bepaalt de categorie; zonder trefwoord wordt het *park* als de tekst de camping noemt en anders *omgeving*. Bestaande foto’s blijven staan. Nieuwe foto’s vullen eerst aan tot 6 voor zwemmen, 4 voor accommodatie, 3 voor het park en 2 voor de omgeving, en daarna in de volgorde van de pagina. Elke nieuwe link wordt eerst opgevraagd.
+
+De galerijen van ACSI hebben geen bijschriften. Foto’s met bron `acsi` zijn met de hand gekozen en beschreven. Ze gebruiken de verkleinde variant (`?impolicy=ec-redesign-detail-image`).
+
 De vijf fictieve voorbeelden (in hetzelfde schema) en hun gegenereerde afbeeldingen staan als testgegevens in `tests/fixtures/campings-demo.json` en `photos/`.
 
 ## Zoeken en filteren
@@ -91,6 +116,16 @@ Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets
 - **Detailweergave:** de naam van een camping opent `#camping/<id>`, met foto’s per categorie, prijzen per aankomstdag, reviews, alle kenmerken met hun bron, een minikaart en de bronnen. Deze link is deelbaar. Sluiten of de terugknop brengt je terug naar de resultaten.
 - **Bewaren en notities:** ♡ Bewaar zet een camping op je bewaarlijst. In de detailweergave schrijf je er een notitie bij. Beide staan alleen in deze browser (`localStorage`, sleutel `vakantiezoeker:persoonlijk`). Met **Alleen bewaard** zie je alleen je bewaarlijst.
 - **Vergelijken:** vink bij maximaal vier campings *Vergelijk* aan. Onderin verschijnt een balk. De vergelijking zet de kenmerken per groep naast elkaar, markeert verschillen en maakt de beste waarde vet. Met **Alleen verschillen** verberg je wat gelijk is. De selectie staat in de URL als `?vergelijk=id,id`.
+
+## Mobiel en toegankelijkheid
+
+- **Mobiel (tot 760 px breed):** de filters staan in een uitschuifpaneel achter de knop **Filters (n)**. Daarbij is n het aantal actieve filters. Onderin het paneel staat **Toon N resultaten**, dat bijwerkt terwijl je filtert. Het paneel sluit met die knop, met ×, met Escape of met een klik op de achtergrond.
+- **Typen:** bij het zoekveld en de van/tot-velden worden de resultaten 200 ms na de laatste toetsaanslag bijgewerkt. Een vinkje of keuzelijst werkt direct.
+- **Toetsenbord en schermlezer:**
+  - Een verborgen link **Naar de resultaten** is de eerste tabstop.
+  - Elk bedieningselement heeft een zichtbare focusrand.
+  - De resultaatteller wordt voorgelezen (`aria-live`).
+  - Zolang het filterpaneel open is, is de rest van de pagina `inert`. Tab blijft dan in het paneel, en bij sluiten keert de focus terug naar de knop **Filters**.
 
 ## Verificatie
 
