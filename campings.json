@@ -99,6 +99,10 @@
         "value": 708,
         "source": "acsi",
         "note": "708 huuraccommodaties op 27 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–18.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -331,6 +335,10 @@
         "value": 595,
         "source": "acsi",
         "note": "132 toerplaatsen, 161 vaste plaatsen en 302 huuraccommodaties op 22 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-waterpark"
       }
     },
     "reviews": [
@@ -574,6 +582,10 @@
         "value": 566,
         "source": "acsi",
         "note": "230 vaste plaatsen en 336 huuraccommodaties op 24 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [],
@@ -1332,6 +1344,10 @@
         "value": 498,
         "source": "acsi",
         "note": "53 toerplaatsen, 50 vaste plaatsen en 395 huuraccommodaties op 10 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–20.00.",
+        "source": "capfun-camping-en-stacaravans"
       }
     },
     "reviews": [
@@ -1573,6 +1589,10 @@
         "value": 657,
         "source": "acsi",
         "note": "119 toerplaatsen en 538 huuraccommodaties op 65 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -1769,6 +1789,10 @@
       "indoorPlayground": {
         "value": true,
         "source": "anwb-camping"
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.30.",
+        "source": "l-hirondelle-waterpark"
       }
     },
     "reviews": [],
@@ -2007,6 +2031,10 @@
         "value": 365,
         "source": "acsi",
         "note": "72 toerplaatsen, 158 vaste plaatsen en 135 huuraccommodaties op 18 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -2248,6 +2276,10 @@
         "value": 366,
         "source": "acsi",
         "note": "27 toerplaatsen, 14 vaste plaatsen en 325 huuraccommodaties op 26 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -2744,6 +2776,10 @@
         "value": 478,
         "source": "acsi",
         "note": "58 toerplaatsen, 40 vaste plaatsen en 380 huuraccommodaties op 18 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.",
+        "source": "capfun-waterpark-en-stacaravans"
       }
     },
     "reviews": [
@@ -3936,6 +3972,10 @@
         "value": 1060,
         "source": "acsi",
         "note": "1060 huuraccommodaties op 46 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–19.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [
@@ -4186,6 +4226,10 @@
         "value": 271,
         "source": "acsi",
         "note": "271 huuraccommodaties op 5.5 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.30.",
+        "source": "capfun-camping-en-stacaravans"
       }
     },
     "reviews": [
@@ -4424,6 +4468,10 @@
         "value": 203,
         "source": "acsi",
         "note": "203 huuraccommodaties op 35 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–19.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [],
@@ -5817,6 +5865,10 @@
         "value": 19.9,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.00.",
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [],
