@@ -7504,6 +7504,24 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "slides": {
+        "value": true,
+        "source": "nommerlayen-zwembaden"
+      },
+      "slideCount": {
+        "value": 2,
+        "source": "nommerlayen-zwembaden",
+        "note": "Een glijbaan voor het hele gezin en een kleinere voor de kleintjes, in het buitenspeelbad."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "nommerlayen-zwembaden",
+        "note": "Het stroomversnellingskanaal in het buitenspeelbad gaat elke 10 minuten aan."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd 50-meterbad met schuifdak, een buitenspeelbad van 35 m doorsnee, een binnenspeelbad dat een paar uur per dag extra verwarmd wordt en een waterspeelbad. Open van 3 april tot 27 september (2026). Of het buitenspeelbad verwarmd is, staat er niet.",
+        "source": "nommerlayen-zwembaden"
       }
     },
     "reviews": [
@@ -7528,6 +7546,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7850&longitude=6.1651&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "nommerlayen-zwembaden": {
+        "label": "Europacamping Nommerlayen, zwembaden",
+        "url": "https://www.nommerlayen-ec.lu/nl/zwembaden.html"
       }
     },
     "photos": [
@@ -8118,6 +8140,11 @@
       "indoorPlayground": {
         "value": true,
         "source": "anwb-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "landal-warsberg-accommodaties",
+        "note": "Stacaravan 6MH2 (38 m², 3 slaapkamers, 2 badkamers) en vijf typen 6-persoonsbungalows met 3 slaapkamers. Airco wordt bij geen van de typen genoemd."
       }
     },
     "reviews": [
@@ -8146,6 +8173,10 @@
       "anwb-camping": {
         "label": "ANWB Camping · Landal Camping Warsberg",
         "url": "https://www.anwbcamping.nl/campings/camping-warsberg"
+      },
+      "landal-warsberg-accommodaties": {
+        "label": "Landal Warsberg, accommodaties",
+        "url": "https://www.landal.nl/parken/warsberg/accommodaties"
       }
     },
     "photos": [
@@ -9350,6 +9381,20 @@
       "indoorPlayground": {
         "value": true,
         "source": "anwb-camping"
+      },
+      "poolHeatingNotes": {
+        "value": "Overdekt recreatiebad van 29 °C met een peuterbad van 31 °C en een glijbaan van 70 m, in 2026 open van 27 maart tot 22 november. Buiten een infinity pool van 20 × 10 m met een peutergedeelte, in 2026 open tot 6 september; of die verwarmd is, staat er niet. Spraypark van mei tot en met september.",
+        "source": "de-vogel-zwemmen"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "de-vogel-huur",
+        "note": "Stacaravan aan het water, bungalette, chalet, bungalow en bungalowchalet voor 6 personen met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "de-vogel-huur",
+        "note": "Chalet (6) en bungalowchalet (6) hebben airco; de bungalette krijgt airco vanaf 2026."
       }
     },
     "reviews": [
@@ -9378,6 +9423,14 @@
       "anwb-camping": {
         "label": "ANWB Camping · Recreatiecentrum De Vogel",
         "url": "https://www.anwbcamping.nl/campings/recreatiecentrum-de-vogel"
+      },
+      "de-vogel-zwemmen": {
+        "label": "Recreatiecentrum De Vogel, zwemmen",
+        "url": "https://www.de-vogel.nl/faciliteiten/zwemmen"
+      },
+      "de-vogel-huur": {
+        "label": "Recreatiecentrum De Vogel, huuraccommodaties",
+        "url": "https://www.de-vogel.nl/nl/huur-een-accommodatie"
       }
     },
     "photos": [
@@ -10664,6 +10717,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect-bords-de-l-aure",
+        "note": "Stacaravan van ongeveer 34 m² voor 6 tot 8 personen met drie aparte slaapkamers. De camping heeft maar ongeveer 10 huuraccommodaties."
       }
     },
     "reviews": [
@@ -10692,6 +10750,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.2841&longitude=-0.6977&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "campingdirect-bords-de-l-aure": {
+        "label": "Campingdirect, Camping municipal des Bords de l'Aure",
+        "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/calvados/camping-bayeux/camping-municipal-des-bords-de-l-aure"
       }
     },
     "photos": [
@@ -11187,6 +11249,25 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "rcn-schotsman",
+        "note": "RCN noemt een verwarmd openlucht- en binnenzwembad."
+      },
+      "poolHeatingNotes": {
+        "value": "Het openluchtbad gaat pas open vanaf een buitentemperatuur van 20 graden; het binnenbad heeft plaats voor maximaal 75 personen.",
+        "source": "rcn-schotsman-faciliteiten"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger (6 personen, 70 m²) en Chalet de Golfbreker hebben 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "De chalets met 3 slaapkamers hebben airconditioning."
       }
     },
     "reviews": [
@@ -11215,6 +11296,18 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5684&longitude=3.6632&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "rcn-schotsman": {
+        "label": "RCN de Schotsman, parkpagina",
+        "url": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman"
+      },
+      "rcn-schotsman-faciliteiten": {
+        "label": "RCN de Schotsman, faciliteiten",
+        "url": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman/faciliteiten"
+      },
+      "rcn-schotsman-roerganger": {
+        "label": "RCN de Schotsman, Chalet de Roerganger",
+        "url": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman/verhuur/chalet-de-roerganger"
       }
     },
     "photos": [
