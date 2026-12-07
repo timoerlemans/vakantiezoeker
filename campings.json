@@ -10147,6 +10147,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "toddlerSlide": {
+        "value": true,
+        "source": "capfun-verte-vallee",
+        "note": "Olifantglijbaantje in het overdekte bad (foto « toboggan éléphant »)."
       }
     },
     "reviews": [
@@ -10171,6 +10176,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.0625&longitude=6.9647&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "capfun-verte-vallee": {
+        "label": "Capfun: ClicoChic L'Écrin de Longemer",
+        "url": "https://www.capfun.com/camping-france-lorraine-verte_vallee-FR.html"
       }
     },
     "photos": [
@@ -10227,6 +10236,30 @@
         "caption": "Wandelpad langs het meer",
         "category": "omgeving",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/03.webp",
+        "caption": "Zwembad met open schuifoverkapping",
+        "category": "zwemmen",
+        "source": "capfun-verte-vallee"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/14.webp",
+        "caption": "Zwemmen onder de overkapping, met uitzicht op het bos",
+        "category": "zwemmen",
+        "source": "capfun-verte-vallee"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/18.webp",
+        "caption": "Beekje bij een accommodatie aan de bosrand",
+        "category": "park",
+        "source": "capfun-verte-vallee"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/17.webp",
+        "caption": "Uitzicht op het Lac de Longemer",
+        "category": "omgeving",
+        "source": "capfun-verte-vallee"
       }
     ]
   },
@@ -10757,6 +10790,10 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-la-gallouette"
+      },
+      "gallouette-site": {
+        "label": "Camping La Gallouette (eigen site)",
+        "url": "https://www.camping-lagallouette.fr/"
       }
     },
     "photos": [
@@ -10813,6 +10850,42 @@
         "caption": "Glijbaan en springkussen in de speeltuin",
         "category": "park",
         "source": "anwb-camping"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/10/camping-avec-animations-pour-enfants-normandie.jpg",
+        "caption": "Spelletjes van de kinderanimatie",
+        "category": "park",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/10/camping-location-chalet-terrasse-normandie.jpg",
+        "caption": "Chalet met overdekt terras",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2023/11/location-camping-vue-mer-manche-normandie.jpg",
+        "caption": "Houten lodge met terras",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2024/04/Mobil-home-Optimal-avec-terrasse-scaled.jpg",
+        "caption": "Stacaravan Optimal met terras",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/09/location-emplacement-camping-cotentin.jpg",
+        "caption": "Ingerichte tentlodge",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2024/04/Emplacements-camping-terrain-de-camping-Manche-scaled.jpg",
+        "caption": "Kampeerplaatsen met camper en tent",
+        "category": "park",
+        "source": "gallouette-site"
       }
     ]
   },
@@ -11692,6 +11765,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.4009&longitude=0.3066&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "catiniere-site": {
+        "label": "Domaine de la Catinière (eigen site)",
+        "url": "https://www.camping-honfleur.com/"
       }
     },
     "photos": [
@@ -11724,6 +11801,42 @@
         "caption": "Honfleur weerspiegeld in de haven",
         "category": "omgeving",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-honfleur-avec-espace-aquatique.webp",
+        "caption": "Buitenbad met parasols en ligbedden",
+        "category": "zwemmen",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-hebergement-a-louer-calvados.webp",
+        "caption": "Stacaravan met houten terras",
+        "category": "accommodatie",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/11/location-camping-la-catiniere.jpg",
+        "caption": "Chalet met overdekt terras",
+        "category": "accommodatie",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-location-mobil-homes-calvados.webp",
+        "caption": "Stacaravans langs een groene laan",
+        "category": "accommodatie",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-location-emplacement-calvados.webp",
+        "caption": "Kampeerplaats met tent",
+        "category": "park",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-honfleur.webp",
+        "caption": "Kind speelt in het beekje",
+        "category": "park",
+        "source": "catiniere-site"
       }
     ]
   },
