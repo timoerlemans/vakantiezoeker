@@ -6351,6 +6351,10 @@
       "homair-camping": {
         "label": "Homair · La Vallée, waterpark en accommodaties",
         "url": "https://www.homair.com/en/campsite/la-vallee/accommodations"
+      },
+      "homair-la-vallee-camping": {
+        "label": "Homair: Camping La Vallée",
+        "url": "https://www.homair.com/en/campsite/la-vallee"
       }
     },
     "photos": [
@@ -6389,6 +6393,18 @@
         "caption": "Laan over het terrein met palmen",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://cdn-2.homair.com/photos/france/normandie/houlgate/la-vallee_239755.jpg",
+        "caption": "Camping La Vallée",
+        "category": "park",
+        "source": "homair-la-vallee-camping"
+      },
+      {
+        "src": "https://cdn-2.homair.com/photos/france/normandie/houlgate/la-vallee_239497.jpg",
+        "caption": "Camping La Vallée",
+        "category": "park",
+        "source": "homair-la-vallee-camping"
       }
     ]
   },
