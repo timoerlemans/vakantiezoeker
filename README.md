@@ -81,7 +81,7 @@ node scripts/check-catalogue.mjs --verbose   # toont ook de gegevens zonder eige
 
 `scripts/migrate-v1.mjs` heeft de catalogus eenmalig omgezet van het oude platte schema. Op een omgezet bestand verandert het script niets.
 
-De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
+De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 en 7 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De app laadt de foto’s via de openbare links van de aanbieders. Bij elke uitvergrote foto staat de fotobron.
 
