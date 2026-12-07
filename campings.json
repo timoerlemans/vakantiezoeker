@@ -6653,6 +6653,10 @@
         "value": true,
         "source": "westhove-zeelandia",
         "note": "Chalet Zeelandia voor 6 personen met 3 slaapkamers en vaatwasser. Airco wordt niet genoemd."
+      },
+      "poolHours": {
+        "value": "Dagelijks 10.00–20.00 vrij zwemmen; 9.00–10.00 banenzwemmen voor volwassenen. Alleen voor parkgasten.",
+        "source": "westhove-openingstijden"
       }
     },
     "reviews": [
@@ -12772,6 +12776,10 @@
         "value": true,
         "source": "longemer-villa",
         "note": "Villa Classique en Villa à étage voor 6/8 personen: 3 slaapkamers (2-persoonsbed, twee losse bedden, stapelbed)."
+      },
+      "poolHours": {
+        "value": "Het hele jaar dagelijks 10.00–18.00.",
+        "source": "longemer-baignade"
       }
     },
     "reviews": [
