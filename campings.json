@@ -6915,6 +6915,10 @@
       "julianahoeve-verhuur": {
         "label": "Julianahoeve · verhuur",
         "url": "https://www.julianahoeve.nl/verhuur"
+      },
+      "ardoer-julianahoeve": {
+        "label": "Ardoer: Julianahoeve",
+        "url": "https://julianahoeve.ardoer.com"
       }
     },
     "photos": [
@@ -6947,6 +6951,48 @@
         "caption": "Kampeerplaats met spelende kinderen",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/01-Aanbod/Safaritenten/_660x440_crop_center-center_80_none/875289/Overzichtsfoto-safaritenten-Julianahoeve-huren-Renesse-1.1796115142.webp",
+        "caption": "Safaritenten op een zanderig veldje",
+        "category": "accommodatie",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/01-Aanbod/Zeester/_660x440_crop_center-center_80_none/28850/zeester-terras-282-29-verkleind.1796289013.webp",
+        "caption": "Terras van chalet Zeester",
+        "category": "accommodatie",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/01-Aanbod/_660x440_crop_center-center_80_none/828522/Comfortplaats-XL-Julianahoeve-kamperen-Renesse-Juni-2026.1795079326.webp",
+        "caption": "Ruime kampeerplaats met luifel (Comfortplaats XL)",
+        "category": "park",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/02-Faciliteiten/Binnen-en-buiten-spelen/_660x440_crop_center-center_80_none/875757/106A8666-15.1796289012.webp",
+        "caption": "Speeltuin Het Vissersdorp",
+        "category": "park",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/02-Faciliteiten/Horeca/ZuidZuidWest/_660x440_crop_center-center_80_none/29807/overzicht-zzw.1749202469.webp",
+        "caption": "Strandpaviljoen ZuidZuidWest bij zonsondergang",
+        "category": "omgeving",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/02-Faciliteiten/Zwemmen/Juultjes%20Zwemparadijs/_660x440_crop_center-center_80_none/754171/Juultjes-zwemparadijs-binnenzwembad-faciliteiten-Renesse-22.1764927411.webp",
+        "caption": "Binnenbad met glijbanen in Juultjes Zwemparadijs",
+        "category": "zwemmen",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/04-Omgeving/_1440x650_crop_center-center_80_none/859522/Julianahoeve-Park-Zeemeeuw-in-de-duinen.1792572187.webp",
+        "caption": "Park Zeemeeuw in de duinen, met zicht op zee",
+        "category": "park",
+        "source": "ardoer-julianahoeve"
       }
     ]
   },
