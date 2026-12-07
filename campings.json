@@ -3211,6 +3211,11 @@
         "value": 515,
         "source": "acsi",
         "note": "273 toerplaatsen, 125 vaste plaatsen en 117 huuraccommodaties op 16 ha."
+      },
+      "slides": {
+        "value": false,
+        "source": "camping-bertrix-faciliteiten",
+        "note": "De camping noemt bij de zwembaden alleen een verwarmd buitenzwembad en een peuterbad, geen glijbaan."
       }
     },
     "reviews": [
@@ -3259,6 +3264,10 @@
       "eigen-site": {
         "label": "Camping Bertrix · eigen site",
         "url": "https://www.campingbertrix.be/"
+      },
+      "camping-bertrix-faciliteiten": {
+        "label": "Ardennen Camping Bertrix · faciliteiten",
+        "url": "https://www.campingbertrix.be/faciliteiten"
       }
     },
     "photos": [
@@ -4883,6 +4892,11 @@
         "value": 1508,
         "source": "acsi",
         "note": "726 toerplaatsen, 579 vaste plaatsen en 203 huuraccommodaties op 90 ha."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "sudsee-camp-chalets",
+        "note": "Chalet type 3: 3 slaapkamers, 2 douches en 2 wc's op 40 m², maximaal 6 personen. Airco wordt niet genoemd."
       }
     },
     "reviews": [
@@ -6038,6 +6052,25 @@
         "value": "Homair",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "homair-camping",
+        "note": "Homair noemt een verwarmd buitenbad, een verwarmd overdekt bad en een peuterbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Waterpark van 1.200 m² met een verwarmd overdekt bad, een verwarmd buitenbad en een verwarmde waterspeeltuin; open van 26 maart tot 1 november 2027.",
+        "source": "homair-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "homair-camping",
+        "note": "Comfort-, Premium- en Ultimate-stacaravans voor 6 personen met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "homair-camping",
+        "note": "Alle stacaravans met 3 slaapkamers hebben airco."
       }
     },
     "reviews": [
@@ -6049,7 +6082,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1834,
+        "accommodation": "Stacaravan Comfort, 3 slaapkamers, airco",
+        "sourceUrl": "https://www.homair.com/en/campsite/la-vallee/accommodations"
+      },
+      "2027-08-23": {
+        "amountEUR": 1815,
+        "accommodation": "Stacaravan Premium, 3 slaapkamers, airco",
+        "sourceUrl": "https://www.homair.com/en/campsite/la-vallee/accommodations"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -6066,6 +6110,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.2936&longitude=-0.0683&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "homair-camping": {
+        "label": "Homair · La Vallée, waterpark en accommodaties",
+        "url": "https://www.homair.com/en/campsite/la-vallee/accommodations"
       }
     },
     "photos": [
@@ -6417,6 +6465,15 @@
         "value": "Ardoer",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "poolHeatingNotes": {
+        "value": "Overdekt zwemparadijs met turboglijbaan, stroomversnelling en 2 peuterbadjes; ook in december open. Buiten is er een spraypark, geen buitenzwembad.",
+        "source": "julianahoeve-zwemparadijs"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "julianahoeve-verhuur",
+        "note": "Juultje Chalets voor 6 personen met drie slaapkamers, vaatwasser en overdekt terras. Airco wordt niet genoemd."
       }
     },
     "reviews": [
@@ -6445,6 +6502,14 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.7305&longitude=3.7552&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "julianahoeve-zwemparadijs": {
+        "label": "Julianahoeve · Juultjes Zwemparadijs",
+        "url": "https://www.julianahoeve.nl/het-park/faciliteiten/juultjes-zwemparadijs"
+      },
+      "julianahoeve-verhuur": {
+        "label": "Julianahoeve · verhuur",
+        "url": "https://www.julianahoeve.nl/verhuur"
       }
     },
     "photos": [
@@ -6574,6 +6639,20 @@
         "value": "Ardoer",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "slides": {
+        "value": true,
+        "source": "westhove-zwembad",
+        "note": "Een glijbaantje in het zwembad en een glijbaan in het peuter- en kleuterbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Overdekt zwembad, dagelijks 10.00–20.00 uur vrij zwemmen; gesloten van eind oktober tot eind maart.",
+        "source": "westhove-openingstijden"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "westhove-zeelandia",
+        "note": "Chalet Zeelandia voor 6 personen met 3 slaapkamers en vaatwasser. Airco wordt niet genoemd."
       }
     },
     "reviews": [
@@ -6602,6 +6681,18 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5558&longitude=3.5144&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "westhove-zwembad": {
+        "label": "Westhove · zwembad",
+        "url": "https://www.westhove.nl/nl/faciliteiten/zwembad"
+      },
+      "westhove-openingstijden": {
+        "label": "Westhove · openingstijden",
+        "url": "https://www.westhove.nl/nl/openingstijden-faciliteiten"
+      },
+      "westhove-zeelandia": {
+        "label": "Westhove · chalet Zeelandia",
+        "url": "https://www.westhove.nl/nl/reserveren/chalet-zeelandia"
       }
     },
     "photos": [
@@ -6743,6 +6834,20 @@
         "value": "Flower Campings",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "flower-camping",
+        "note": "Verwarmd buitenbad met waterglijbaan, klein bad en pierenbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd buitenbad met waterglijbaan open van 15 juni tot 15 september; verwarmd overdekt bad van 26 maart tot 7 november.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Stacaravans van 35 m² en een lodge van 40 m² met 3 slaapkamers."
       }
     },
     "reviews": [
@@ -6754,7 +6859,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 725,
+        "accommodation": "Stacaravan 35 m² Standard (3 slaapkamers), airco niet vermeld",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-aubepines?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -6775,6 +6886,14 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/flowercamping-les-aubepines"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-baai-van-de-somme/camping-les-aubepines"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-aubepines?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
     "photos": [
@@ -7089,8 +7208,9 @@
         "source": "acsi"
       },
       "outdoorPool": {
-        "value": false,
-        "source": "acsi"
+        "value": true,
+        "source": "flower-camping",
+        "note": "Flower noemt een verwarmd buitenbad met waterglijbaan; ACSI noemt geen buitenbad."
       },
       "heatedToddlerPool": {
         "value": true,
@@ -7164,6 +7284,25 @@
         "value": "Flower Campings",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "flower-camping",
+        "note": "Verwarmd buitenbad met waterglijbaan en klein bad."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd buitenbad open van 1 juli tot 31 augustus; verwarmd overdekt bad met glijbaan en pierenbad van 3 april tot 1 november.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Zes typen Premium-stacaravan met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": false,
+        "source": "flower-verhuur",
+        "note": "Flower vermeldt bij geen van de stacaravans met 3 slaapkamers airco."
       }
     },
     "reviews": [
@@ -7175,7 +7314,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 851,
+        "accommodation": "Premium Standard-stacaravan (3 slaapkamers), zonder airco",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-la-steniole?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -7188,6 +7333,14 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1212&longitude=6.8286&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-vogezen/camping-la-steniole"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-la-steniole?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
     "photos": [
@@ -8551,6 +8704,25 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "flower-camping",
+        "note": "Verwarmd buitenbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd buitenbad en verwarmd overdekt bad met pierenbad, allebei open van 15 mei tot 15 september.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium van 34 m² met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": false,
+        "source": "flower-verhuur",
+        "note": "Flower vermeldt bij de stacaravan met 3 slaapkamers geen airco."
       }
     },
     "reviews": [
@@ -8562,7 +8734,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 599,
+        "accommodation": "Homeflower Premium 34 m² (3 slaapkamers), zonder airco",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-l-ile-des-trois-rois?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -8575,6 +8753,14 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.2356&longitude=1.4002&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-haute-normandie/camping-l-ile-des-trois-rois"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-l-ile-des-trois-rois?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
     "photos": [
@@ -11401,6 +11587,15 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "poolHeatingNotes": {
+        "value": "Alleen een binnenbad met waterglijbaan en klein bad. Flower noemt het open van 1 januari tot 31 december.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Chalet Comfort+ van 35 m² met 3 kamers."
       }
     },
     "reviews": [
@@ -11412,7 +11607,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 788,
+        "accommodation": "Chalet Comfort+ 35 m² (3 kamers), airco niet vermeld",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-bouleaux?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -11425,6 +11626,14 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.8801&longitude=7.0102&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-elzas/camping-les-bouleaux"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-bouleaux?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
     "photos": [
