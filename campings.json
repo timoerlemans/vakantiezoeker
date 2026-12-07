@@ -11283,7 +11283,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-23": {
+        "amountEUR": 2394,
+        "accommodation": "Chalet de Roerganger, 3 slaapkamers, airco (incl. aanbiedingskorting van € 180)",
+        "sourceUrl": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman/verhuur/chalet-de-roerganger"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
