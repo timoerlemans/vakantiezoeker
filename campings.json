@@ -99,6 +99,54 @@
         "value": 708,
         "source": "acsi",
         "note": "708 huuraccommodaties op 27 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–18.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "floorAreaM2": {
+        "value": 28,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark"
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -108,6 +156,13 @@
         "scale": 10,
         "count": 4,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 359,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -142,6 +197,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/noord-brabant/molenschot/capfun-camping-wondermolen-121786/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Wondermolen",
+        "url": "https://www.zoover.nl/a/200107/capfun-wondermolen"
       }
     },
     "photos": [
@@ -262,7 +321,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -331,6 +391,25 @@
         "value": 595,
         "source": "acsi",
         "note": "132 toerplaatsen, 161 vaste plaatsen en 302 huuraccommodaties op 22 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-waterpark"
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "capfun-waterpark",
+        "note": "Binnenbad met stroomversnelling en een glijbaan van 60 m."
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -340,6 +419,13 @@
         "scale": 10,
         "count": 2,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.9,
+        "scale": 10,
+        "count": 170,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -374,6 +460,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/noord-brabant/ulicoten/capfun-camping-ponderosa-105483/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Ponderosa",
+        "url": "https://www.zoover.nl/a/102616/capfun-ponderosa"
       }
     },
     "photos": [
@@ -494,7 +584,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -574,9 +665,56 @@
         "value": 566,
         "source": "acsi",
         "note": "230 vaste plaatsen en 336 huuraccommodaties op 24 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "zoover",
+        "score": 8.4,
+        "scale": 10,
+        "count": 173,
+        "checked": "2026-12-07"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 616,
@@ -609,6 +747,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/noord-brabant/westelbeers/capfun-rakelbos-110825/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Rakelbos",
+        "url": "https://www.zoover.nl/a/102905/capfun-rakelbos"
       }
     },
     "photos": [
@@ -814,6 +956,11 @@
         "value": 1060,
         "source": "acsi",
         "note": "450 toerplaatsen, 420 vaste plaatsen en 190 huuraccommodaties op 96 ha."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "roan-camping-en-waterpark",
+        "note": "Binnenbad met lange glijbaan, stroomversnelling en whirlpool."
       }
     },
     "reviews": [
@@ -1068,6 +1215,36 @@
         "value": 1278,
         "source": "acsi",
         "note": "632 toerplaatsen, 250 vaste plaatsen en 396 huuraccommodaties op 100 ha."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "de-leistert-subtropisch",
+        "note": "Kindvriendelijke stroomversnelling in het subtropisch zwembad."
+      },
+      "wavePool": {
+        "value": true,
+        "source": "de-leistert-waterpret",
+        "note": "Buitengolfslagbad."
+      },
+      "lifeguard": {
+        "value": true,
+        "source": "de-leistert-subtropisch",
+        "note": "De zwembadregels verwijzen naar toezichthouders."
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "leistert-verblijf",
+        "note": "5-persoons Boerderij Comfort"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "leistert-verblijf",
+        "note": "5-persoons Boerderij Comfort"
+      },
+      "maxGuests": {
+        "value": 5,
+        "source": "leistert-verblijf",
+        "note": "5-persoons Boerderij Comfort"
       }
     },
     "reviews": [
@@ -1077,9 +1254,22 @@
         "scale": 10,
         "count": 20,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 443,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-23": {
+        "amountEUR": 2181.5,
+        "accommodation": "5-persoons Boerderij Comfort (3 slaapkamers, airco niet vermeld)",
+        "sourceUrl": "https://www.leistert.nl/blijven-slapen"
+      }
+    },
     "sources": {
       "de-leistert-waterpret": {
         "label": "De Leistert · waterpret",
@@ -1124,6 +1314,18 @@
       "eigen-site": {
         "label": "De Leistert · eigen site",
         "url": "https://www.leistert.nl/"
+      },
+      "de-leistert-subtropisch": {
+        "label": "De Leistert: subtropisch zwembad",
+        "url": "https://www.leistert.nl/faciliteiten/waterpret/subtropisch-zwembad"
+      },
+      "leistert-verblijf": {
+        "label": "De Leistert · verblijfsmogelijkheden 23–30 aug 2027, 4 personen",
+        "url": "https://www.leistert.nl/blijven-slapen"
+      },
+      "zoover": {
+        "label": "Zoover · Camping De Leistert",
+        "url": "https://www.zoover.nl/a/102438/camping-de-leistert"
       }
     },
     "photos": [
@@ -1329,17 +1531,43 @@
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       },
       "pitchCount": {
-        "value": 498,
+        "value": 490,
         "source": "acsi",
-        "note": "53 toerplaatsen, 50 vaste plaatsen en 395 huuraccommodaties op 10 ha."
+        "note": "41 toerplaatsen, 50 vaste plaatsen en 399 huuraccommodaties op 10 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–20.00.",
+        "source": "capfun-camping-en-stacaravans"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
+      },
+      "kidsClubAges": {
+        "value": "kids-club 4–10 jaar",
+        "source": "capfun-camping-en-stacaravans",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-stacaravans",
+        "note": "Op het hele terrein."
       }
     },
     "reviews": [
       {
         "source": "acsi",
-        "score": 6.8,
+        "score": 7.3,
         "scale": 10,
-        "count": 6,
+        "count": 8,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 143,
         "checked": "2026-12-07"
       }
     ],
@@ -1370,6 +1598,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5568&longitude=3.5482&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun De Pekelinge",
+        "url": "https://www.zoover.nl/a/104035/capfun-de-pekelinge"
       }
     },
     "photos": [
@@ -1573,6 +1805,50 @@
         "value": 657,
         "source": "acsi",
         "note": "119 toerplaatsen en 538 huuraccommodaties op 65 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "floorAreaM2": {
+        "value": 29,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
       }
     },
     "reviews": [
@@ -1582,9 +1858,27 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6.6,
+        "scale": 10,
+        "count": 96,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 616,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ijsselstrand&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7512&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      },
+      "2027-08-23": {
+        "amountEUR": 552,
+        "accommodation": "Resort Top Presta 6 pers",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ijsselstrand&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7512&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "sources": {
       "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
@@ -1605,6 +1899,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/gelderland/doesburg/capfun-camping-ijsselstrand-108306/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun IJsselstrand",
+        "url": "https://www.zoover.nl/a/101769/capfun-ijsselstrand"
       }
     },
     "photos": [
@@ -1769,9 +2067,35 @@
       "indoorPlayground": {
         "value": true,
         "source": "anwb-camping"
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.30.",
+        "source": "l-hirondelle-waterpark"
+      },
+      "lifeguard": {
+        "value": true,
+        "source": "l-hirondelle-waterpark",
+        "note": "De openingstijden van de glijbanen verwijzen naar de badmeester."
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "l-hirondelle-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "l-hirondelle-waterpark"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "zoover",
+        "score": 4.2,
+        "scale": 10,
+        "count": 93,
+        "checked": "2026-12-07"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1253,
@@ -1803,6 +2127,10 @@
       "anwb-camping": {
         "label": "ANWB Camping · Capfun L’Hirondelle",
         "url": "https://www.anwbcamping.nl/campings/camping-l-hirondelle-oteppe"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun L'Hirondelle",
+        "url": "https://www.zoover.nl/a/239366/capfun-lhirondelle"
       }
     },
     "photos": [
@@ -1922,7 +2250,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "poolHeatingNotes": {
         "value": "Capfun bevestigt dat minimaal één buitenzwembad verwarmd is. Verwarming van het peuterbad en de overige buitenbaden is niet bevestigd."
@@ -2007,6 +2336,50 @@
         "value": 365,
         "source": "acsi",
         "note": "72 toerplaatsen, 158 vaste plaatsen en 135 huuraccommodaties op 18 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "kidsClubAges": {
+        "value": "kids-club 4–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "floorAreaM2": {
+        "value": 29,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
       }
     },
     "reviews": [
@@ -2016,9 +2389,22 @@
         "scale": 10,
         "count": 2,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.1,
+        "scale": 10,
+        "count": 102,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-23": {
+        "amountEUR": 492,
+        "accommodation": "Resort Top Presta 6 personen",
+        "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_eikenhof&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7775&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
+      }
+    },
     "sources": {
       "capfun-camping-en-waterpark": {
         "label": "Capfun · camping en waterpark",
@@ -2039,6 +2425,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/overijssel/oldemarkt/capfun-camping-de-eikenhof-100733/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun Eikenhof",
+        "url": "https://www.zoover.nl/a/103735/capfun-eikenhof"
       }
     },
     "photos": [
@@ -2248,6 +2638,50 @@
         "value": 366,
         "source": "acsi",
         "note": "27 toerplaatsen, 14 vaste plaatsen en 325 huuraccommodaties op 26 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "floorAreaM2": {
+        "value": 32,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -2257,6 +2691,13 @@
         "scale": 10,
         "count": 1,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 292,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -2291,6 +2732,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/overijssel/rheeze/capfun-de-belten-108259/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun de Belten",
+        "url": "https://www.zoover.nl/a/103641/capfun-de-belten"
       }
     },
     "photos": [
@@ -2489,6 +2934,11 @@
         "value": 322,
         "source": "acsi",
         "note": "143 toerplaatsen, 37 vaste plaatsen en 142 huuraccommodaties op 16.5 ha."
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -2498,6 +2948,13 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6.7,
+        "scale": 10,
+        "count": 46,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -2541,6 +2998,10 @@
       "eigen-site": {
         "label": "Papillon Country Resort · eigen site",
         "url": "https://www.papilloncountryresort.com/nl/"
+      },
+      "zoover": {
+        "label": "Zoover · Papillon Country Resort",
+        "url": "https://www.zoover.nl/a/103590/papillon-country-resort"
       }
     },
     "photos": [
@@ -2661,7 +3122,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -2744,6 +3206,15 @@
         "value": 478,
         "source": "acsi",
         "note": "58 toerplaatsen, 40 vaste plaatsen en 380 huuraccommodaties op 18 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.",
+        "source": "capfun-waterpark-en-stacaravans"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-waterpark-en-stacaravans",
+        "note": "4 dagen per week, 's ochtends en 's middags."
       }
     },
     "reviews": [
@@ -2753,6 +3224,13 @@
         "scale": 10,
         "count": 5,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.5,
+        "scale": 10,
+        "count": 191,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -2783,6 +3261,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/nederland/drenthe/klijndijk/capfun-vakantiepark-de-fruithof-100750/"
+      },
+      "zoover": {
+        "label": "Zoover · Capfun De Fruithof",
+        "url": "https://www.zoover.nl/a/101344/capfun-de-fruithof"
       }
     },
     "photos": [
@@ -2986,6 +3468,21 @@
         "value": 428,
         "source": "acsi",
         "note": "147 toerplaatsen en 281 huuraccommodaties op 15 ha."
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "sandaya-cottage-cocoon",
+        "note": "Cottage Cocoon"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "sandaya-cottage-cocoon",
+        "note": "Cottage Cocoon"
+      },
+      "bathrooms": {
+        "value": 2,
+        "source": "sandaya-cottage-cocoon",
+        "note": "Cottage Cocoon"
       }
     },
     "reviews": [
@@ -2995,9 +3492,22 @@
         "scale": 10,
         "count": 116,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 8.4,
+        "scale": 10,
+        "count": 67,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1197,
+        "accommodation": "Cottage Cocoon 6 pers. (3 slaapkamers, 2 badkamers, airco)",
+        "sourceUrl": "https://www.sandaya.nl/onze-campings/parc-la-clusure/huuraccommodaties/14362?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      }
+    },
     "sources": {
       "sandaya-aquapark": {
         "label": "Sandaya · aquapark",
@@ -3022,6 +3532,14 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/belgie/luxembourg/bure/camping-sandaya-parc-la-clusure-100028/"
+      },
+      "sandaya-cottage-cocoon": {
+        "label": "Sandaya · Cottage Cocoon (6 pers.), 21–28 aug 2027, 4 personen",
+        "url": "https://www.sandaya.nl/onze-campings/parc-la-clusure/huuraccommodaties/14362?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Sandaya Parc la Clusure",
+        "url": "https://www.zoover.nl/a/72039/sandaya-parc-la-clusure"
       }
     },
     "photos": [
@@ -3138,7 +3656,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -3211,6 +3730,11 @@
         "value": 515,
         "source": "acsi",
         "note": "273 toerplaatsen, 125 vaste plaatsen en 117 huuraccommodaties op 16 ha."
+      },
+      "slides": {
+        "value": false,
+        "source": "camping-bertrix-faciliteiten",
+        "note": "De camping noemt bij de zwembaden alleen een verwarmd buitenzwembad en een peuterbad, geen glijbaan."
       }
     },
     "reviews": [
@@ -3220,6 +3744,13 @@
         "scale": 10,
         "count": 72,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.7,
+        "scale": 10,
+        "count": 64,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -3259,6 +3790,14 @@
       "eigen-site": {
         "label": "Camping Bertrix · eigen site",
         "url": "https://www.campingbertrix.be/"
+      },
+      "camping-bertrix-faciliteiten": {
+        "label": "Ardennen Camping Bertrix · faciliteiten",
+        "url": "https://www.campingbertrix.be/faciliteiten"
+      },
+      "zoover": {
+        "label": "Zoover · Ardennen Camping Bertrix",
+        "url": "https://www.zoover.nl/a/72031/bertrix"
       }
     },
     "photos": [
@@ -3377,7 +3916,8 @@
         "value": true
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": false
@@ -3461,6 +4001,13 @@
         "scale": 10,
         "count": 98,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.4,
+        "scale": 10,
+        "count": 88,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -3492,6 +4039,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/luxemburg/larochette/hu-birkelt-village-105342/"
+      },
+      "zoover": {
+        "label": "Zoover · hu Birkelt Village",
+        "url": "https://www.zoover.nl/a/100673/hu-birkelt-village"
       }
     },
     "photos": [
@@ -3706,6 +4257,13 @@
         "scale": 10,
         "count": 13,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 5.4,
+        "scale": 10,
+        "count": 40,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -3749,6 +4307,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/picardie/aisne/berny-riviere/camping-homair-la-croix-du-vieux-pont-103932/"
+      },
+      "zoover": {
+        "label": "Zoover · Camping La Croix du Vieux Pont",
+        "url": "https://www.zoover.nl/a/88029/la-croix-du-vieux-pont"
       }
     },
     "photos": [
@@ -3839,7 +4401,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -3927,6 +4490,25 @@
         "value": 1060,
         "source": "acsi",
         "note": "1060 huuraccommodaties op 46 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–19.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -4177,6 +4759,15 @@
         "value": 271,
         "source": "acsi",
         "note": "271 huuraccommodaties op 5.5 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.30.",
+        "source": "capfun-camping-en-stacaravans"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-stacaravans",
+        "note": "4 dagen per week, 's ochtends en 's middags."
       }
     },
     "reviews": [
@@ -4335,7 +4926,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -4415,6 +5007,40 @@
         "value": 203,
         "source": "acsi",
         "note": "203 huuraccommodaties op 35 ha."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–19.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "floorAreaM2": {
+        "value": 29,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
       }
     },
     "reviews": [],
@@ -4565,7 +5191,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -4640,6 +5267,11 @@
         "value": 186,
         "source": "acsi",
         "note": "45 toerplaatsen, 42 vaste plaatsen en 99 huuraccommodaties op 5 ha."
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -4649,6 +5281,13 @@
         "scale": 10,
         "count": 247,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 5.9,
+        "scale": 10,
+        "count": 6,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -4692,6 +5331,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.9003&longitude=1.0744&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Flower Vitamin",
+        "url": "https://www.zoover.nl/a/235023/camping-flower-vitamin"
       }
     },
     "photos": [
@@ -4883,6 +5526,11 @@
         "value": 1508,
         "source": "acsi",
         "note": "726 toerplaatsen, 579 vaste plaatsen en 203 huuraccommodaties op 90 ha."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "sudsee-camp-chalets",
+        "note": "Chalet type 3: 3 slaapkamers, 2 douches en 2 wc's op 40 m², maximaal 6 personen. Airco wordt niet genoemd."
       }
     },
     "reviews": [
@@ -5129,6 +5777,11 @@
         "value": 321,
         "source": "acsi",
         "note": "71 toerplaatsen en 250 huuraccommodaties op 35 ha."
+      },
+      "lazyRiver": {
+        "value": true,
+        "source": "eurocamp-waterpark",
+        "note": "Volgens Eurocamp: bubbelbad en lazy river."
       }
     },
     "reviews": [
@@ -5138,6 +5791,13 @@
         "scale": 10,
         "count": 927,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6,
+        "scale": 10,
+        "count": 16,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -5173,6 +5833,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/lotharingen/vosges/corcieux/camping-yelloh-village-domaine-des-bans-100283/"
+      },
+      "zoover": {
+        "label": "Zoover · Village Le Domaine des Bans",
+        "url": "https://www.zoover.nl/a/87176/village-le-domaine-des-bans"
       }
     },
     "photos": [
@@ -5229,6 +5893,42 @@
         "caption": "Kampeerplaats met camper",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/CL015-07.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 7",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203616_jydiag.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 9",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203560_ggjrfu.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 18",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203565_zmzqht.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 2",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203569_lc8vkc.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 8",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203614_xkigdl.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 19",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
       }
     ]
   },
@@ -5256,7 +5956,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": false
@@ -5344,6 +6045,21 @@
         "value": 489,
         "source": "acsi",
         "note": "129 toerplaatsen en 360 huuraccommodaties op 10 ha."
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "sandaya-cottage-nautilus",
+        "note": "Cottage Nautilus"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "sandaya-cottage-nautilus",
+        "note": "Cottage Nautilus"
+      },
+      "bathrooms": {
+        "value": 2,
+        "source": "sandaya-cottage-nautilus",
+        "note": "Cottage Nautilus"
       }
     },
     "reviews": [
@@ -5353,9 +6069,22 @@
         "scale": 10,
         "count": 13,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 7.2,
+        "scale": 10,
+        "count": 41,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1533,
+        "accommodation": "Cottage Nautilus 6 pers. (3 slaapkamers, 2 badkamers, airco)",
+        "sourceUrl": "https://www.sandaya.nl/onze-campings/cote-de-nacre/huuraccommodaties/10213?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      }
+    },
     "sources": {
       "vacansoleil-camping-en-waterpark": {
         "label": "Vacansoleil · camping en waterpark",
@@ -5392,6 +6121,14 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.3258&longitude=-0.3904&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "sandaya-cottage-nautilus": {
+        "label": "Sandaya · Cottage Nautilus (6 pers.), 21–28 aug 2027, 4 personen",
+        "url": "https://www.sandaya.nl/onze-campings/cote-de-nacre/huuraccommodaties/10213?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Côte de Nacre",
+        "url": "https://www.zoover.nl/a/87631/camping-cote-de-nacre"
       }
     },
     "photos": [
@@ -5598,6 +6335,21 @@
         "value": 639,
         "source": "acsi",
         "note": "133 toerplaatsen en 506 huuraccommodaties op 60 ha."
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "sandaya-chalet",
+        "note": "Chalet"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "sandaya-chalet",
+        "note": "Chalet"
+      },
+      "bathrooms": {
+        "value": 2,
+        "source": "sandaya-chalet",
+        "note": "Chalet"
       }
     },
     "reviews": [
@@ -5607,9 +6359,22 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "zoover",
+        "score": 6,
+        "scale": 10,
+        "count": 64,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1305,
+        "accommodation": "Chalet 6 pers. (3 slaapkamers, 2 badkamers, airco)",
+        "sourceUrl": "https://www.sandaya.nl/onze-campings/les-alicourts/huuraccommodaties/2080?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      }
+    },
     "sources": {
       "anwb-camping-les-alicourts": {
         "label": "ANWB Camping · Les Alicourts",
@@ -5634,6 +6399,14 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/centre/loir-et-cher/pierrefitte-sur-sauldre/camping-sandaya-les-alicourts-103860/"
+      },
+      "sandaya-chalet": {
+        "label": "Sandaya · Chalet (6 pers.), 21–28 aug 2027, 4 personen",
+        "url": "https://www.sandaya.nl/onze-campings/les-alicourts/huuraccommodaties/2080?availability_search%5Btype%5D=rental&availability_search%5Bnb_people%5D=4&availability_search%5Bstart%5D=21%2F08%2F2027&availability_search%5Bend%5D=28%2F08%2F2027&availability_search%5Blang%5D=nl"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Sandaya Les Alicourts",
+        "url": "https://www.zoover.nl/a/84059/sandaya-les-alicourts"
       }
     },
     "photos": [
@@ -5803,6 +6576,19 @@
         "value": 19.9,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "poolHours": {
+        "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "kidsClubAges": {
+        "value": "kids-club 4–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark"
       }
     },
     "reviews": [],
@@ -6038,6 +6824,25 @@
         "value": "Homair",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "homair-camping",
+        "note": "Homair noemt een verwarmd buitenbad, een verwarmd overdekt bad en een peuterbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Waterpark van 1.200 m² met een verwarmd overdekt bad, een verwarmd buitenbad en een verwarmde waterspeeltuin; open van 26 maart tot 1 november 2027.",
+        "source": "homair-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "homair-camping",
+        "note": "Comfort-, Premium- en Ultimate-stacaravans voor 6 personen met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "homair-camping",
+        "note": "Alle stacaravans met 3 slaapkamers hebben airco."
       }
     },
     "reviews": [
@@ -6047,9 +6852,27 @@
         "scale": 10,
         "count": 7,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.5,
+        "scale": 10,
+        "count": 32,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1834,
+        "accommodation": "Stacaravan Comfort, 3 slaapkamers, airco",
+        "sourceUrl": "https://www.homair.com/en/campsite/la-vallee/accommodations"
+      },
+      "2027-08-23": {
+        "amountEUR": 1815,
+        "accommodation": "Stacaravan Premium, 3 slaapkamers, airco",
+        "sourceUrl": "https://www.homair.com/en/campsite/la-vallee/accommodations"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -6066,6 +6889,22 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.2936&longitude=-0.0683&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "homair-camping": {
+        "label": "Homair · La Vallée, waterpark en accommodaties",
+        "url": "https://www.homair.com/en/campsite/la-vallee/accommodations"
+      },
+      "homair-la-vallee-camping": {
+        "label": "Homair: Camping La Vallée",
+        "url": "https://www.homair.com/en/campsite/la-vallee"
+      },
+      "campingdirect-la-vallee": {
+        "label": "Camping Direct: Homair La Vallée",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/calvados/campsite-houlgate/homair-vacances-la-vallee"
+      },
+      "zoover": {
+        "label": "Zoover · Camping La Vallée",
+        "url": "https://www.zoover.nl/a/87563/la-vallee"
       }
     },
     "photos": [
@@ -6104,6 +6943,48 @@
         "caption": "Laan over het terrein met palmen",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://cdn-2.homair.com/photos/france/normandie/houlgate/la-vallee_239755.jpg",
+        "caption": "Camping La Vallée",
+        "category": "park",
+        "source": "homair-la-vallee-camping"
+      },
+      {
+        "src": "https://cdn-2.homair.com/photos/france/normandie/houlgate/la-vallee_239497.jpg",
+        "caption": "Camping La Vallée",
+        "category": "park",
+        "source": "homair-la-vallee-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00000803113.jpg?width=1200",
+        "caption": "Zwembaden met glijbanen en zicht op zee",
+        "category": "zwemmen",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00000803115.jpg?width=1200",
+        "caption": "Terras boven het zwembad",
+        "category": "zwemmen",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00001060271.jpg?width=1200",
+        "caption": "Uitzicht over Houlgate naar zee",
+        "category": "omgeving",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00001060215.jpg?width=1200",
+        "caption": "Kindersanitair",
+        "category": "park",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00001060225.jpg?width=1200",
+        "caption": "Afwasruimte",
+        "category": "park",
+        "source": "campingdirect-la-vallee"
       }
     ]
   },
@@ -6417,6 +7298,20 @@
         "value": "Ardoer",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "poolHeatingNotes": {
+        "value": "Overdekt zwemparadijs met turboglijbaan, stroomversnelling en 2 peuterbadjes; ook in december open. Buiten is er een spraypark, geen buitenzwembad.",
+        "source": "julianahoeve-zwemparadijs"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "julianahoeve-verhuur",
+        "note": "Juultje Chalets voor 6 personen met drie slaapkamers, vaatwasser en overdekt terras. Airco wordt niet genoemd."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "julianahoeve-zwemparadijs",
+        "note": "Juultjes Zwemparadijs heeft een stroomversnelling."
       }
     },
     "reviews": [
@@ -6445,6 +7340,18 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.7305&longitude=3.7552&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "julianahoeve-zwemparadijs": {
+        "label": "Julianahoeve · Juultjes Zwemparadijs",
+        "url": "https://www.julianahoeve.nl/het-park/faciliteiten/juultjes-zwemparadijs"
+      },
+      "julianahoeve-verhuur": {
+        "label": "Julianahoeve · verhuur",
+        "url": "https://www.julianahoeve.nl/verhuur"
+      },
+      "ardoer-julianahoeve": {
+        "label": "Ardoer: Julianahoeve",
+        "url": "https://julianahoeve.ardoer.com"
       }
     },
     "photos": [
@@ -6477,6 +7384,48 @@
         "caption": "Kampeerplaats met spelende kinderen",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/01-Aanbod/Safaritenten/_660x440_crop_center-center_80_none/875289/Overzichtsfoto-safaritenten-Julianahoeve-huren-Renesse-1.1796115142.webp",
+        "caption": "Safaritenten op een zanderig veldje",
+        "category": "accommodatie",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/01-Aanbod/Zeester/_660x440_crop_center-center_80_none/28850/zeester-terras-282-29-verkleind.1796289013.webp",
+        "caption": "Terras van chalet Zeester",
+        "category": "accommodatie",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/01-Aanbod/_660x440_crop_center-center_80_none/828522/Comfortplaats-XL-Julianahoeve-kamperen-Renesse-Juni-2026.1795079326.webp",
+        "caption": "Ruime kampeerplaats met luifel (Comfortplaats XL)",
+        "category": "park",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/02-Faciliteiten/Binnen-en-buiten-spelen/_660x440_crop_center-center_80_none/875757/106A8666-15.1796289012.webp",
+        "caption": "Speeltuin Het Vissersdorp",
+        "category": "park",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/02-Faciliteiten/Horeca/ZuidZuidWest/_660x440_crop_center-center_80_none/29807/overzicht-zzw.1749202469.webp",
+        "caption": "Strandpaviljoen ZuidZuidWest bij zonsondergang",
+        "category": "omgeving",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/02-Faciliteiten/Zwemmen/Juultjes%20Zwemparadijs/_660x440_crop_center-center_80_none/754171/Juultjes-zwemparadijs-binnenzwembad-faciliteiten-Renesse-22.1764927411.webp",
+        "caption": "Binnenbad met glijbanen in Juultjes Zwemparadijs",
+        "category": "zwemmen",
+        "source": "ardoer-julianahoeve"
+      },
+      {
+        "src": "https://www.ardoer.com/assets/campings/_julianahoeve/04-Omgeving/_1440x650_crop_center-center_80_none/859522/Julianahoeve-Park-Zeemeeuw-in-de-duinen.1792572187.webp",
+        "caption": "Park Zeemeeuw in de duinen, met zicht op zee",
+        "category": "park",
+        "source": "ardoer-julianahoeve"
       }
     ]
   },
@@ -6574,6 +7523,24 @@
         "value": "Ardoer",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "slides": {
+        "value": true,
+        "source": "westhove-zwembad",
+        "note": "Een glijbaantje in het zwembad en een glijbaan in het peuter- en kleuterbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Overdekt zwembad, dagelijks 10.00–20.00 uur vrij zwemmen; gesloten van eind oktober tot eind maart.",
+        "source": "westhove-openingstijden"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "westhove-zeelandia",
+        "note": "Chalet Zeelandia voor 6 personen met 3 slaapkamers en vaatwasser. Airco wordt niet genoemd."
+      },
+      "poolHours": {
+        "value": "Dagelijks 10.00–20.00 vrij zwemmen; 9.00–10.00 banenzwemmen voor volwassenen. Alleen voor parkgasten.",
+        "source": "westhove-openingstijden"
       }
     },
     "reviews": [
@@ -6582,6 +7549,13 @@
         "score": 8.4,
         "scale": 10,
         "count": 32,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.7,
+        "scale": 10,
+        "count": 13,
         "checked": "2026-12-07"
       }
     ],
@@ -6602,6 +7576,22 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5558&longitude=3.5144&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "westhove-zwembad": {
+        "label": "Westhove · zwembad",
+        "url": "https://www.westhove.nl/nl/faciliteiten/zwembad"
+      },
+      "westhove-openingstijden": {
+        "label": "Westhove · openingstijden",
+        "url": "https://www.westhove.nl/nl/openingstijden-faciliteiten"
+      },
+      "westhove-zeelandia": {
+        "label": "Westhove · chalet Zeelandia",
+        "url": "https://www.westhove.nl/nl/reserveren/chalet-zeelandia"
+      },
+      "zoover": {
+        "label": "Zoover · Ardoer Camping Westhove",
+        "url": "https://www.zoover.nl/a/103960/ardoer-camping-westhove"
       }
     },
     "photos": [
@@ -6634,6 +7624,42 @@
         "caption": "Wellnessruimte",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_AUTOx550_crop_center-center_75_none/westhove-saaie-kleuren-70-1.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-zwembad"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_AUTOx550_crop_center-center_75_none/Westhove-Zwembad-01.jpg",
+        "caption": "Westhove Zwembad 01",
+        "category": "zwemmen",
+        "source": "westhove-zwembad"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_AUTOx550_crop_center-center_75_none/RUB9180701-7911.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-zwembad"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_890xAUTO_crop_center-center_75_none/Foto-receptie.jpg",
+        "caption": "Foto receptie",
+        "category": "park",
+        "source": "westhove-openingstijden"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_890xAUTO_crop_center-center_75_none/26305919061_2f1144547a_o.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-openingstijden"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_890xAUTO_crop_center-center_75_none/Westhove-2021-51.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-openingstijden"
       }
     ]
   },
@@ -6743,6 +7769,50 @@
         "value": "Flower Campings",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "flower-camping",
+        "note": "Verwarmd buitenbad met waterglijbaan, klein bad en pierenbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd buitenbad met waterglijbaan open van 15 juni tot 15 september; verwarmd overdekt bad van 26 maart tot 7 november.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Stacaravans van 35 m² en een lodge van 40 m² met 3 slaapkamers."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "floorAreaM2": {
+        "value": 35,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "coveredTerrace": {
+        "value": false,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -6752,9 +7822,22 @@
         "scale": 10,
         "count": 279,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7,
+        "scale": 10,
+        "count": 30,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 725,
+        "accommodation": "Stacaravan 35 m² Standard (3 slaapkamers), airco niet vermeld",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-aubepines?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -6775,6 +7858,18 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/flowercamping-les-aubepines"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-baai-van-de-somme/camping-les-aubepines"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-aubepines?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Flower Camping Les Aubépines",
+        "url": "https://www.zoover.nl/a/88042/les-aubepines"
       }
     },
     "photos": [
@@ -6971,6 +8066,13 @@
         "scale": 10,
         "count": 41,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 6.7,
+        "scale": 10,
+        "count": 14,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -6986,6 +8088,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.2633&longitude=4.3468&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Le Lac d'Orient",
+        "url": "https://www.zoover.nl/a/238953/kawan-resort-le-lac-dorient"
       }
     },
     "photos": [
@@ -7089,8 +8195,9 @@
         "source": "acsi"
       },
       "outdoorPool": {
-        "value": false,
-        "source": "acsi"
+        "value": true,
+        "source": "flower-camping",
+        "note": "Flower noemt een verwarmd buitenbad met waterglijbaan; ACSI noemt geen buitenbad."
       },
       "heatedToddlerPool": {
         "value": true,
@@ -7164,6 +8271,50 @@
         "value": "Flower Campings",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "flower-camping",
+        "note": "Verwarmd buitenbad met waterglijbaan en klein bad."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd buitenbad open van 1 juli tot 31 augustus; verwarmd overdekt bad met glijbaan en pierenbad van 3 april tot 1 november.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Zes typen Premium-stacaravan met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": false,
+        "source": "flower-verhuur",
+        "note": "Flower vermeldt bij geen van de stacaravans met 3 slaapkamers airco."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "floorAreaM2": {
+        "value": 31,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
       }
     },
     "reviews": [
@@ -7173,9 +8324,22 @@
         "scale": 10,
         "count": 123,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.6,
+        "scale": 10,
+        "count": 16,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 851,
+        "accommodation": "Premium Standard-stacaravan (3 slaapkamers), zonder airco",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-la-steniole?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -7188,6 +8352,18 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1212&longitude=6.8286&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-vogezen/camping-la-steniole"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-la-steniole?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Flower Camping La Steniole",
+        "url": "https://www.zoover.nl/a/87187/flower-camping-la-steniole"
       }
     },
     "photos": [
@@ -7351,6 +8527,24 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "slides": {
+        "value": true,
+        "source": "nommerlayen-zwembaden"
+      },
+      "slideCount": {
+        "value": 2,
+        "source": "nommerlayen-zwembaden",
+        "note": "Een glijbaan voor het hele gezin en een kleinere voor de kleintjes, in het buitenspeelbad."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "nommerlayen-zwembaden",
+        "note": "Het stroomversnellingskanaal in het buitenspeelbad gaat elke 10 minuten aan."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd 50-meterbad met schuifdak, een buitenspeelbad van 35 m doorsnee, een binnenspeelbad dat een paar uur per dag extra verwarmd wordt en een waterspeelbad. Open van 3 april tot 27 september (2026). Of het buitenspeelbad verwarmd is, staat er niet.",
+        "source": "nommerlayen-zwembaden"
       }
     },
     "reviews": [
@@ -7359,6 +8553,13 @@
         "score": 8.5,
         "scale": 10,
         "count": 70,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.8,
+        "scale": 10,
+        "count": 75,
         "checked": "2026-12-07"
       }
     ],
@@ -7375,6 +8576,14 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7850&longitude=6.1651&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "nommerlayen-zwembaden": {
+        "label": "Europacamping Nommerlayen, zwembaden",
+        "url": "https://www.nommerlayen-ec.lu/nl/zwembaden.html"
+      },
+      "zoover": {
+        "label": "Zoover · Nommerlayen",
+        "url": "https://www.zoover.nl/a/100676/nommerlayen"
       }
     },
     "photos": [
@@ -7551,6 +8760,13 @@
         "scale": 10,
         "count": 264,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8,
+        "scale": 10,
+        "count": 2,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -7570,6 +8786,10 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-le-clos-de-balleroy"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Le Clos de Balleroy",
+        "url": "https://www.zoover.nl/a/236242/camping-le-clos-de-balleroy"
       }
     },
     "photos": [
@@ -7759,6 +8979,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -7767,6 +8992,13 @@
         "score": 7.8,
         "scale": 10,
         "count": 44,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 5.6,
+        "scale": 10,
+        "count": 12,
         "checked": "2026-12-07"
       }
     ],
@@ -7787,6 +9019,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.1300&longitude=2.7722&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Kompas Nieuwpoort",
+        "url": "https://www.zoover.nl/a/143451/camping-kompas-nieuwpoort"
       }
     },
     "photos": [
@@ -7965,6 +9201,16 @@
       "indoorPlayground": {
         "value": true,
         "source": "anwb-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "landal-warsberg-accommodaties",
+        "note": "Stacaravan 6MH2 (38 m², 3 slaapkamers, 2 badkamers) en vijf typen 6-persoonsbungalows met 3 slaapkamers. Airco wordt bij geen van de typen genoemd."
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -7993,6 +9239,10 @@
       "anwb-camping": {
         "label": "ANWB Camping · Landal Camping Warsberg",
         "url": "https://www.anwbcamping.nl/campings/camping-warsberg"
+      },
+      "landal-warsberg-accommodaties": {
+        "label": "Landal Warsberg, accommodaties",
+        "url": "https://www.landal.nl/parken/warsberg/accommodaties"
       }
     },
     "photos": [
@@ -8160,6 +9410,13 @@
         "scale": 10,
         "count": 21,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 213,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -8175,6 +9432,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.9589&longitude=6.4245&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Prümtal-Camping Oberweis",
+        "url": "https://www.zoover.nl/a/138713/prumtal-camping-oberweis"
       }
     },
     "photos": [
@@ -8503,6 +9764,7 @@
       },
       "landscape": {
         "value": [
+          "meer",
           "rivier"
         ],
         "source": "acsi"
@@ -8520,9 +9782,9 @@
         "source": "acsi"
       },
       "pitchCount": {
-        "value": 326,
+        "value": 298,
         "source": "acsi",
-        "note": "150 toerplaatsen, 150 vaste plaatsen en 26 huuraccommodaties op 10 ha."
+        "note": "150 toerplaatsen, 122 vaste plaatsen en 26 huuraccommodaties op 10 ha."
       },
       "distanceKm": {
         "value": 451,
@@ -8551,6 +9813,50 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "flower-camping",
+        "note": "Verwarmd buitenbad."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd buitenbad en verwarmd overdekt bad met pierenbad, allebei open van 15 mei tot 15 september.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium van 34 m² met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": false,
+        "source": "flower-verhuur",
+        "note": "Flower vermeldt bij de stacaravan met 3 slaapkamers geen airco."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "floorAreaM2": {
+        "value": 34,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
       }
     },
     "reviews": [
@@ -8558,11 +9864,24 @@
         "source": "acsi",
         "score": 8.4,
         "scale": 10,
-        "count": 370,
+        "count": 371,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.2,
+        "scale": 10,
+        "count": 120,
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 599,
+        "accommodation": "Homeflower Premium 34 m² (3 slaapkamers), zonder airco",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-l-ile-des-trois-rois?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -8575,6 +9894,18 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.2356&longitude=1.4002&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-haute-normandie/camping-l-ile-des-trois-rois"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-l-ile-des-trois-rois?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Camping L'Ile des Trois Rois",
+        "url": "https://www.zoover.nl/a/87589/camping-l-ile-des-trois-rois"
       }
     },
     "photos": [
@@ -8746,6 +10077,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -8754,6 +10090,13 @@
         "score": 8.4,
         "scale": 10,
         "count": 677,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.3,
+        "scale": 10,
+        "count": 3,
         "checked": "2026-12-07"
       }
     ],
@@ -8774,6 +10117,10 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-du-vivier-aux-carpes"
+      },
+      "zoover": {
+        "label": "Zoover · Le Vivier aux Carpes",
+        "url": "https://www.zoover.nl/a/88053/le-vivier-aux-carpes"
       }
     },
     "photos": [
@@ -8945,6 +10292,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -9164,6 +10516,20 @@
       "indoorPlayground": {
         "value": true,
         "source": "anwb-camping"
+      },
+      "poolHeatingNotes": {
+        "value": "Overdekt recreatiebad van 29 °C met een peuterbad van 31 °C en een glijbaan van 70 m, in 2026 open van 27 maart tot 22 november. Buiten een infinity pool van 20 × 10 m met een peutergedeelte, in 2026 open tot 6 september; of die verwarmd is, staat er niet. Spraypark van mei tot en met september.",
+        "source": "de-vogel-zwemmen"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "de-vogel-huur",
+        "note": "Stacaravan aan het water, bungalette, chalet, bungalow en bungalowchalet voor 6 personen met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "de-vogel-huur",
+        "note": "Chalet (6) en bungalowchalet (6) hebben airco; de bungalette krijgt airco vanaf 2026."
       }
     },
     "reviews": [
@@ -9172,6 +10538,13 @@
         "score": 8.7,
         "scale": 10,
         "count": 27,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8,
+        "scale": 10,
+        "count": 24,
         "checked": "2026-12-07"
       }
     ],
@@ -9192,6 +10565,18 @@
       "anwb-camping": {
         "label": "ANWB Camping · Recreatiecentrum De Vogel",
         "url": "https://www.anwbcamping.nl/campings/recreatiecentrum-de-vogel"
+      },
+      "de-vogel-zwemmen": {
+        "label": "Recreatiecentrum De Vogel, zwemmen",
+        "url": "https://www.de-vogel.nl/faciliteiten/zwemmen"
+      },
+      "de-vogel-huur": {
+        "label": "Recreatiecentrum De Vogel, huuraccommodaties",
+        "url": "https://www.de-vogel.nl/nl/huur-een-accommodatie"
+      },
+      "zoover": {
+        "label": "Zoover · Camping De Vogel",
+        "url": "https://www.zoover.nl/a/103975/de-vogel"
       }
     },
     "photos": [
@@ -9362,6 +10747,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "toddlerSlide": {
+        "value": true,
+        "source": "capfun-verte-vallee",
+        "note": "Olifantglijbaantje in het overdekte bad (foto « toboggan éléphant »)."
       }
     },
     "reviews": [
@@ -9386,6 +10776,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.0625&longitude=6.9647&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "capfun-verte-vallee": {
+        "label": "Capfun: ClicoChic L'Écrin de Longemer",
+        "url": "https://www.capfun.com/camping-france-lorraine-verte_vallee-FR.html"
       }
     },
     "photos": [
@@ -9442,6 +10836,30 @@
         "caption": "Wandelpad langs het meer",
         "category": "omgeving",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/03.webp",
+        "caption": "Zwembad met open schuifoverkapping",
+        "category": "zwemmen",
+        "source": "capfun-verte-vallee"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/14.webp",
+        "caption": "Zwemmen onder de overkapping, met uitzicht op het bos",
+        "category": "zwemmen",
+        "source": "capfun-verte-vallee"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/18.webp",
+        "caption": "Beekje bij een accommodatie aan de bosrand",
+        "category": "park",
+        "source": "capfun-verte-vallee"
+      },
+      {
+        "src": "https://www.capfun.com/photo/VERTE_VALLEE/Web/grandes1280/17.webp",
+        "caption": "Uitzicht op het Lac de Longemer",
+        "category": "omgeving",
+        "source": "capfun-verte-vallee"
       }
     ]
   },
@@ -9731,14 +11149,26 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
       {
         "source": "acsi",
-        "score": 8.5,
+        "score": 8.6,
         "scale": 10,
-        "count": 172,
+        "count": 175,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 9.2,
+        "scale": 10,
+        "count": 15,
         "checked": "2026-12-07"
       }
     ],
@@ -9755,6 +11185,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.2417&longitude=6.0931&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Hohenbusch",
+        "url": "https://www.zoover.nl/a/143096/hohenbusch"
       }
     },
     "photos": [
@@ -9967,6 +11401,10 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-la-gallouette"
+      },
+      "gallouette-site": {
+        "label": "Camping La Gallouette (eigen site)",
+        "url": "https://www.camping-lagallouette.fr/"
       }
     },
     "photos": [
@@ -10023,6 +11461,42 @@
         "caption": "Glijbaan en springkussen in de speeltuin",
         "category": "park",
         "source": "anwb-camping"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/10/camping-avec-animations-pour-enfants-normandie.jpg",
+        "caption": "Spelletjes van de kinderanimatie",
+        "category": "park",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/10/camping-location-chalet-terrasse-normandie.jpg",
+        "caption": "Chalet met overdekt terras",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2023/11/location-camping-vue-mer-manche-normandie.jpg",
+        "caption": "Houten lodge met terras",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2024/04/Mobil-home-Optimal-avec-terrasse-scaled.jpg",
+        "caption": "Stacaravan Optimal met terras",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/09/location-emplacement-camping-cotentin.jpg",
+        "caption": "Ingerichte tentlodge",
+        "category": "accommodatie",
+        "source": "gallouette-site"
+      },
+      {
+        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2024/04/Emplacements-camping-terrain-de-camping-Manche-scaled.jpg",
+        "caption": "Kampeerplaatsen met camper en tent",
+        "category": "park",
+        "source": "gallouette-site"
       }
     ]
   },
@@ -10307,6 +11781,13 @@
         "scale": 10,
         "count": 49,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.2,
+        "scale": 10,
+        "count": 29,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -10322,6 +11803,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7999&longitude=6.1979&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Auf Kengert",
+        "url": "https://www.zoover.nl/a/100672/auf-kengert"
       }
     },
     "photos": [
@@ -10478,6 +11963,16 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect-bords-de-l-aure",
+        "note": "Stacaravan van ongeveer 34 m² voor 6 tot 8 personen met drie aparte slaapkamers. De camping heeft maar ongeveer 10 huuraccommodaties."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "campingdirect-bords-de-l-aure",
+        "note": "« Accès wifi gratuit » volgens Camping Direct."
       }
     },
     "reviews": [
@@ -10506,6 +12001,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.2841&longitude=-0.6977&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "campingdirect-bords-de-l-aure": {
+        "label": "Campingdirect, Camping municipal des Bords de l'Aure",
+        "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/calvados/camping-bayeux/camping-municipal-des-bords-de-l-aure"
       }
     },
     "photos": [
@@ -10550,6 +12049,30 @@
         "caption": "Nieuw sanitairgebouw",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000741448.jpg?h=480&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°1",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000831181.jpg?h=250&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°2",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000831168.jpg?h=250&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°3",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000831171.jpg?w=650&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°4",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
       }
     ]
   },
@@ -10674,6 +12197,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.3980&longitude=0.2086&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "briquerie-site": {
+        "label": "Camping La Briquerie (eigen site)",
+        "url": "https://www.campinglabriquerie.com/"
       }
     },
     "photos": [
@@ -10730,6 +12257,42 @@
         "caption": "Oude haven van Honfleur",
         "category": "omgeving",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/themes/krea3-briquerie/assets/images/briquerie1.jpg",
+        "caption": "Waterspeelplek met regenboogbogen en fonteinen",
+        "category": "zwemmen",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/themes/krea3-briquerie/assets/images/briquerie3.jpg",
+        "caption": "Houten chalet met terras",
+        "category": "accommodatie",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/uploads/2020/01/diapo2-1.jpg",
+        "caption": "Stacaravan tussen de bloemen",
+        "category": "accommodatie",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/themes/krea3-briquerie/assets/images/briquerie4.jpg",
+        "caption": "Ingang van de camping met hortensia’s",
+        "category": "park",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/uploads/2020/01/diapo5-1.jpg",
+        "caption": "Kinderanimatie met mascottes",
+        "category": "park",
+        "source": "briquerie-site"
+      },
+      {
+        "src": "https://www.campinglabriquerie.com/wp-content/uploads/2020/01/diapo1-3.jpg",
+        "caption": "Uitzicht over Honfleur en de Seinemonding",
+        "category": "omgeving",
+        "source": "briquerie-site"
       }
     ]
   },
@@ -10831,6 +12394,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -10839,6 +12407,13 @@
         "score": 8,
         "scale": 10,
         "count": 585,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 5.2,
+        "scale": 10,
+        "count": 13,
         "checked": "2026-12-07"
       }
     ],
@@ -10859,6 +12434,14 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.4009&longitude=0.3066&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "catiniere-site": {
+        "label": "Domaine de la Catinière (eigen site)",
+        "url": "https://www.camping-honfleur.com/"
+      },
+      "zoover": {
+        "label": "Zoover · Domaine La Catiniere",
+        "url": "https://www.zoover.nl/a/236546/domaine-la-catiniere"
       }
     },
     "photos": [
@@ -10891,6 +12474,42 @@
         "caption": "Honfleur weerspiegeld in de haven",
         "category": "omgeving",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-honfleur-avec-espace-aquatique.webp",
+        "caption": "Buitenbad met parasols en ligbedden",
+        "category": "zwemmen",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-hebergement-a-louer-calvados.webp",
+        "caption": "Stacaravan met houten terras",
+        "category": "accommodatie",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/11/location-camping-la-catiniere.jpg",
+        "caption": "Chalet met overdekt terras",
+        "category": "accommodatie",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-location-mobil-homes-calvados.webp",
+        "caption": "Stacaravans langs een groene laan",
+        "category": "accommodatie",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-location-emplacement-calvados.webp",
+        "caption": "Kampeerplaats met tent",
+        "category": "park",
+        "source": "catiniere-site"
+      },
+      {
+        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-honfleur.webp",
+        "caption": "Kind speelt in het beekje",
+        "category": "park",
+        "source": "catiniere-site"
       }
     ]
   },
@@ -11001,6 +12620,50 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "heatedOutdoorPools": {
+        "value": true,
+        "source": "rcn-schotsman",
+        "note": "RCN noemt een verwarmd openlucht- en binnenzwembad."
+      },
+      "poolHeatingNotes": {
+        "value": "Het openluchtbad gaat pas open vanaf een buitentemperatuur van 20 graden; het binnenbad heeft plaats voor maximaal 75 personen.",
+        "source": "rcn-schotsman-faciliteiten"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger (6 personen, 70 m²) en Chalet de Golfbreker hebben 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "De chalets met 3 slaapkamers hebben airconditioning."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "secondToilet": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
       }
     },
     "reviews": [
@@ -11010,9 +12673,22 @@
         "scale": 10,
         "count": 15,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7.3,
+        "scale": 10,
+        "count": 155,
+        "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-23": {
+        "amountEUR": 2394,
+        "accommodation": "Chalet de Roerganger, 3 slaapkamers, airco (incl. aanbiedingskorting van € 180)",
+        "sourceUrl": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman/verhuur/chalet-de-roerganger"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -11029,6 +12705,22 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5684&longitude=3.6632&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "rcn-schotsman": {
+        "label": "RCN de Schotsman, parkpagina",
+        "url": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman"
+      },
+      "rcn-schotsman-faciliteiten": {
+        "label": "RCN de Schotsman, faciliteiten",
+        "url": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman/faciliteiten"
+      },
+      "rcn-schotsman-roerganger": {
+        "label": "RCN de Schotsman, Chalet de Roerganger",
+        "url": "https://www.rcn.nl/nl/vakantieparken/nederland/zeeland/rcn-de-schotsman/verhuur/chalet-de-roerganger"
+      },
+      "zoover": {
+        "label": "Zoover · RCN De Schotsman",
+        "url": "https://www.zoover.nl/a/103984/rcn-de-schotsman"
       }
     },
     "photos": [
@@ -11206,6 +12898,13 @@
         "scale": 10,
         "count": 649,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 6.6,
+        "scale": 10,
+        "count": 23,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -11221,6 +12920,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1682&longitude=6.8900&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Sites et Paysages Au Clos de la Chaume",
+        "url": "https://www.zoover.nl/a/87178/le-clos-de-la-chaume"
       }
     },
     "photos": [
@@ -11401,6 +13104,35 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "poolHeatingNotes": {
+        "value": "Alleen een binnenbad met waterglijbaan en klein bad. Flower noemt het open van 1 januari tot 31 december.",
+        "source": "flower-camping"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Chalet Comfort+ van 35 m² met 3 kamers."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
+      },
+      "floorAreaM2": {
+        "value": 35,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
       }
     },
     "reviews": [
@@ -11408,11 +13140,24 @@
         "source": "acsi",
         "score": 8.2,
         "scale": 10,
-        "count": 277,
+        "count": 275,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 6.3,
+        "scale": 10,
+        "count": 3,
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 788,
+        "accommodation": "Chalet Comfort+ 35 m² (3 kamers), airco niet vermeld",
+        "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-bouleaux?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -11425,6 +13170,18 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.8801&longitude=7.0102&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "flower-camping": {
+        "label": "Flower Campings · camping en zwembaden",
+        "url": "https://nl.flowercampings.com/campings-elzas/camping-les-bouleaux"
+      },
+      "flower-verhuur": {
+        "label": "Flower Campings · huuraccommodaties 21–28 aug 2027",
+        "url": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-bouleaux?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
+      },
+      "zoover": {
+        "label": "Zoover · Camping Flower les Bouleaux",
+        "url": "https://www.zoover.nl/a/82971/camping-flower-les-bouleaux"
       }
     },
     "photos": [
@@ -11593,6 +13350,13 @@
         "scale": 10,
         "count": 805,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 4.1,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -11608,6 +13372,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.4350&longitude=0.8289&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping de La Forêt",
+        "url": "https://www.zoover.nl/a/131512/camping-de-la-foret"
       }
     },
     "photos": [
@@ -11762,6 +13530,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -11770,6 +13543,13 @@
         "score": 8.1,
         "scale": 10,
         "count": 578,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7,
+        "scale": 10,
+        "count": 1,
         "checked": "2026-12-07"
       }
     ],
@@ -11786,6 +13566,14 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7311&longitude=7.3552&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "pincamp-portes-d-alsace": {
+        "label": "PiNCAMP: Les Portes de l’Alsace",
+        "url": "https://www.pincamp.de/campingplaetze/camping-les-portes-de-lalsace"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Les Portes d'Alsace Saverne",
+        "url": "https://www.zoover.nl/a/82974/camping-les-portes-d-alsace-saverne"
       }
     },
     "photos": [
@@ -11818,6 +13606,36 @@
         "caption": "Kampeerplaatsen met caravans",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Les-Portes-de-l-Alsace----Mobilheim-auf-dem-Campingplatz.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Kleurige stacaravans aan een grasveld",
+        "category": "accommodatie",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Seasonova-Les-Portes-de-l-Alsace--Camping-Les-Portes-de-l-Alsace---Miet-Zelte-mit-kleiner-ueberdachter-Sitzecke-64ee94ed-e67d-45cb-9a0c-0ace34e53b56.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Huurtenten met een overdekt zitje",
+        "category": "accommodatie",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Les-Portes-de-lAlsace-Biwakzelt-auf-dem-Campingplatz.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Bloemperk en picknickhuisjes",
+        "category": "park",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Les-Portes-de-lAlsace-Wohnmobilstellplaetze-und-Wohnwagenstellplaetze-zwischen-Baeumen.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Camper op een grasplaats",
+        "category": "park",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Seasonova-Les-Portes-de-l-Alsace--Camping-Les-Portes-de-l-Alsace---Standplatz-zwischen-Baeumen-auf-gruener-Wiese-ee2625cb-021c-4a17-92fc-3375d294b4bc.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Kampeerplaats tussen de bomen",
+        "category": "park",
+        "source": "pincamp-portes-d-alsace"
       }
     ]
   },
@@ -11924,6 +13742,13 @@
         "scale": 10,
         "count": 669,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 7,
+        "scale": 10,
+        "count": 1,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -11947,6 +13772,14 @@
       "anwb-camping": {
         "label": "ANWB Camping · Camping Seasonova Le Point du Jour",
         "url": "https://www.anwbcamping.nl/campings/camping-le-point-du-jour"
+      },
+      "pincamp-point-du-jour": {
+        "label": "PiNCAMP: Le Point du Jour",
+        "url": "https://www.pincamp.de/campingplaetze/camping-le-point-du-jour"
+      },
+      "zoover": {
+        "label": "Zoover · Le Point du Jour",
+        "url": "https://www.zoover.nl/a/234444/le-point-du-jour"
       }
     },
     "photos": [
@@ -11997,6 +13830,18 @@
         "caption": "Chalet met houten veranda",
         "category": "accommodatie",
         "source": "anwb-camping"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-le-point-du-jour/images/Camping-Le-Point-du-Jour----Kind-im-Kinderbecken-vom-Indoor-Pool-auf-dem-Campingplatz.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Kind in het peuterbad onder de glazen overkapping",
+        "category": "zwemmen",
+        "source": "pincamp-point-du-jour"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-le-point-du-jour/images/Camping-Le-Point-du-Jour-----Wohnwagen--und-Zeltstellplatz-vom-Campingplatz-am-Strand-am--rmelkanal.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Caravans en tenten met uitzicht op zee",
+        "category": "park",
+        "source": "pincamp-point-du-jour"
       }
     ]
   },
@@ -12075,6 +13920,13 @@
         "scale": 10,
         "count": 732,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8,
+        "scale": 10,
+        "count": 3,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {},
@@ -12090,6 +13942,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.7797&longitude=1.9477&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Pommiers Des 3 Pays",
+        "url": "https://www.zoover.nl/a/159024/camping-pommiers-des-3-pays"
       }
     },
     "photos": [
@@ -12274,6 +14130,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -12282,6 +14143,13 @@
         "score": 8.2,
         "scale": 10,
         "count": 435,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8.8,
+        "scale": 10,
+        "count": 17,
         "checked": "2026-12-07"
       }
     ],
@@ -12298,6 +14166,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.1572&longitude=-0.7602&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping L' Escapade",
+        "url": "https://www.zoover.nl/a/237581/camping-l-escapade"
       }
     },
     "photos": [
@@ -12380,5 +14252,230 @@
         "source": "acsi"
       }
     ]
+  },
+  {
+    "id": "domaine-de-longemer",
+    "name": "Camping Domaine de Longemer",
+    "country": "Frankrijk",
+    "region": "Vogezen · Xonrupt-Longemer",
+    "location": {
+      "lat": 48.07822,
+      "lon": 6.94253
+    },
+    "notes": "",
+    "facts": {
+      "distanceKm": {
+        "value": 549,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 385,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 206,
+        "source": "acsi",
+        "note": "172 toerplaatsen, 16 vaste plaatsen en 18 huuraccommodaties op 4 ha."
+      },
+      "poolHeatingNotes": {
+        "value": "Verwarmd overdekt bad (14,5 × 5,5 m) met peuterbad, het hele jaar open van 10 tot 18 uur. Geen buitenbad; zwemmen kan onbewaakt in het Lac de Longemer.",
+        "source": "longemer-baignade"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "longemer-villa",
+        "note": "Villa Classique en Villa à étage voor 6/8 personen: 3 slaapkamers (2-persoonsbed, twee losse bedden, stapelbed)."
+      },
+      "poolHours": {
+        "value": "Het hele jaar dagelijks 10.00–18.00.",
+        "source": "longemer-baignade"
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.3,
+        "scale": 10,
+        "count": 2173,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/lotharingen/vosges/xonrupt-longemer/camping-domaine-de-longemer-109294/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.07822%2C6.94253"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.0782&longitude=6.9425&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "longemer-baignade": {
+        "label": "Domaine de Longemer · zwembad en meer",
+        "url": "https://www.domaine-longemer.com/fr/baignade"
+      },
+      "longemer-villa": {
+        "label": "Domaine de Longemer · Villa Classique 6/8 pers",
+        "url": "https://www.domaine-longemer.com/fr/villa-classique-6-8-pers,location"
+      },
+      "longemer-fotos": {
+        "label": "Domaine de Longemer · eigen site en fototheek",
+        "url": "https://www.domaine-longemer.com/fr/phototheque"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/994-editeur_page_bloc_element-piscinehdd2-1600x560.jpg",
+        "caption": "Overdekt zwembad met grote ramen en een houten dak",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/690-galerie-piscine-630x630.jpg",
+        "caption": "Het binnenbad met uitzicht naar buiten",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/631-galerie-aquagym-630x630.jpg",
+        "caption": "Aquagym in het overdekte bad",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/650-galerie-longemer-2019-0022-630x630.jpg",
+        "caption": "Grasoever met zwemplek aan het Lac de Longemer",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/653-galerie-longemer-2019-0029-630x630.jpg",
+        "caption": "Opblaasboten op de oever van het meer",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/648-galerie-longemer-2019-0024-630x630.jpg",
+        "caption": "Kajakken op het Lac de Longemer",
+        "category": "zwemmen",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/1056-hebergement-villa-etage-1600x560.jpg",
+        "caption": "Villa met houten gevel en terras",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/709-galerie-img-4399-630x630.jpg",
+        "caption": "Terras van een villa met tuinset en parasol",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/891-galerie-277319053-1006046639999873-4537755792121117990-n-630x630.jpg",
+        "caption": "Woonkamer met open keuken in een villa",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/871-galerie-277331618-496985075212024-5315394477361333050-n-630x630.jpg",
+        "caption": "Slaapkamer met twee bedden",
+        "category": "accommodatie",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/355-editeur_page_bloc_element-lac-longemer-1600x560.jpg",
+        "caption": "Luchtfoto van de camping aan het meer",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/641-galerie-cc1biq-630x630.jpg",
+        "caption": "Kampeerplaatsen op het gras met bos op de achtergrond",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/706-galerie-bbq-retouche-2-630x630.jpg",
+        "caption": "Overdekte barbecueplek met picknicktafels",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/704-galerie-img-0378-630x630.jpg",
+        "caption": "Spelruimte met tafelvoetbal en pooltafel",
+        "category": "park",
+        "source": "longemer-fotos"
+      },
+      {
+        "src": "https://www.domaine-longemer.com/ressources/medias/633-galerie-randonnee1-630x630.jpg",
+        "caption": "Kinderen bij een waterval tijdens een wandeling",
+        "category": "omgeving",
+        "source": "longemer-fotos"
+      }
+    ],
+    "bookingUrl": "https://www.domaine-longemer.com/fr/dispo-tarifs"
   }
 ]

@@ -67,7 +67,7 @@ Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken d
 - `id`, `name`, `country`, `region`, `notes` en `bookingUrl`.
 - `location`: `lat` en `lon` van de camping.
 - `facts`: per kenmerk een object met `value`, optioneel `source` (een sleutel uit `sources`) en optioneel `note`. Een onbekend gegeven laat je weg; het verschijnt dan als **Onbekend**.
-- `reviews`: per reviewbron `score`, `scale`, `count`, `checked` (datum) en `source`. De app rekent de scores om naar een 10-puntsschaal en weegt ze naar het aantal reviews.
+- `reviews`: per reviewbron `score`, `scale`, `count`, `checked` (datum) en `source`. De app rekent de scores om naar een 10-puntsschaal en weegt ze naar het aantal reviews. Er zijn nu twee bronnen: `acsi` (via het importscript) en `zoover`. De Zoover-score staat op de pagina van de camping op zoover.nl ("Score uit N reviews"). Een Zoover-pagina telt alleen mee als naam en plaats overeenkomen met de camping. Bij twijfel, zoals twee pagina's voor dezelfde camping met verschillende scores, blijft Zoover weg.
 - `priceQuotes`: zie hieronder.
 - `sources`: bronnen per sleutel, elk met `label` en een https-`url`.
 - `photos`: per foto `src`, `caption`, `category` (`zwemmen`, `accommodatie`, `park` of `omgeving`) en `source`.
@@ -81,7 +81,7 @@ node scripts/check-catalogue.mjs --verbose   # toont ook de gegevens zonder eige
 
 `scripts/migrate-v1.mjs` heeft de catalogus eenmalig omgezet van het oude platte schema. Op een omgezet bestand verandert het script niets.
 
-De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
+De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 en 7 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De foto’s staan in een strook die je op mobiel opzij veegt en op een computer met de pijltjes of de knoppen ‹ › doorloopt. De app laadt ze via de openbare links van de aanbieders. Op de detailpagina staat bij elke foto de fotobron.
 
