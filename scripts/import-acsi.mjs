@@ -123,7 +123,8 @@ export function mapAmenities(amenities) {
   else if (toddler && /^(ja|nee)$/i.test(toddler[1].properties.Verwarmd ?? "")) {
     facts.heatedToddlerPool = /^ja$/i.test(toddler[1].properties.Verwarmd);
   }
-  if (has(amenities, /^Waterspeeltuin/)) facts.toddlerWaterPark = true;
+  // Een apart peuterbad telt als peuterwaterpark (zie de uitleg in facets.mjs).
+  if (has(amenities, /^Waterspeeltuin/) || toddler?.[1].present) facts.toddlerWaterPark = true;
   if (has(amenities, /glijbaan/i)) facts.slides = true;
   if (has(amenities, /golfslagbad/i)) facts.wavePool = true;
   if (has(amenities, /lazy river/i)) facts.lazyRiver = true;

@@ -1765,6 +1765,10 @@
         ],
         "source": "capfun-camping-l-hirondelle",
         "note": "Capfun: verscholen in een groen natuurpark met bosrijke landschappen."
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "anwb-camping"
       }
     },
     "reviews": [],
@@ -1795,6 +1799,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.5822&longitude=5.1243&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping · Capfun L’Hirondelle",
+        "url": "https://www.anwbcamping.nl/campings/camping-l-hirondelle-oteppe"
       }
     },
     "photos": [
@@ -7530,6 +7538,10 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -7743,6 +7755,10 @@
         "value": "Kompas Camping",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -7945,6 +7961,10 @@
         "value": "Landal GreenParks",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "anwb-camping"
       }
     },
     "reviews": [
@@ -7969,6 +7989,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.6205&longitude=6.5426&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping · Landal Camping Warsberg",
+        "url": "https://www.anwbcamping.nl/campings/camping-warsberg"
       }
     },
     "photos": [
@@ -8123,6 +8147,10 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -8319,6 +8347,10 @@
         "value": 20.1,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -8515,6 +8547,10 @@
         "value": "Flower Campings",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -8706,6 +8742,10 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -8901,6 +8941,10 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -9108,6 +9152,18 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "anwb-camping"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "anwb-camping"
       }
     },
     "reviews": [
@@ -9132,6 +9188,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3420&longitude=3.9902&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping · Recreatiecentrum De Vogel",
+        "url": "https://www.anwbcamping.nl/campings/recreatiecentrum-de-vogel"
       }
     },
     "photos": [
@@ -9298,6 +9358,10 @@
         "value": "ClicoChic",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -9474,6 +9538,10 @@
         "value": 20.2,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -9659,6 +9727,10 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -9859,6 +9931,10 @@
         "value": 19.9,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -10023,6 +10099,10 @@
         "value": 10,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -10214,6 +10294,10 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -10390,6 +10474,10 @@
         "value": 20.2,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -10554,6 +10642,10 @@
         "value": 21.1,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -10735,6 +10827,10 @@
         "value": "Sites & Paysages",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -10901,6 +10997,10 @@
         "value": "RCN",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -11297,6 +11397,10 @@
         "value": "Flower Campings",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -11476,6 +11580,10 @@
         "value": 12,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -11650,6 +11758,10 @@
         "value": "Seasonova",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -11799,6 +11911,10 @@
         "value": "Seasonova",
         "source": "acsi",
         "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -11946,6 +12062,10 @@
         "value": 13,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
@@ -12150,6 +12270,10 @@
         "value": 11,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
       }
     },
     "reviews": [
