@@ -392,21 +392,80 @@ fieldset legend {
   margin-top: 16px;
 }
 
-.photo-thumbnails {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin-bottom: 4px;
+.photo-strip-wrapper {
+  position: relative;
 }
 
-.photo-thumbnails button {
-  display: block;
+/* Vegen op mobiel: elke foto klikt vast op de linkerrand en de volgende
+   steekt een stukje uit, zodat zichtbaar is dat er meer komt. */
+.photo-strip {
+  display: grid;
+  grid-auto-columns: min(85%, 360px);
+  grid-auto-flow: column;
+  gap: 8px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin: 0;
+  padding: 0 0 6px;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.photo-strip:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.photo-strip li {
   min-width: 0;
-  padding: 0;
-  border: 0;
+  scroll-snap-align: start;
+}
+
+.photo-strip figure {
+  margin: 0;
+}
+
+.photo-strip .photo-tile {
+  aspect-ratio: 4 / 3;
+}
+
+.photo-strip figcaption {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.photo-source {
+  color: var(--green);
+}
+
+.photo-strip-controls {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+  margin-top: 2px;
+}
+
+.photo-strip-button {
+  min-width: 36px;
+  min-height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
   border-radius: 8px;
-  background: transparent;
-  cursor: zoom-in;
+  background: var(--green-pale);
+  color: var(--ink);
+  font-size: 1.125rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Op een touchscreen veeg je; de knoppen zijn voor muis en toetsenbord. */
+@media (pointer: coarse) {
+  .photo-strip-controls {
+    display: none;
+  }
 }
 
 .photo-tile {
@@ -439,71 +498,6 @@ fieldset legend {
   color: var(--muted);
   font-size: 0.8rem;
   text-align: center;
-}
-
-.photo-viewer {
-  width: min(580px, calc(100% - 24px));
-  max-height: calc(100% - 24px);
-  padding: clamp(12px, 3vw, 20px);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--paper);
-  color: var(--ink);
-}
-
-.photo-viewer::backdrop {
-  background: rgb(20 30 25 / 75%);
-}
-
-.photo-viewer-header,
-.photo-viewer-controls {
-  display: flex;
-  gap: 8px;
-  align-items: flex-start;
-  justify-content: space-between;
-}
-
-.photo-viewer-header h2 {
-  margin: 0 0 12px;
-  font-size: 1.125rem;
-  font-weight: 600;
-  overflow-wrap: anywhere;
-}
-
-.photo-viewer-image {
-  width: min(100%, 76vh);
-  margin-inline: auto;
-}
-
-.photo-viewer-image .photo-tile:not(.photo-mosaic) {
-  aspect-ratio: 4 / 3;
-}
-
-.photo-viewer-image .photo-tile:not(.photo-mosaic) img {
-  object-fit: contain;
-}
-
-.photo-viewer-caption {
-  margin: 8px 0 4px;
-  color: var(--muted);
-}
-
-.photo-viewer-source {
-  color: var(--green);
-  font-size: 0.85rem;
-}
-
-.photo-viewer-controls {
-  margin-top: 12px;
-}
-
-.photo-viewer button {
-  padding: 8px 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--green-pale);
-  color: var(--ink);
-  cursor: pointer;
 }
 
 .more-details {
@@ -1121,59 +1115,50 @@ input[type="search"] {
 
 /* Dialogen */
 
-.wide-dialog {
-  width: min(1040px, calc(100% - 24px));
-  max-height: calc(100% - 24px);
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--paper);
-  color: var(--ink);
+.sub-page {
+  padding-bottom: 32px;
 }
 
-.wide-dialog[open] {
-  display: flex;
-  flex-direction: column;
+.page-back {
+  margin: 4px 0 12px;
+  font-weight: 600;
 }
 
-.wide-dialog::backdrop {
-  background: rgb(20 30 25 / 60%);
-}
-
-.dialog-header {
+.page-header {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 20px;
+  padding-bottom: 12px;
   border-bottom: 1px solid var(--line);
 }
 
-.dialog-header h2 {
+.page-header h2 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
 }
 
-.dialog-header p {
+.page-header h2:focus {
+  outline: none;
+}
+
+.page-header p {
   margin: 0;
 }
 
-.dialog-header .detail-actions {
+.page-header .detail-actions {
   display: flex;
   gap: 12px;
   align-items: center;
-  margin-left: auto;
 }
 
-.dialog-body {
-  overflow: auto;
-  padding: 16px 20px 24px;
+.detail-body {
+  padding-top: 8px;
 }
 
-.wide-dialog .table-scroll {
-  border: 0;
-  border-radius: 0;
+.compare-scroll {
+  margin-top: 16px;
 }
 
 .detail-notes {
@@ -1195,23 +1180,6 @@ input[type="search"] {
   color: var(--muted);
   font-size: 0.8125rem;
   font-weight: 600;
-}
-
-.detail-photos {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 8px;
-}
-
-.detail-photo {
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: zoom-in;
-}
-
-.detail-photo .photo-tile {
-  aspect-ratio: 4 / 3;
 }
 
 .detail-score {
@@ -1386,11 +1354,6 @@ body.has-compare-bar {
   .camping-actions {
     width: 100%;
     margin-left: 0;
-  }
-
-  .dialog-header,
-  .dialog-body {
-    padding-inline: 14px;
   }
 
   .compare-bar-inner .compare-names {

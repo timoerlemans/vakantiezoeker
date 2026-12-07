@@ -23,10 +23,12 @@ import { element } from "./ui/dom.mjs";
 import { createFilterPanel, renderChips } from "./ui/filters.mjs";
 import { plural } from "./ui/format.mjs";
 import { createResultsMap } from "./ui/map.mjs";
-import { createCampingCard, initializePhotoViewer } from "./ui/results.mjs";
+import { createCampingCard } from "./ui/results.mjs";
 import { createResultsTable } from "./ui/table.mjs";
 
 const DETAIL_HASH = /^#camping\/(.+)$/;
+const COMPARE_HASH = "#vergelijken";
+const isPageHash = (hash) => DETAIL_HASH.test(hash) || hash === COMPARE_HASH;
 
 function fillSelect(select, options) {
   select.replaceChildren(...options.map(({ value, label }) => new Option(label, value)));
@@ -87,7 +89,7 @@ function createFilterDrawer() {
   closeButton.addEventListener("click", () => setOpen(false));
   closeX.addEventListener("click", () => setOpen(false));
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && isOpen() && !document.querySelector("dialog[open]")) setOpen(false);
+    if (event.key === "Escape" && isOpen()) setOpen(false);
   });
   // Een klik op de verduisterde achtergrond sluit het paneel.
   document.addEventListener("click", (event) => {
@@ -120,10 +122,9 @@ async function initialize() {
   const savedCount = $("#saved-count");
   const resultCount = $("#result-count");
   const status = $("#page-status");
-  const openPhotos = initializePhotoViewer($("#photo-viewer"));
-  const detailDialog = $("#camping-detail");
-  const detail = createDetailView(detailDialog, { openPhotos });
-  const compareView = createCompareView({ bar: $("#compare-bar"), dialog: $("#compare-dialog") });
+  const searchView = $("#search-view");
+  const detail = createDetailView($("#camping-detail"));
+  const compareView = createCompareView({ bar: $("#compare-bar"), page: $("#compare-page") });
   const personal = createPersonalStore();
 
   let campings;
@@ -153,12 +154,13 @@ async function initialize() {
 
   // Elke wijziging werkt op een kopie van de status. Typen vervangt de
   // huidige geschiedenisstap; een klik maakt een nieuwe, zodat de terugknop
-  // de vorige zoekopdracht teruggeeft. Met een open detailweergave vervangt
-  // elke wijziging de stap, zodat 'terug' de detailweergave sluit.
+  // de vorige zoekopdracht teruggeeft. Op een detail- of vergelijkpagina
+  // vervangt elke wijziging de stap, zodat 'terug' de pagina sluit.
   // Typen (replace) tekent pas na een korte pauze opnieuw, zodat de
   // teltallen en resultaten niet bij elke toetsaanslag opnieuw worden berekend
   // en de schermlezer niet elke tussenstand voorleest.
   let pendingRender = null;
+  let activePage = null;
   const scheduleRender = (delay) => {
     clearTimeout(pendingRender);
     pendingRender = delay ? setTimeout(render, delay) : null;
@@ -171,7 +173,7 @@ async function initialize() {
     if (query === encodeState(state) && draft.q === state.q) return;
     state = draft;
     const url = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
-    window.history[replace || detail.campingId ? "replaceState" : "pushState"](null, "", url);
+    window.history[replace || activePage ? "replaceState" : "pushState"](null, "", url);
     scheduleRender(replace ? TYPING_DELAY_MS : 0);
   };
 
@@ -224,7 +226,6 @@ async function initialize() {
       list.hidden = state.view === "tabel";
     } else if (state.view === "kaartjes") {
       list.append(...results.map((camping) => createCampingCard(camping, {
-        openPhotos,
         arrivalDate: state.arrival,
         match: matches?.get(camping.id) ?? null,
         highlighted,
@@ -237,6 +238,7 @@ async function initialize() {
 
     compareView.update(currentContext.compareIds.map((id) => byId.get(id)), currentContext);
     if (detail.campingId) detail.refresh(byId.get(detail.campingId), currentContext);
+    if (activePage === "compare" && currentContext.compareIds.length < 2) closePage();
 
     const priced = results.filter((camping) => camping.priceQuotes?.[state.arrival]).length;
     const reviewed = results.filter((camping) => factValue(camping, "reviewScore") !== null).length;
@@ -244,26 +246,51 @@ async function initialize() {
     drawer.update(results.length, activeFilters(state).length);
   }
 
-  // Detailweergave via #camping/<id>. Komt de gebruiker er via een link op de
-  // pagina, dan gaat sluiten terug in de geschiedenis; bij een gedeelde link
-  // verdwijnt alleen het hekje.
+  // Detail- en vergelijkpagina via het hekje (#camping/<id>, #vergelijken).
+  // Ze vervangen de zoekresultaten in de pagina zelf, zonder modal: op mobiel
+  // scrol je gewoon door en gaat de terugknop van de browser of telefoon
+  // terug naar de resultaten, op dezelfde scrollpositie. Kwam de gebruiker
+  // via een link op de pagina, dan gaat 'Terug' terug in de geschiedenis; bij
+  // een gedeelde link verdwijnt alleen het hekje.
   let openedInPage = false;
-  function syncDetail() {
+  let resultsScroll = 0;
+  function syncPage() {
     const match = DETAIL_HASH.exec(window.location.hash);
     const camping = match && byId.get(decodeURIComponent(match[1]));
+    if (!camping) detail.close();
+    if (window.location.hash !== COMPARE_HASH) compareView.close();
+    const page = camping ? "detail" : window.location.hash === COMPARE_HASH && compareView.open() ? "compare" : null;
     if (camping) detail.open(camping, context());
-    else detail.close();
+    if (page && !activePage) resultsScroll = window.scrollY;
+    searchView.hidden = page !== null;
+    if (page) {
+      window.scrollTo(0, 0);
+      $(page === "detail" ? "#camping-detail-title" : "#compare-title").focus({ preventScroll: true });
+    } else if (activePage) {
+      window.scrollTo(0, resultsScroll);
+    }
+    activePage = page;
+    // Een hekje zonder geldige pagina (onbekende camping, te weinig om te
+    // vergelijken) verdwijnt.
+    if (!page && isPageHash(window.location.hash)) {
+      window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+    }
   }
-  detailDialog.addEventListener("close", () => {
-    detail.close();
-    if (!DETAIL_HASH.test(window.location.hash)) return;
-    if (openedInPage) window.history.back();
-    else window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
-    openedInPage = false;
+  function closePage() {
+    if (openedInPage) {
+      window.history.back();
+      return;
+    }
+    window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+    syncPage();
+  }
+  for (const button of document.querySelectorAll(".page-back")) button.addEventListener("click", closePage);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && activePage && !event.target.closest?.("input, textarea, select")) closePage();
   });
   window.addEventListener("hashchange", () => {
-    openedInPage = DETAIL_HASH.test(window.location.hash);
-    syncDetail();
+    openedInPage = isPageHash(window.location.hash);
+    syncPage();
   });
 
   personal.subscribe(() => {
@@ -290,7 +317,7 @@ async function initialize() {
   });
 
   render();
-  syncDetail();
+  syncPage();
   status.textContent = "Campings geladen.";
 }
 

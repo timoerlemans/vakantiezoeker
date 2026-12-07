@@ -28,14 +28,15 @@
       </section>
 
       <div id="app-content">
+        <p id="page-status" class="visually-hidden" role="status" aria-live="polite">Campings laden…</p>
+
+        <div id="search-view">
         <section class="search-notice" aria-labelledby="search-title">
           <h2 id="search-title">La Vallée als referentie</h2>
           <p>Camping in Houlgate met een overdekt zwembad, waterglijbanen en een waterspeeltuin voor peuters, dicht bij het strand.</p>
         </section>
 
         <p class="search-context">Enkele reis vanaf Rijen, liefst tot 600 km en maximaal 700 km.</p>
-        <p id="page-status" class="visually-hidden" role="status" aria-live="polite">Campings laden…</p>
-
         <div class="content-layout">
           <aside id="filter-panel" class="filter-panel" aria-labelledby="filter-title">
             <div class="filter-heading">
@@ -88,6 +89,30 @@
             <p id="map-note" class="map-note muted" hidden>Een gekleurde stip is een camping, de witte stip is Rijen. Goud betekent bewaard. Campings zonder locatie staan niet op de kaart.</p>
           </section>
         </div>
+        </div>
+
+        <section id="camping-detail" class="sub-page" aria-labelledby="camping-detail-title" hidden>
+          <button type="button" class="page-back text-button">← Terug naar de resultaten</button>
+          <div class="page-header">
+            <div>
+              <h2 id="camping-detail-title" tabindex="-1"></h2>
+              <p class="detail-subtitle muted"></p>
+            </div>
+            <div class="detail-actions"></div>
+          </div>
+          <div class="detail-body"></div>
+        </section>
+
+        <section id="compare-page" class="sub-page" aria-labelledby="compare-title" hidden>
+          <button type="button" class="page-back text-button">← Terug naar de resultaten</button>
+          <div class="page-header">
+            <h2 id="compare-title" tabindex="-1">Vergelijken</h2>
+            <label class="check-row"><input id="compare-differences" type="checkbox"> <span>Alleen verschillen</span></label>
+          </div>
+          <div class="table-scroll compare-scroll" tabindex="0" aria-label="Vergelijkingstabel">
+            <table class="compare-table"></table>
+          </div>
+        </section>
 
         <aside id="compare-bar" class="compare-bar" aria-label="Vergelijken" hidden>
           <div class="compare-bar-inner page-width">
@@ -96,45 +121,6 @@
             <button type="button" class="compare-clear text-button">Wis</button>
           </div>
         </aside>
-
-        <dialog id="compare-dialog" class="wide-dialog" aria-labelledby="compare-title">
-          <div class="dialog-header">
-            <h2 id="compare-title">Vergelijken</h2>
-            <label class="check-row"><input id="compare-differences" type="checkbox"> <span>Alleen verschillen</span></label>
-            <form method="dialog"><button>Sluiten</button></form>
-          </div>
-          <div class="dialog-body table-scroll" tabindex="0">
-            <table class="compare-table"></table>
-          </div>
-        </dialog>
-
-        <dialog id="camping-detail" class="wide-dialog" aria-labelledby="camping-detail-title">
-          <div class="dialog-header">
-            <div>
-              <h2 id="camping-detail-title"></h2>
-              <p class="detail-subtitle muted"></p>
-            </div>
-            <div class="detail-actions"></div>
-            <form method="dialog"><button>Sluiten</button></form>
-          </div>
-          <div class="dialog-body detail-body"></div>
-        </dialog>
-
-        <dialog id="photo-viewer" class="photo-viewer" aria-labelledby="photo-viewer-title">
-          <div class="photo-viewer-header">
-            <h2 id="photo-viewer-title"></h2>
-            <form method="dialog">
-              <button autofocus>Sluiten</button>
-            </form>
-          </div>
-          <div class="photo-viewer-image"></div>
-          <p class="photo-viewer-caption" role="status"></p>
-          <a class="photo-viewer-source" hidden></a>
-          <div class="photo-viewer-controls">
-            <button type="button" class="photo-previous">Vorige foto</button>
-            <button type="button" class="photo-next">Volgende foto</button>
-          </div>
-        </dialog>
       </div>
     </main>
 

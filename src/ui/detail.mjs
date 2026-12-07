@@ -1,4 +1,4 @@
-// Detailweergave van één camping (#camping/<id>): foto's per categorie, alle
+// Detailpagina van één camping (#camping/<id>), in plaats van de zoekresultaten: foto's per categorie, alle
 // kenmerken met hun bron, prijzen per aankomstdag, reviews, een minikaart en
 // een eigen notitie.
 
@@ -8,7 +8,7 @@ import { createCompareToggle, createSaveButton } from "./actions.mjs";
 import { element, link } from "./dom.mjs";
 import { formatPrice, formatValue } from "./format.mjs";
 import { createMiniMap } from "./map.mjs";
-import { createPhoto, fact } from "./results.mjs";
+import { createPhotoStrip, fact } from "./results.mjs";
 
 function section(title) {
   const wrapper = element("section", "detail-section");
@@ -23,7 +23,7 @@ function sourceLink(camping, key) {
   return anchor;
 }
 
-function photoSection(camping, openPhotos) {
+function photoSection(camping) {
   const photos = camping.photos ?? [];
   const wrapper = section(`Foto’s (${photos.length})`);
   if (!photos.length) {
@@ -33,21 +33,10 @@ function photoSection(camping, openPhotos) {
   const categories = [...PHOTO_CATEGORIES, { key: undefined, label: "Overig" }];
   const known = new Set(PHOTO_CATEGORIES.map(({ key }) => key));
   for (const { key, label } of categories) {
-    const inCategory = photos
-      .map((photo, index) => ({ photo, index }))
-      .filter(({ photo }) => (key === undefined ? !known.has(photo.category) : photo.category === key));
+    const inCategory = photos.filter((photo) => (key === undefined ? !known.has(photo.category) : photo.category === key));
     if (!inCategory.length) continue;
     wrapper.append(element("h4", "photo-category", `${label} · ${inCategory.length}`));
-    const grid = element("div", "detail-photos");
-    for (const { photo, index } of inCategory) {
-      const button = element("button", "detail-photo");
-      button.type = "button";
-      button.setAttribute("aria-label", `Vergroot foto: ${photo.caption}`);
-      button.append(createPhoto(photo, true));
-      button.addEventListener("click", () => openPhotos(camping, index));
-      grid.append(button);
-    }
-    wrapper.append(grid);
+    wrapper.append(createPhotoStrip(camping, inCategory, { label: `${label}: foto’s van ${camping.name}`, showSource: true }));
   }
   return wrapper;
 }
@@ -157,11 +146,11 @@ function sourcesSection(camping) {
   return wrapper;
 }
 
-export function createDetailView(dialog, { openPhotos }) {
-  const title = dialog.querySelector("#camping-detail-title");
-  const body = dialog.querySelector(".detail-body");
-  const actions = dialog.querySelector(".detail-actions");
-  const subtitle = dialog.querySelector(".detail-subtitle");
+export function createDetailView(page) {
+  const title = page.querySelector("#camping-detail-title");
+  const body = page.querySelector(".detail-body");
+  const actions = page.querySelector(".detail-actions");
+  const subtitle = page.querySelector(".detail-subtitle");
   let current = null;
 
   return {
@@ -183,7 +172,7 @@ export function createDetailView(dialog, { openPhotos }) {
 
       body.replaceChildren(
         intro,
-        photoSection(camping, openPhotos),
+        photoSection(camping),
         priceSection(camping),
         reviewSection(camping),
         noteSection(camping, context.personal),
@@ -191,8 +180,7 @@ export function createDetailView(dialog, { openPhotos }) {
         mapSection,
         sourcesSection(camping),
       );
-      if (!dialog.open) dialog.showModal();
-      body.scrollTop = 0;
+      page.hidden = false;
       createMiniMap(mapContainer, camping).catch((error) => {
         mapContainer.replaceWith(element("p", "muted", "De kaart kon niet worden geladen."));
         console.error(error);
@@ -206,7 +194,8 @@ export function createDetailView(dialog, { openPhotos }) {
     },
     close() {
       current = null;
-      if (dialog.open) dialog.close();
+      page.hidden = true;
+      body.replaceChildren();
     },
   };
 }
