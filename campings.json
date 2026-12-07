@@ -5440,6 +5440,42 @@
         "caption": "Kampeerplaats met camper",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/CL015-07.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 7",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203616_jydiag.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 9",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203560_ggjrfu.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 18",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203565_zmzqht.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 2",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203569_lc8vkc.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 8",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
+      },
+      {
+        "src": "https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_CL015_homair_203614_xkigdl.jpg?_a=BAVMn6E80",
+        "caption": "Domaine des Bans 19",
+        "category": "omgeving",
+        "source": "eurocamp-waterpark"
       }
     ]
   },
@@ -6935,6 +6971,42 @@
         "caption": "Wellnessruimte",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_AUTOx550_crop_center-center_75_none/westhove-saaie-kleuren-70-1.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-zwembad"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_AUTOx550_crop_center-center_75_none/Westhove-Zwembad-01.jpg",
+        "caption": "Westhove Zwembad 01",
+        "category": "zwemmen",
+        "source": "westhove-zwembad"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_AUTOx550_crop_center-center_75_none/RUB9180701-7911.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-zwembad"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_890xAUTO_crop_center-center_75_none/Foto-receptie.jpg",
+        "caption": "Foto receptie",
+        "category": "park",
+        "source": "westhove-openingstijden"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_890xAUTO_crop_center-center_75_none/26305919061_2f1144547a_o.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-openingstijden"
+      },
+      {
+        "src": "https://www.westhove.nl/media/images/_890xAUTO_crop_center-center_75_none/Westhove-2021-51.jpg",
+        "caption": "Camping Westhove",
+        "category": "omgeving",
+        "source": "westhove-openingstijden"
       }
     ]
   },
@@ -11008,6 +11080,30 @@
         "caption": "Nieuw sanitairgebouw",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000741448.jpg?h=480&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°1",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000831181.jpg?h=250&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°2",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000831168.jpg?h=250&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°3",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/6000/00000831171.jpg?w=650&format=webp",
+        "caption": "Camping Municipal des Bords de l’Aure - image n°4",
+        "category": "park",
+        "source": "campingdirect-bords-de-l-aure"
       }
     ]
   },
