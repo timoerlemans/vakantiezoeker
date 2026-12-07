@@ -310,7 +310,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -561,7 +562,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -1459,9 +1461,9 @@
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       },
       "pitchCount": {
-        "value": 498,
+        "value": 490,
         "source": "acsi",
-        "note": "53 toerplaatsen, 50 vaste plaatsen en 395 huuraccommodaties op 10 ha."
+        "note": "41 toerplaatsen, 50 vaste plaatsen en 399 huuraccommodaties op 10 ha."
       },
       "poolHours": {
         "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–20.00.",
@@ -1486,9 +1488,9 @@
     "reviews": [
       {
         "source": "acsi",
-        "score": 6.8,
+        "score": 7.3,
         "scale": 10,
-        "count": 6,
+        "count": 8,
         "checked": "2026-12-07"
       }
     ],
@@ -2103,7 +2105,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "poolHeatingNotes": {
         "value": "Capfun bevestigt dat minimaal één buitenzwembad verwarmd is. Verwarming van het peuterbad en de overige buitenbaden is niet bevestigd."
@@ -2905,7 +2908,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -3391,7 +3395,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -3639,7 +3644,8 @@
         "value": true
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": false
@@ -4101,7 +4107,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -4625,7 +4632,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -4889,7 +4897,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedToddlerPool": {
         "value": true,
@@ -5631,7 +5640,8 @@
         "source": "acsi"
       },
       "toddlerWaterPark": {
-        "value": true
+        "value": true,
+        "source": "acsi"
       },
       "heatedOutdoorPools": {
         "value": false
@@ -9187,6 +9197,7 @@
       },
       "landscape": {
         "value": [
+          "meer",
           "rivier"
         ],
         "source": "acsi"
@@ -9204,9 +9215,9 @@
         "source": "acsi"
       },
       "pitchCount": {
-        "value": 326,
+        "value": 298,
         "source": "acsi",
-        "note": "150 toerplaatsen, 150 vaste plaatsen en 26 huuraccommodaties op 10 ha."
+        "note": "150 toerplaatsen, 122 vaste plaatsen en 26 huuraccommodaties op 10 ha."
       },
       "distanceKm": {
         "value": 451,
@@ -9286,7 +9297,7 @@
         "source": "acsi",
         "score": 8.4,
         "scale": 10,
-        "count": 370,
+        "count": 371,
         "checked": "2026-12-07"
       }
     ],
@@ -10515,9 +10526,9 @@
     "reviews": [
       {
         "source": "acsi",
-        "score": 8.5,
+        "score": 8.6,
         "scale": 10,
-        "count": 172,
+        "count": 175,
         "checked": "2026-12-07"
       }
     ],
@@ -12321,7 +12332,7 @@
         "source": "acsi",
         "score": 8.2,
         "scale": 10,
-        "count": 277,
+        "count": 275,
         "checked": "2026-12-07"
       }
     ],
