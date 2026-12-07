@@ -1432,6 +1432,11 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–20.00.",
         "source": "capfun-camping-en-stacaravans"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -2640,6 +2645,11 @@
         "value": 322,
         "source": "acsi",
         "note": "143 toerplaatsen, 37 vaste plaatsen en 142 huuraccommodaties op 16.5 ha."
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -4095,6 +4105,11 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–19.00.",
         "source": "capfun-camping-en-waterpark"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -4841,6 +4856,11 @@
         "value": 186,
         "source": "acsi",
         "note": "45 toerplaatsen, 42 vaste plaatsen en 99 huuraccommodaties op 5 ha."
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -7171,6 +7191,11 @@
         "value": false,
         "source": "flower-verhuur",
         "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -8282,6 +8307,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -8493,6 +8523,11 @@
         "value": true,
         "source": "landal-warsberg-accommodaties",
         "note": "Stacaravan 6MH2 (38 m², 3 slaapkamers, 2 badkamers) en vijf typen 6-persoonsbungalows met 3 slaapkamers. Airco wordt bij geen van de typen genoemd."
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -9336,6 +9371,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -9535,6 +9575,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -10343,6 +10388,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -11476,6 +11526,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -12512,6 +12567,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [
@@ -13024,6 +13084,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi",
+        "note": "ACSI: dierenweide"
       }
     },
     "reviews": [

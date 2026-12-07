@@ -109,3 +109,10 @@ test("an ACSI note travels with a changed fact", () => {
   applyAcsi(camping, { facts: { pitchCount: 250 }, notes: { pitchCount: "150 toerplaatsen." } });
   assert.deepEqual(camping.facts.pitchCount, { value: 250, source: "acsi", note: "150 toerplaatsen." });
 });
+
+test("an animal meadow counts as a petting zoo", () => {
+  const amenities = (present) => new Map([["Dierenweide", { present, properties: {} }]]);
+  assert.equal(mapAmenities(amenities(true)).pettingZoo, true);
+  assert.equal(mapAmenities(amenities(false)).pettingZoo, false);
+  assert.equal("pettingZoo" in mapAmenities(new Map()), false, "not mentioned stays unknown");
+});
