@@ -1,0 +1,79 @@
+/* PROTOTYPE, wegwerpcode. */
+:root { font-family: Inter, system-ui, sans-serif; color: #23332d; --green: #2e6048; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #d9ded8; min-height: 100vh; }
+.phone { width: min(420px, 100%); min-height: 100vh; margin: 0 auto; background: #f2f4ef; position: relative; padding-bottom: 140px; }
+h2 { margin: 0 0 2px; font-size: 1.5rem; line-height: 1.15; }
+.where { margin: 0 0 8px; opacity: .8; font-size: .875rem; }
+.vibe { margin: 0 0 10px; font-size: 1.05rem; line-height: 1.35; }
+.vibe small { opacity: .6; font-size: .7rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { padding: 3px 10px; border-radius: 99px; font-size: .8rem; font-weight: 600; background: #fff; color: #23332d; }
+.chip.ok { background: #d8eedd; color: #1d4a33; }
+.chip.bad { background: #f6dcd6; color: #7a2a1a; }
+.chip.unk { background: #eee; color: #777; border: 1px dashed #aaa; }
+.new { font-size: .7rem; vertical-align: middle; background: #f2c14e; color: #3a2b00; padding: 2px 7px; border-radius: 99px; }
+.tip { position: relative; z-index: 3; margin: 10px; padding: 8px 12px; background: #fff4d6; color: #4a3800; border-radius: 10px; font-size: .9rem; box-shadow: 0 2px 8px #0002; }
+
+/* A: stapel */
+.a-card { position: relative; height: calc(100vh - 150px); background: #333 center / cover no-repeat; color: #fff; border-radius: 0 0 20px 20px; overflow: hidden; touch-action: pan-y; transition: transform .15s; user-select: none; }
+.a-bars { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; gap: 4px; z-index: 2; }
+.a-bars i { flex: 1; height: 3px; border-radius: 2px; background: #fff6; }
+.a-bars i.on, .a-bars i.seen { background: #fff; }
+.a-tap { position: absolute; top: 0; bottom: 45%; width: 50%; z-index: 1; }
+.a-tap.left { left: 0; } .a-tap.right { right: 0; }
+.a-info { position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 16px 44px; background: linear-gradient(transparent, #000c 35%); }
+.caption { opacity: .75; }
+.stamp { position: absolute; top: 60px; font-size: 2.2rem; font-weight: 800; padding: 4px 12px; border: 4px solid; border-radius: 8px; opacity: 0; }
+.stamp.like { left: 20px; color: #5fd68a; transform: rotate(-12deg); }
+.stamp.nope { right: 20px; color: #ff6b6b; transform: rotate(12deg); }
+.going-like .stamp.like, .going-nope .stamp.nope { opacity: 1; }
+.a-actions { display: flex; justify-content: center; gap: 40px; margin-top: -32px; position: relative; z-index: 2; }
+.a-actions button { width: 64px; height: 64px; border-radius: 50%; border: 0; font-size: 1.6rem; background: #fff; box-shadow: 0 4px 14px #0003; cursor: pointer; }
+.a-actions .like { color: #2e9b5a; } .a-actions .nope { color: #d0433a; }
+
+/* B: fotoverhaal */
+.b-story { position: relative; height: calc(100vh - 70px); background: #111 center / cover no-repeat; color: #fff; }
+.b-story header { position: absolute; top: 20px; left: 12px; right: 12px; display: flex; justify-content: space-between; text-shadow: 0 1px 4px #000; z-index: 2; }
+.b-story .tip { position: absolute; top: 50px; left: 0; right: 0; }
+.b-caption { position: absolute; bottom: 70px; left: 16px; right: 16px; font-size: 1.4rem; font-weight: 700; text-shadow: 0 2px 8px #000; }
+.b-story .skip { position: absolute; bottom: 20px; right: 16px; z-index: 2; background: #fffd; border: 0; border-radius: 99px; padding: 8px 14px; font-weight: 600; }
+.b-story .a-tap { bottom: 0; }
+.b-sheet { padding: 16px; }
+.b-sheet img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 14px; margin-bottom: 10px; }
+.b-verdict { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 16px 0; }
+.b-verdict button { padding: 14px 0; border-radius: 12px; border: 0; font-weight: 700; font-size: 1rem; background: #fff; }
+.b-verdict [data-v=like] { background: var(--green); color: #fff; }
+.b-tip { background: #fff; padding: 10px; border-radius: 12px; }
+.b-tip textarea { width: 100%; margin: 8px 0; }
+.again { margin-top: 12px; background: none; border: 0; color: var(--green); }
+
+/* C: een dag hier */
+.c-story { padding: 0 0 20px; }
+.c-story .hero { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.c-story > h2, .c-story > p, .c-story > .chips { padding-inline: 16px; }
+.c-story > h2 { margin-top: 14px; }
+.c-moment { margin: 22px 16px 0; }
+.c-moment h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.c-moment p { margin: 0 0 8px; color: #435149; }
+.c-mosaic { display: grid; grid-template-columns: 2fr 1fr; grid-auto-rows: 90px; gap: 4px; }
+.c-mosaic figure { margin: 0; position: relative; }
+.c-mosaic figure:first-child { grid-row: span 2; }
+.c-mosaic img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }
+.c-mosaic figcaption { position: absolute; bottom: 2px; left: 4px; right: 4px; color: #fff; font-size: .65rem; text-shadow: 0 1px 3px #000; }
+.c-bar { position: fixed; bottom: 96px; left: 50%; transform: translateX(-50%); width: min(400px, 96%); display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 6px; padding: 8px; background: #fff; border-radius: 16px; box-shadow: 0 6px 20px #0003; }
+.c-bar button { padding: 12px 0; border: 0; border-radius: 10px; font-size: 1.1rem; background: #eef1ec; }
+.c-bar [data-v=like] { background: var(--green); color: #fff; }
+.c-bar .partner { font-size: .85rem; }
+
+.done { padding: 40px 20px; text-align: center; }
+.toast { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #23332d; color: #fff; padding: 10px 16px; border-radius: 16px; z-index: 50; font-weight: 600; width: max-content; max-width: 90vw; text-align: center; }
+.toast.match { background: #e0457b; font-size: 1.1rem; }
+
+/* prototypegereedschap, hoort niet bij het ontwerp */
+.state { position: fixed; bottom: 56px; left: 10px; z-index: 40; max-width: 300px; font: 12px/1.4 ui-monospace, monospace; background: #111d; color: #eee; padding: 6px 10px; border-radius: 8px; }
+.state p { margin: 4px 0; }
+.switcher { position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); z-index: 45; display: flex; gap: 8px; align-items: center; background: #111; color: #fff; padding: 6px 10px; border-radius: 99px; font: 12px system-ui; box-shadow: 0 4px 16px #0006; width: max-content; max-width: 98vw; border-radius: 99px; }
+.switcher span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.switcher button { flex: none; }
+.switcher button { background: #333; color: #fff; border: 0; border-radius: 99px; padding: 4px 10px; cursor: pointer; }
