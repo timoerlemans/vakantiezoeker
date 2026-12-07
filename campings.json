@@ -12928,6 +12928,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7311&longitude=7.3552&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "pincamp-portes-d-alsace": {
+        "label": "PiNCAMP: Les Portes de l’Alsace",
+        "url": "https://www.pincamp.de/campingplaetze/camping-les-portes-de-lalsace"
       }
     },
     "photos": [
@@ -12960,6 +12964,36 @@
         "caption": "Kampeerplaatsen met caravans",
         "category": "park",
         "source": "acsi"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Les-Portes-de-l-Alsace----Mobilheim-auf-dem-Campingplatz.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Kleurige stacaravans aan een grasveld",
+        "category": "accommodatie",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Seasonova-Les-Portes-de-l-Alsace--Camping-Les-Portes-de-l-Alsace---Miet-Zelte-mit-kleiner-ueberdachter-Sitzecke-64ee94ed-e67d-45cb-9a0c-0ace34e53b56.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Huurtenten met een overdekt zitje",
+        "category": "accommodatie",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Les-Portes-de-lAlsace-Biwakzelt-auf-dem-Campingplatz.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Bloemperk en picknickhuisjes",
+        "category": "park",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Les-Portes-de-lAlsace-Wohnmobilstellplaetze-und-Wohnwagenstellplaetze-zwischen-Baeumen.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Camper op een grasplaats",
+        "category": "park",
+        "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-les-portes-de-lalsace/images/Camping-Seasonova-Les-Portes-de-l-Alsace--Camping-Les-Portes-de-l-Alsace---Standplatz-zwischen-Baeumen-auf-gruener-Wiese-ee2625cb-021c-4a17-92fc-3375d294b4bc.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Kampeerplaats tussen de bomen",
+        "category": "park",
+        "source": "pincamp-portes-d-alsace"
       }
     ]
   },
@@ -13089,6 +13123,10 @@
       "anwb-camping": {
         "label": "ANWB Camping · Camping Seasonova Le Point du Jour",
         "url": "https://www.anwbcamping.nl/campings/camping-le-point-du-jour"
+      },
+      "pincamp-point-du-jour": {
+        "label": "PiNCAMP: Le Point du Jour",
+        "url": "https://www.pincamp.de/campingplaetze/camping-le-point-du-jour"
       }
     },
     "photos": [
@@ -13139,6 +13177,18 @@
         "caption": "Chalet met houten veranda",
         "category": "accommodatie",
         "source": "anwb-camping"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-le-point-du-jour/images/Camping-Le-Point-du-Jour----Kind-im-Kinderbecken-vom-Indoor-Pool-auf-dem-Campingplatz.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Kind in het peuterbad onder de glazen overkapping",
+        "category": "zwemmen",
+        "source": "pincamp-point-du-jour"
+      },
+      {
+        "src": "https://www.pincamp.de/campsites/prn:campsite:camping-le-point-du-jour/images/Camping-Le-Point-du-Jour-----Wohnwagen--und-Zeltstellplatz-vom-Campingplatz-am-Strand-am--rmelkanal.jpg?auto=compress%2Cformat&crop=edges&fit=crop&q=60&w=1200",
+        "caption": "Caravans en tenten met uitzicht op zee",
+        "category": "park",
+        "source": "pincamp-point-du-jour"
       }
     ]
   },
