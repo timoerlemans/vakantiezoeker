@@ -52,6 +52,13 @@ test("maps amenities to facts and leaves unmentioned facts unknown", () => {
   assert.equal("swimShortsBan" in facts, false);
 });
 
+test("a toddler pool counts as a toddler water park, a missing one does not", () => {
+  const amenities = (present, extra = []) =>
+    new Map([["Peuterbad (voor 1-3 jarigen, < 40 cm)", { present, properties: {} }], ...extra]);
+  assert.equal(mapAmenities(amenities(true)).toddlerWaterPark, true);
+  assert.equal("toddlerWaterPark" in mapAmenities(amenities(false)), false, "no toddler pool says nothing about a water playground");
+});
+
 test("a rating without reviews is not a review", () => {
   assert.equal(mapRating({ ratingValue: 0, reviewCount: 0 }, "2027-01-01"), null);
   assert.deepEqual(mapRating({ ratingValue: 7.5, bestRating: 10, reviewCount: 3 }, "2027-01-01"), {
