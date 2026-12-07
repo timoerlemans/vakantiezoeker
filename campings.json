@@ -14477,5 +14477,579 @@
       }
     ],
     "bookingUrl": "https://www.domaine-longemer.com/fr/dispo-tarifs"
+  },
+  {
+    "id": "family-resort-kleinenzhof",
+    "name": "Family-Resort Kleinenzhof",
+    "country": "Duitsland",
+    "region": "Zwarte Woud · Bad Wildbad",
+    "location": {
+      "lat": 48.73744,
+      "lon": 8.57622
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "rivier"
+        ],
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "pettingZoo": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 329,
+        "source": "acsi",
+        "note": "150 toerplaatsen, 150 vaste plaatsen en 29 huuraccommodaties op 6 ha."
+      },
+      "distanceKm": {
+        "value": 523,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 340,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.8,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 14,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "acsi",
+        "note": "Vakantiewoning type CN (95 m², 2–6 personen): een slaapkamer en een woonslaapkamer, en op de dakverdieping nog twee slaapkamers. Dit staat in de accommodatielijst op Eurocampings. Airco wordt niet genoemd."
+      }
+    },
+    "priceQuotes": {},
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba429a1d6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Campsite photo 1",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba588006c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Verwarmd binnenbad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba66786d2.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad met ligstoelen bij het hotel",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba54e00e0.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Hotel met hallenbad en restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba4908302.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin met glijbaan aan de helling",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba5f16ffa.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats met caravan tussen het groen",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba5c0be8a.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Café bij de ingang",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba4de7447.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/6/7/6967ba4522fab.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerweide in het dal van de Kleine Enz",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.8,
+        "scale": 10,
+        "count": 709,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 8,
+        "scale": 10,
+        "count": 21,
+        "checked": "2026-12-07"
+      }
+    ],
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/duitsland/baden-wurttemberg/bad-wildbad-im-schwarzwald/family-resort-kleinenzhof-100181/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.73744%2C8.57622"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7374&longitude=8.5762&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Kleinenzhof",
+        "url": "https://www.zoover.nl/a/177171/camping-kleinenzhof"
+      }
+    }
+  },
+  {
+    "id": "landal-wirfttal",
+    "name": "Landal Camping Wirfttal",
+    "country": "Duitsland",
+    "region": "Eifel · Stadtkyll",
+    "location": {
+      "lat": 50.33836,
+      "lon": 6.53914
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer",
+          "rivier"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": false,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 474,
+        "source": "acsi",
+        "note": "150 toerplaatsen, 100 vaste plaatsen en 224 huuraccommodaties op 5 ha."
+      },
+      "distanceKm": {
+        "value": 257,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 180,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.2,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 14,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "landal-wirfttal-accommodaties",
+        "note": "Bungalows 5B, 6B1, 6B2, 6BD en 6CE (ca. 60–70 m²) en safaritent 6ST (ca. 40 m²) met 3 slaapkamers. Airco wordt bij geen van de typen genoemd."
+      }
+    },
+    "priceQuotes": {},
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8a567e26.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Campsite photo 1",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8a96547c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderen in het overdekte zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8b166f96.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Huuraccommodatie tussen de bomen",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8ad2999b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderen spelen in de beek",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8b5e4d39.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Klimwand in de binnenspeelhal",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8c558f6f.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Schommelen in de speeltuin",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8d5eaaa9.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Springkussen bij de speelweide",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8c9cd778.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Midgetgolf naast het terras",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8cde985e.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Sportveld",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8c1416fd.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats met tent",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8b9b036a.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931c8bd688ed.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Luchtfoto van het dal met de vijver",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.3,
+        "scale": 10,
+        "count": 5,
+        "checked": "2026-12-07"
+      },
+      {
+        "source": "zoover",
+        "score": 6.7,
+        "scale": 10,
+        "count": 8,
+        "checked": "2026-12-07"
+      }
+    ],
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/duitsland/rijnland-palts/stadtkyll/landal-camping-wirfttal-102018/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.33836%2C6.53914"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.3384&longitude=6.5391&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "landal-wirfttal-accommodaties": {
+        "label": "Landal Wirfttal · Accommodaties",
+        "url": "https://www.landal.nl/parken/wirfttal/accommodaties"
+      },
+      "zoover": {
+        "label": "Zoover · Camping Landal Wirfttal ",
+        "url": "https://www.zoover.nl/a/243194/camping-landal-wirfttal"
+      }
+    }
+  },
+  {
+    "id": "auf-dem-simpel",
+    "name": "Campingplatz Auf dem Simpel",
+    "country": "Duitsland",
+    "region": "Lüneburger Heide · Soltau",
+    "location": {
+      "lat": 53.02553,
+      "lon": 9.85975
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos"
+        ],
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 280,
+        "source": "acsi",
+        "note": "141 toerplaatsen, 107 vaste plaatsen en 32 huuraccommodaties op 11 ha."
+      },
+      "distanceKm": {
+        "value": 490,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 310,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.3,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "acsi",
+        "note": "Heide Lodge: 40 m², maximaal 6 personen, 3 slaapkamers. Dit staat in de accommodatielijst op Eurocampings. Airco wordt niet genoemd."
+      }
+    },
+    "priceQuotes": {},
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493abe6cbdb.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Campsite photo 1",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493ac2433e2.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad van boven gezien",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493af6c72a6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad achter het hek",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493b0228d2b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Zwembad naast de speeltuin",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493ade74a51.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Lodge met terras",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493ac9354bd.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Herderswagens en slaapvaten",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493ae8721c1.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Herderswagen onder de bomen",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493ad6a873c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Luchtfoto van de camping",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493aebc3f4b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin met houten schip",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493acc8f980.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speelplek met zandbak",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493ae1dbcad.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Restaurant in heidestijl",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493acfd88e0.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt terras",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/4/9/69493ae50c426.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Bloeiende heide",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ],
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.1,
+        "scale": 10,
+        "count": 13,
+        "checked": "2026-12-07"
+      }
+    ],
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/duitsland/nedersaksen/soltau/campingplatz-auf-dem-simpel-102321/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B53.02553%2C9.85975"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.0255&longitude=9.8598&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      }
+    }
   }
 ]
