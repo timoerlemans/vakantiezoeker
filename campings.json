@@ -103,6 +103,36 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–18.00.",
         "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "floorAreaM2": {
+        "value": 28,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
       }
     },
     "reviews": [
@@ -591,6 +621,31 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
         "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
       }
     },
     "reviews": [],
@@ -2314,6 +2369,36 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
         "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "floorAreaM2": {
+        "value": 32,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta 6 pers"
       }
     },
     "reviews": [
@@ -4506,6 +4591,31 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–19.00.",
         "source": "capfun-camping-en-waterpark"
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "floorAreaM2": {
+        "value": 29,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "capfun-stacaravan",
+        "note": "Stacaravan : Resort Top Presta"
       }
     },
     "reviews": [],
@@ -11368,6 +11478,31 @@
         "value": true,
         "source": "rcn-schotsman-roerganger",
         "note": "De chalets met 3 slaapkamers hebben airconditioning."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "bathrooms": {
+        "value": 1,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "secondToilet": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "rcn-schotsman-roerganger",
+        "note": "Chalet de Roerganger"
       }
     },
     "reviews": [
