@@ -339,6 +339,11 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
         "source": "capfun-waterpark"
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "capfun-waterpark",
+        "note": "Binnenbad met stroomversnelling en een glijbaan van 60 m."
       }
     },
     "reviews": [
@@ -826,6 +831,11 @@
         "value": 1060,
         "source": "acsi",
         "note": "450 toerplaatsen, 420 vaste plaatsen en 190 huuraccommodaties op 96 ha."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "roan-camping-en-waterpark",
+        "note": "Binnenbad met lange glijbaan, stroomversnelling en whirlpool."
       }
     },
     "reviews": [
@@ -1080,6 +1090,21 @@
         "value": 1278,
         "source": "acsi",
         "note": "632 toerplaatsen, 250 vaste plaatsen en 396 huuraccommodaties op 100 ha."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "de-leistert-subtropisch",
+        "note": "Kindvriendelijke stroomversnelling in het subtropisch zwembad."
+      },
+      "wavePool": {
+        "value": true,
+        "source": "de-leistert-waterpret",
+        "note": "Buitengolfslagbad."
+      },
+      "lifeguard": {
+        "value": true,
+        "source": "de-leistert-subtropisch",
+        "note": "De zwembadregels verwijzen naar toezichthouders."
       }
     },
     "reviews": [
@@ -1136,6 +1161,10 @@
       "eigen-site": {
         "label": "De Leistert · eigen site",
         "url": "https://www.leistert.nl/"
+      },
+      "de-leistert-subtropisch": {
+        "label": "De Leistert: subtropisch zwembad",
+        "url": "https://www.leistert.nl/faciliteiten/waterpret/subtropisch-zwembad"
       }
     },
     "photos": [
@@ -1793,6 +1822,11 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.30.",
         "source": "l-hirondelle-waterpark"
+      },
+      "lifeguard": {
+        "value": true,
+        "source": "l-hirondelle-waterpark",
+        "note": "De openingstijden van de glijbanen verwijzen naar de badmeester."
       }
     },
     "reviews": [],
@@ -5191,6 +5225,11 @@
         "value": 321,
         "source": "acsi",
         "note": "71 toerplaatsen en 250 huuraccommodaties op 35 ha."
+      },
+      "lazyRiver": {
+        "value": true,
+        "source": "eurocamp-waterpark",
+        "note": "Volgens Eurocamp: bubbelbad en lazy river."
       }
     },
     "reviews": [
@@ -6526,6 +6565,11 @@
         "value": true,
         "source": "julianahoeve-verhuur",
         "note": "Juultje Chalets voor 6 personen met drie slaapkamers, vaatwasser en overdekt terras. Airco wordt niet genoemd."
+      },
+      "wildWaterChannel": {
+        "value": true,
+        "source": "julianahoeve-zwemparadijs",
+        "note": "Juultjes Zwemparadijs heeft een stroomversnelling."
       }
     },
     "reviews": [
