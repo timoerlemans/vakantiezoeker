@@ -133,6 +133,20 @@
         "value": true,
         "source": "capfun-stacaravan",
         "note": "Stacaravan : Resort Top Presta"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark"
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -374,6 +388,16 @@
         "value": true,
         "source": "capfun-waterpark",
         "note": "Binnenbad met stroomversnelling en een glijbaan van 60 m."
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -646,6 +670,16 @@
         "value": true,
         "source": "capfun-stacaravan",
         "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [],
@@ -1437,6 +1471,16 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "kidsClubAges": {
+        "value": "kids-club 4–10 jaar",
+        "source": "capfun-camping-en-stacaravans",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-stacaravans",
+        "note": "Op het hele terrein."
       }
     },
     "reviews": [
@@ -1682,6 +1726,16 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.",
         "source": "capfun-camping-en-waterpark"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -1887,6 +1941,15 @@
         "value": true,
         "source": "l-hirondelle-waterpark",
         "note": "De openingstijden van de glijbanen verwijzen naar de badmeester."
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "l-hirondelle-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "l-hirondelle-waterpark"
       }
     },
     "reviews": [],
@@ -2129,6 +2192,16 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.",
         "source": "capfun-camping-en-waterpark"
+      },
+      "kidsClubAges": {
+        "value": "kids-club 4–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -2404,6 +2477,16 @@
         "value": true,
         "source": "capfun-stacaravan",
         "note": "Stacaravan : Resort Top Presta 6 pers"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -2909,6 +2992,11 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.",
         "source": "capfun-waterpark-en-stacaravans"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-waterpark-en-stacaravans",
+        "note": "4 dagen per week, 's ochtends en 's middags."
       }
     },
     "reviews": [
@@ -4110,6 +4198,16 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "capfun-camping-en-waterpark",
+        "note": "In de bar en bij de receptie."
       }
     },
     "reviews": [
@@ -4364,6 +4462,11 @@
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.30.",
         "source": "capfun-camping-en-stacaravans"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-stacaravans",
+        "note": "4 dagen per week, 's ochtends en 's middags."
       }
     },
     "reviews": [
@@ -4631,6 +4734,11 @@
         "value": true,
         "source": "capfun-stacaravan",
         "note": "Stacaravan : Resort Top Presta"
+      },
+      "kidsClubAges": {
+        "value": "mini-club 4–6 jaar, kids-club 7–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
       }
     },
     "reviews": [],
@@ -6073,6 +6181,15 @@
       },
       "poolHours": {
         "value": "Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.00.",
+        "source": "capfun-camping-en-waterpark"
+      },
+      "kidsClubAges": {
+        "value": "kids-club 4–10 jaar",
+        "source": "capfun-camping-en-waterpark",
+        "note": "4 dagen per week, 's ochtends en 's middags."
+      },
+      "kidsClub": {
+        "value": true,
         "source": "capfun-camping-en-waterpark"
       }
     },
@@ -11145,6 +11262,11 @@
         "value": true,
         "source": "campingdirect-bords-de-l-aure",
         "note": "Stacaravan van ongeveer 34 m² voor 6 tot 8 personen met drie aparte slaapkamers. De camping heeft maar ongeveer 10 huuraccommodaties."
+      },
+      "freeWifi": {
+        "value": true,
+        "source": "campingdirect-bords-de-l-aure",
+        "note": "« Accès wifi gratuit » volgens Camping Direct."
       }
     },
     "reviews": [
