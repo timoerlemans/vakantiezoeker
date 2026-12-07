@@ -6502,6 +6502,10 @@
       "homair-la-vallee-camping": {
         "label": "Homair: Camping La Vallée",
         "url": "https://www.homair.com/en/campsite/la-vallee"
+      },
+      "campingdirect-la-vallee": {
+        "label": "Camping Direct: Homair La Vallée",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/calvados/campsite-houlgate/homair-vacances-la-vallee"
       }
     },
     "photos": [
@@ -6552,6 +6556,36 @@
         "caption": "Camping La Vallée",
         "category": "park",
         "source": "homair-la-vallee-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00000803113.jpg?width=1200",
+        "caption": "Zwembaden met glijbanen en zicht op zee",
+        "category": "zwemmen",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00000803115.jpg?width=1200",
+        "caption": "Terras boven het zwembad",
+        "category": "zwemmen",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00001060271.jpg?width=1200",
+        "caption": "Uitzicht over Houlgate naar zee",
+        "category": "omgeving",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00001060215.jpg?width=1200",
+        "caption": "Kindersanitair",
+        "category": "park",
+        "source": "campingdirect-la-vallee"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/2768/00001060225.jpg?width=1200",
+        "caption": "Afwasruimte",
+        "category": "park",
+        "source": "campingdirect-la-vallee"
       }
     ]
   },
