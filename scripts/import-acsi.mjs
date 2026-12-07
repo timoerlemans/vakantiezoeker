@@ -151,7 +151,8 @@ export function mapAmenities(amenities) {
   if (languages.length) facts.dutchAnimation = languages.some((list) => /Nederlands/.test(list));
   set("playground", flag(amenities, /^Speeltuin/));
   set("indoorPlayground", flag(amenities, /^Indoorspeeltuin/));
-  set("pettingZoo", flag(amenities, /^Kinderboerderij/));
+  // ACSI noteert een kinderboerderij als "Dierenweide".
+  set("pettingZoo", flag(amenities, /^(Kinderboerderij|Dierenweide)/));
 
   set("restaurant", flag(amenities, /^(Restaurant|Zelfbedieningsrestaurant)/));
   if (has(amenities, /^(Levensmiddelen|Kampwinkel)/)) facts.supermarket = "op het terrein";
