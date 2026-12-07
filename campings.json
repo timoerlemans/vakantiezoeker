@@ -7130,6 +7130,31 @@
         "value": true,
         "source": "flower-verhuur",
         "note": "Stacaravans van 35 m² en een lodge van 40 m² met 3 slaapkamers."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "floorAreaM2": {
+        "value": 35,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
+      },
+      "coveredTerrace": {
+        "value": false,
+        "source": "flower-verhuur",
+        "note": "Stacaravan 35m² Standard (3 slaapkamers) - Onbedekt terras"
       }
     },
     "reviews": [
@@ -7585,6 +7610,31 @@
         "value": false,
         "source": "flower-verhuur",
         "note": "Flower vermeldt bij geen van de stacaravans met 3 slaapkamers airco."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "floorAreaM2": {
+        "value": 31,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Premium Standard-stacaravan - 3 slaapkamers (half overdekt terras)"
       }
     },
     "reviews": [
@@ -9036,6 +9086,31 @@
         "value": false,
         "source": "flower-verhuur",
         "note": "Flower vermeldt bij de stacaravan met 3 slaapkamers geen airco."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "floorAreaM2": {
+        "value": 34,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "dishwasher": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
       }
     },
     "reviews": [
@@ -12026,6 +12101,26 @@
         "value": true,
         "source": "flower-verhuur",
         "note": "Chalet Comfort+ van 35 m² met 3 kamers."
+      },
+      "maxGuests": {
+        "value": 6,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
+      },
+      "bedrooms": {
+        "value": 3,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
+      },
+      "floorAreaM2": {
+        "value": 35,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
+      },
+      "coveredTerrace": {
+        "value": true,
+        "source": "flower-verhuur",
+        "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
       }
     },
     "reviews": [
