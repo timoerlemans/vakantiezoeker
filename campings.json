@@ -1329,18 +1329,18 @@
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
       },
       "pitchCount": {
-        "value": 490,
+        "value": 498,
         "source": "acsi",
-        "note": "41 toerplaatsen, 50 vaste plaatsen en 399 huuraccommodaties op 10 ha."
+        "note": "53 toerplaatsen, 50 vaste plaatsen en 395 huuraccommodaties op 10 ha."
       }
     },
     "reviews": [
       {
         "source": "acsi",
-        "score": 7.3,
+        "score": 6.8,
         "scale": 10,
-        "count": 8,
-        "checked": "2026-12-06"
+        "count": 6,
+        "checked": "2026-12-07"
       }
     ],
     "priceQuotes": {
@@ -5917,6 +5917,2132 @@
         "caption": "Volleybal strand",
         "category": "park",
         "source": "capfun-camping-en-waterpark"
+      }
+    ]
+  },
+  {
+    "id": "homair-la-vallee",
+    "name": "Camping Homair La Vallée",
+    "country": "Frankrijk",
+    "region": "Normandië · Houlgate",
+    "location": {
+      "lat": 49.29361,
+      "lon": -0.06828
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 1.5,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 428,
+        "source": "acsi",
+        "note": "40 toerplaatsen, 235 vaste plaatsen en 153 huuraccommodaties op 12 ha."
+      },
+      "distanceKm": {
+        "value": 541,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 365,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 12,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "augSeaTempC": {
+        "value": 20.9,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "operator": {
+        "value": "Homair",
+        "source": "acsi",
+        "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.1,
+        "scale": 10,
+        "count": 7,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/laag-normandie/calvados/houlgate/camping-homair-la-vallee-103504/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.29361%2C-0.06828"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.2936&longitude=-0.0683&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.2936&longitude=-0.0683&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/2/69328fd01e567.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Luchtfoto van het overdekte en het open zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/2/69328fd259d5d.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Waterglijbanen bij het zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/2/69328fdab1696.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad met ligstoelen voor het hoofdgebouw",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/2/69328fd690bcb.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Zwembad gezien vanaf het terras",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/2/69328fde52b4f.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Receptie met bloemperk bij de ingang",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/2/69328fd874c6b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Laan over het terrein met palmen",
+        "category": "park",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "le-champ-neuf",
+    "name": "Camping Le Champ Neuf",
+    "country": "Frankrijk",
+    "region": "Somme · Saint-Quentin-en-Tourmont",
+    "location": {
+      "lat": 50.27036,
+      "lon": 1.601
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 7,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 199,
+        "source": "acsi",
+        "note": "102 toerplaatsen, 45 vaste plaatsen en 52 huuraccommodaties op 4.3 ha."
+      },
+      "distanceKm": {
+        "value": 376,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 255,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.8,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "augSeaTempC": {
+        "value": 20,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.8,
+        "scale": 10,
+        "count": 2976,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/picardie/somme/saint-quentin-en-tourmont/camping-le-champ-neuf-113139/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.27036%2C1.601"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.2704&longitude=1.6010&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=50.2704&longitude=1.6010&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f27d344d.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad met lage glijbanen",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f2a07a83.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderbad met waterspeelplaats en glijbaan",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f635e7c3.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Glijbanen in het overdekte zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f3671fef.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekte waterspeelplaats voor peuters",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f4785e13.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Aquagym in het binnenbad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f430c7f2.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Ligweide bij het binnenbad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f30533c8.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Stacaravan met houten terras",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f453e74d.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Stacaravan tussen het groen",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f6aeec02.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin met glijbaan",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f5255a92.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltoestellen in het zand",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f56db963.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Bar",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f2e22702.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats op het gras",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f346be03.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Vogels in de Baie de Somme",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/6/69361f5f528e4.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Paardrijden in de omgeving",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "ardoer-julianahoeve",
+    "name": "Ardoer Camping & Beachresort Julianahoeve",
+    "country": "Nederland",
+    "region": "Zeeland · Renesse",
+    "location": {
+      "lat": 51.73053,
+      "lon": 3.75522
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 0.25,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 1425,
+        "source": "acsi",
+        "note": "287 toerplaatsen, 1083 vaste plaatsen en 55 huuraccommodaties op 39 ha."
+      },
+      "distanceKm": {
+        "value": 104,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 100,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.4,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 14,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "augSeaTempC": {
+        "value": 20.8,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "operator": {
+        "value": "Ardoer",
+        "source": "acsi",
+        "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.6,
+        "scale": 10,
+        "count": 52,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/zeeland/renesse/ardoer-camping-beachresort-julianahoeve-105376/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.73053%2C3.75522"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.7305&longitude=3.7552&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.7305&longitude=3.7552&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/8/69381c4675123.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Knutselen bij de kinderclub",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/8/69381c4af0b56.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/8/69381c53df81c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin op het veld",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/8/69381c41d6c54.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaatsen met campers",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/8/69381c4f61709.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats met spelende kinderen",
+        "category": "park",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "ardoer-westhove",
+    "name": "Ardoer Camping Westhove",
+    "country": "Nederland",
+    "region": "Zeeland · Domburg",
+    "location": {
+      "lat": 51.55581,
+      "lon": 3.51442
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 1.5,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 307,
+        "source": "acsi",
+        "note": "261 toerplaatsen, 23 vaste plaatsen en 23 huuraccommodaties op 13.9 ha."
+      },
+      "distanceKm": {
+        "value": 124,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 105,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.6,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 14,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "augSeaTempC": {
+        "value": 20.8,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "operator": {
+        "value": "Ardoer",
+        "source": "acsi",
+        "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.4,
+        "scale": 10,
+        "count": 32,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/nederland/zeeland/domburg/ardoer-camping-westhove-100800/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.55581%2C3.51442"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5558&longitude=3.5144&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.5558&longitude=3.5144&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/69317843c5892.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931784980119.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Binnenspeeltuin met ballenbak",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/69317847aec52.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin op het kampeerveld",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931784605145.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Spelen in de branding bij Domburg",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931784b47c33.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Wellnessruimte",
+        "category": "park",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "flower-les-aubepines",
+    "name": "Flower Camping Les Aubépines",
+    "country": "Frankrijk",
+    "region": "Somme · Le Crotoy",
+    "location": {
+      "lat": 50.24975,
+      "lon": 1.612
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 2,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "kust"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 197,
+        "source": "acsi",
+        "note": "74 toerplaatsen, 55 vaste plaatsen en 68 huuraccommodaties op 4 ha."
+      },
+      "distanceKm": {
+        "value": 376,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 255,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.7,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "augSeaTempC": {
+        "value": 20,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "operator": {
+        "value": "Flower Campings",
+        "source": "acsi",
+        "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.4,
+        "scale": 10,
+        "count": 279,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/picardie/somme/le-crotoy/flower-camping-les-aubepines-111128/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B50.24975%2C1.612"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.2497&longitude=1.6120&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=50.2497&longitude=1.6120&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/flowercamping-les-aubepines"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935de155a104.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad met glijbaan en ligstoelen",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935de200bc71.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Waterval in het binnenbad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935de26e3a87.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin met glijbanen",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935de2dbd339.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderdisco met de mascotte",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935de2b9ad01.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Terras van het restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935de327ac8b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Fietsen over het terrein",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935de24bae4b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Camperplaats op het gras",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00000941232.jpg?width=800",
+        "caption": "Natuurpakket (Without electricity, 1 tent, caravan of camper / 1 auto)",
+        "category": "park",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00000948843.jpg?width=800",
+        "caption": "Stacaravan 24m² Confort (2 slaapkamers) schaduwrijk terras 7,5m²",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00001204182.jpg?width=800",
+        "caption": "Stacaravan Comfort – 3 slaapkamers (33 m²) – Overdekt terras",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00001209677.jpg?width=800",
+        "caption": "Stacaravan Comfort – 2 slaapkamers (30 m²) – Half overdekt terras 15 m²",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00001138373.jpg?width=800",
+        "caption": "The Lodge Les Voiles 35m² Premium + Spa (2 slaapkamers)",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00000942640.jpg?width=800",
+        "caption": "Standplaats Premium + met (eigen) sanitair",
+        "category": "park",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00001084923.jpg?width=800",
+        "caption": "Grand Comfort Formule (1 tent, caravan of camper / 1 auto / elektriciteit 6A / Afvalwaterafvoer / Huur barbecue / Picknicktafel)",
+        "category": "park",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/268/00000942726.jpg?width=800",
+        "caption": "Basisprijs Comfortplaats (1 tent, caravan of camper / 1 auto / elektriciteit 3A)",
+        "category": "park",
+        "source": "anwb-camping"
+      }
+    ]
+  },
+  {
+    "id": "le-lac-d-orient",
+    "name": "Camping Le Lac d’Orient",
+    "country": "Frankrijk",
+    "region": "Champagne · Mesnil-Saint-Père",
+    "location": {
+      "lat": 48.26331,
+      "lon": 4.34678
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 269,
+        "source": "acsi",
+        "note": "200 toerplaatsen, 9 vaste plaatsen en 60 huuraccommodaties op 4 ha."
+      },
+      "distanceKm": {
+        "value": 471,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 330,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 25.5,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 8,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.1,
+        "scale": 10,
+        "count": 41,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/champagne-ardennen/aube/mesnil-saint-pere/camping-le-lac-dorient-111772/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.26331%2C4.34678"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.2633&longitude=4.3468&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef2d47ec6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad met glijbanen",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef2fce326.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Waterspeeltuin met glijbaan voor kinderen",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef4f2070c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderbad met speeltoestel",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef3f88bb3.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef57d0a3a.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad met kinderen",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef5378655.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef5148dbc.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt terras van het restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef4654257.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef3b24864.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Winkel op de camping",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef4406352.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Laan met kampeerplaatsen in de schaduw",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef34bc7b5.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats met tent",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef31e447e.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Luchtfoto van de camping en het Lac d’Orient",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935ef41d6ef9.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Strand aan het Lac d’Orient",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "flower-la-steniole",
+    "name": "Flower Camping La Sténiole",
+    "country": "Frankrijk",
+    "region": "Vogezen · Granges-sur-Vologne",
+    "location": {
+      "lat": 48.12122,
+      "lon": 6.82858
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "acsi"
+      },
+      "naturalSwimming": {
+        "value": true,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "bos",
+          "meer",
+          "rivier"
+        ],
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 162,
+        "source": "acsi",
+        "note": "106 toerplaatsen en 56 huuraccommodaties op 7 ha."
+      },
+      "distanceKm": {
+        "value": 542,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 385,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.8,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "operator": {
+        "value": "Flower Campings",
+        "source": "acsi",
+        "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8,
+        "scale": 10,
+        "count": 123,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/lotharingen/vosges/granges-sur-vologne/flower-camping-la-steniole-108532/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B48.12122%2C6.82858"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1212&longitude=6.8286&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab56d24522.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Glijbaan die in het buitenbad uitkomt",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab5a5f1f8c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab58d43a9b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Ligweide bij het overdekte zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab569177f9.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Zwemmen en spelen in de vijver",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab57493da0.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Zwemvijver met kampeerplaatsen aan het water",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab57115df8.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Suppen op de vijver",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab5844a13c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin bij de glijbanen",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab5b1a4c15.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderen op de trampoline",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab59da1060.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Voetballen op het speelveld",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab5959a455.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats in het bos",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab57f692d6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Sanitair aan de rand van het bos",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab59a2f2e6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Terras",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab591e0dfc.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Vijver tussen de bossen van de Vogezen",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/a/9/a/6a9ab5b9bde7b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Vijver met de camping op de achtergrond",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "europacamping-nommerlayen",
+    "name": "Europacamping Nommerlayen",
+    "country": "Luxemburg",
+    "region": "Luxemburg · Nommern",
+    "location": {
+      "lat": 49.78497,
+      "lon": 6.16514
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 424,
+        "source": "acsi",
+        "note": "385 toerplaatsen en 39 huuraccommodaties op 15 ha."
+      },
+      "distanceKm": {
+        "value": 275,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 220,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.6,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 11,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 8.5,
+        "scale": 10,
+        "count": 70,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/luxemburg/nommern/europacamping-nommerlayen-105341/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.78497%2C6.16514"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7850&longitude=6.1651&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935126e272ab.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad met uitschuifbare overkapping",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935127276c5c.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Waterspeeltuin voor kinderen",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935129db8e19.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Glijbaan bij het zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935128c02b60.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/693512bef08e8.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad met opblaasspeelgoed",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/693512b11c655.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbaden",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/693512adb3d8e.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Rodelbaan op de helling",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935127a3aecd.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Beachvolleybal",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/693512b48bce4.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderanimatie",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/69351287f0b1f.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Receptie en winkel",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/6935127ecd6f6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/69351276d3bfd.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats op het gras",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/69351285de358.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Uitzicht over het Mullerthal",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/5/693512a0cc8fb.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Rotsen in het Mullerthal",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "le-clos-de-balleroy",
+    "name": "Camping Le Clos de Balleroy",
+    "country": "Frankrijk",
+    "region": "Normandië · Balleroy",
+    "location": {
+      "lat": 49.18678,
+      "lon": -0.82458
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "swimShortsBan": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": false,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 48,
+        "source": "acsi",
+        "note": "16 toerplaatsen en 32 huuraccommodaties op 1.8 ha."
+      },
+      "distanceKm": {
+        "value": 620,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 410,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 22,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 11,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 9,
+        "scale": 10,
+        "count": 264,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/frankrijk/laag-normandie/calvados/balleroy/camping-le-clos-de-balleroy-118702/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.18678%2C-0.82458"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.1868&longitude=-0.8246&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/camping-le-clos-de-balleroy"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399df1d86d6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad met ligstoelen",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399df44bfbe.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399e0d455dc.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Zwembad tussen de velden",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399dfdacc40.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Springkussen",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399e02858fb.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Bar en snackbar",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399df9a165b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaatsen",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399e131f6f0.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kampeerplaats in de schaduw",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/9/69399e1732455.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Sanitair",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/14858/00001298956.jpg?width=800",
+        "caption": "Comfortpakket (1 tent/caravan of camper/1 auto/elektriciteit 10A)",
+        "category": "park",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/14858/00001299267.jpg?width=800",
+        "caption": "Stacaravan Lodge 77 Comfort Plus 2 slaapkamers - 30 m² + half overdekt terras",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/14858/00000813323.jpg?width=800",
+        "caption": "Stacaravan Eva 33 3 slaapkamers - 33 m² + halfoverdekt terras",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/14858/00001079937.jpg?width=800",
+        "caption": "Stacaravan Cabane Surfer 2 slaapkamers 25 m² + Half-schaduwrijk terras",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/14858/00000965082.jpg?width=800",
+        "caption": "Stacaravan Lodge 87 3 slaapkamers - 35 m² + half overdekt terras",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/14858/00001149026.jpg?width=800",
+        "caption": "Stacaravan Nest 29 -  2 kamers 30 m² +  half overdekt terras",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/14858/00000812394.jpg?width=800",
+        "caption": "Stacaravan Nirvana 4 slaapkamers - 40 m² + halfoverdekt terras",
+        "category": "accommodatie",
+        "source": "anwb-camping"
+      }
+    ]
+  },
+  {
+    "id": "kompas-nieuwpoort",
+    "name": "Kompas Camping Nieuwpoort",
+    "country": "België",
+    "region": "Belgische kust · Nieuwpoort",
+    "location": {
+      "lat": 51.13003,
+      "lon": 2.77219
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "acsi"
+      },
+      "beachDistanceKm": {
+        "value": 4,
+        "source": "acsi"
+      },
+      "landscape": {
+        "value": [
+          "meer"
+        ],
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPlayground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 1194,
+        "source": "acsi",
+        "note": "675 toerplaatsen, 445 vaste plaatsen en 74 huuraccommodaties op 23 ha."
+      },
+      "distanceKm": {
+        "value": 206,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 140,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 21.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 13,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "augSeaTempC": {
+        "value": 20.6,
+        "source": "zeewater-augustus",
+        "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "operator": {
+        "value": "Kompas Camping",
+        "source": "acsi",
+        "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.8,
+        "scale": 10,
+        "count": 44,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/belgie/west-vlaanderen/nieuwpoort/kompas-beach-resorts-nieuwpoort-101626/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B51.13003%2C2.77219"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.1300&longitude=2.7722&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "zeewater-augustus": {
+        "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
+        "url": "https://marine-api.open-meteo.com/v1/marine?latitude=51.1300&longitude=2.7722&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b590c9118.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Buitenbaden en kinderbad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5955c4ed.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Waterspeeltuin met paddenstoelfontein",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5d7222e6.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Lange glijbaan door het park",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5fdaf187.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kind komt uit de glijbaan",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5e9ce6c5.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Kinderbad met glijbaan",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5bd145aa.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Binnenkant van de glijbaan",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5a063ba1.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Woonkamer van een chalet",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5e369bfd.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Keuken en zithoek van een chalet",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5d33ca47.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Badkamer van een chalet",
+        "category": "accommodatie",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5a468e27.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Binnenspeeltuin",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5cc141cf.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Speeltuin in het zand",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5a8701b2.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Restaurant",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5b082cc1.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Supermarkt op de camping",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b598b9695.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Luchtfoto van de camping en de Spuikom",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/6931b5db43b18.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Chalets aan het water",
+        "category": "omgeving",
+        "source": "acsi"
+      }
+    ]
+  },
+  {
+    "id": "landal-warsberg",
+    "name": "Landal Camping Warsberg",
+    "country": "Duitsland",
+    "region": "Saar-Hunsrück · Saarburg",
+    "location": {
+      "lat": 49.62053,
+      "lon": 6.54258
+    },
+    "notes": "",
+    "facts": {
+      "pool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "outdoorPool": {
+        "value": false,
+        "source": "acsi"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "acsi"
+      },
+      "toddlerWaterPark": {
+        "value": true,
+        "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "acsi"
+      },
+      "dutchAnimation": {
+        "value": true,
+        "source": "acsi"
+      },
+      "playground": {
+        "value": true,
+        "source": "acsi"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "acsi"
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "acsi"
+      },
+      "pitchCount": {
+        "value": 652,
+        "source": "acsi",
+        "note": "460 toerplaatsen en 192 huuraccommodaties op 11 ha."
+      },
+      "distanceKm": {
+        "value": 319,
+        "source": "route"
+      },
+      "driveMinutes": {
+        "value": 250,
+        "source": "route",
+        "note": "Zonder pauzes en files, volgens OSRM."
+      },
+      "augMaxTempC": {
+        "value": 23.9,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024 (ERA5-heranalyse, raster van ongeveer 25 km)."
+      },
+      "augRainDays": {
+        "value": 11,
+        "source": "klimaat-augustus",
+        "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "operator": {
+        "value": "Landal GreenParks",
+        "source": "acsi",
+        "note": "De keten staat in de naam van de camping op ACSI Eurocampings."
+      }
+    },
+    "reviews": [
+      {
+        "source": "acsi",
+        "score": 7.9,
+        "scale": 10,
+        "count": 9,
+        "checked": "2026-12-07"
+      }
+    ],
+    "priceQuotes": {},
+    "sources": {
+      "acsi": {
+        "label": "ACSI Eurocampings · voorzieningen en reviews",
+        "url": "https://www.eurocampings.nl/duitsland/rijnland-palts/saarburg/landal-camping-warsberg-100161/"
+      },
+      "route": {
+        "label": "Autoroute vanaf Rijen",
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=51.589%2C4.919%3B49.62053%2C6.54258"
+      },
+      "klimaat-augustus": {
+        "label": "Open-Meteo · ERA5, augustus 2015–2024",
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.6205&longitude=6.5426&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      }
+    },
+    "photos": [
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141aa12387.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Glijbaan in het overdekte zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141e7b4048.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141ae2312d.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Luchtfoto van het centrum met het zwembad",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141b72a1e1.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Midgetgolf",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141bbe57fc.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Terras bij de speeltuin",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141cde1b1a.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Binnenspeelhal",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141c034402.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Sanitairgebouw",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141c9c32fc.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Camperplaats",
+        "category": "park",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141c531d80.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Zomerrodelbaan",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141e3d5d0a.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Stoeltjeslift naar de camping",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141d211c69.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Uitzicht over Saarburg",
+        "category": "omgeving",
+        "source": "acsi"
+      },
+      {
+        "src": "https://cdn.acsi.eu/6/9/3/1/693141b251c8b.jpg?impolicy=ec-redesign-detail-image",
+        "caption": "Luchtfoto van de camping op de heuvel",
+        "category": "omgeving",
+        "source": "acsi"
       }
     ]
   }
