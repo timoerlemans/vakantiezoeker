@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROTOTYPE · duels en gewichten</title>
+<style>
+  :root { font-family: Inter, system-ui, sans-serif; color: #23332d; --accent: #2e6048; --pale: #e5eee7; --line: #dce2dc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f2f4ef; }
+  main { max-width: 1180px; margin: 0 auto; padding: 24px 20px 60px; }
+  h1 { margin: 0 0 4px; font-size: 1.7rem; }
+  h2 { font-size: 1.05rem; margin: 0 0 10px; }
+  .intro { max-width: 75ch; color: #435149; margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; align-items: start; }
+  .panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 16px; }
+  .who { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+  .seg button { border: 1px solid var(--line); background: #fff; padding: 6px 12px; cursor: pointer; }
+  .seg button:first-child { border-radius: 99px 0 0 99px; } .seg button:last-child { border-radius: 0 99px 99px 0; }
+  .seg button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .duel { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; }
+  .side { border: 2px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+  .side img { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #ccc; }
+  .side .body { padding: 10px 12px; flex: 1; }
+  .side h3 { margin: 0; font-size: 1rem; } .side .where { font-size: .8rem; color: #62706a; margin: 0 0 8px; }
+  .side button.pick { margin: 0 12px 12px; padding: 10px; border: 0; border-radius: 10px; background: var(--accent); color: #fff; font-weight: 700; cursor: pointer; }
+  .vs { align-self: center; font-weight: 800; color: #62706a; }
+  .diff { list-style: none; padding: 0; margin: 0; font-size: .85rem; }
+  .diff li { display: flex; justify-content: space-between; gap: 6px; padding: 3px 0; border-bottom: 1px dashed var(--line); }
+  .diff li.better { color: #1d6a3e; font-weight: 600; } .diff li.better::after { content: " ▲"; }
+  .diff li.unk { color: #999; font-style: italic; }
+  .tie { display: block; margin: 10px auto 0; background: none; border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; cursor: pointer; }
+  .bars div { display: grid; grid-template-columns: 130px 1fr 44px; gap: 8px; align-items: center; margin: 5px 0; font-size: .9rem; }
+  .bar { height: 10px; background: var(--pale); border-radius: 5px; position: relative; overflow: hidden; }
+  .bar i { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
+  .bars input[type=range] { width: 100%; accent-color: var(--accent); }
+  .bars .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars .changed { color: #b05a00; font-weight: 700; }
+  ol.rank { margin: 0; padding-left: 22px; font-size: .9rem; } ol.rank li { margin: 4px 0; } ol.rank small { color: #62706a; }
+  .moved-up { color: #1d6a3e; } .moved-down { color: #b0332a; }
+  .note { font-size: .85rem; color: #435149; background: #fff8e6; border-radius: 10px; padding: 8px 12px; margin: 8px 0 0; }
+  .log { font-size: .8rem; color: #62706a; max-height: 160px; overflow: auto; margin: 0; padding-left: 18px; }
+  .free button, .steps button { margin: 3px 4px 3px 0; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 10px; }
+  .tabs button { border: 0; background: var(--pale); padding: 6px 10px; border-radius: 8px; cursor: pointer; font-size: .85rem; }
+  .tabs button.on { background: var(--accent); color: #fff; }
+  .steps button.next { border-color: var(--accent); background: var(--accent); color: #fff; }
+  .steps button:disabled { opacity: .45; cursor: default; }
+  .status { display: inline-block; padding: 2px 10px; border-radius: 99px; font-size: .8rem; font-weight: 700; background: #eee; }
+  .status.stable { background: #d8eedd; color: #1d4a33; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Duels en afgeleide gewichten <small style="font-size:.9rem;color:#b05a00">· PROTOTYPE</small></h1>
+  <p class="intro">
+    <b>De vraag:</b> als je alleen tussen twee gematchte campings kiest (“liever A of B?”), kan de app dan afleiden hoe zwaar jullie
+    <i>zwemmen, rijtijd, prijs, reviews, kinderen, accommodatie en weer</i> laten wegen, en daarmee alle matches rangschikken?
+    Hoeveel duels zijn genoeg, welke paren moet de app kiezen, en wat doet hij met een onbekende prijs?
+    Rechts zie je na elke keuze de gewichten en de ranglijst veranderen. Je kunt de gewichten ook zelf verschuiven.
+    De 15 campings hieronder spelen voor “matches”; de gegevens komen uit <code>campings.json</code>.
+  </p>
+  <div class="grid">
+    <section>
+      <div class="panel">
+        <div class="who">
+          <b>Deelnemer:</b>
+          <span class="seg" id="who"></span>
+          <span id="progress" style="margin-left:auto"></span>
+        </div>
+        <div id="duel"></div>
+      </div>
+      <div class="panel">
+        <h2>Zelf spelen</h2>
+        <div class="free" id="free"></div>
+      </div>
+      <div class="panel">
+        <h2>Scenario's</h2>
+        <div class="tabs" id="tabs"></div>
+        <div id="scenario"></div>
+      </div>
+    </section>
+    <section>
+      <div class="panel">
+        <h2>Gewichten <span id="which"></span></h2>
+        <div class="bars" id="weights"></div>
+        <p class="note" id="explain"></p>
+      </div>
+      <div class="panel">
+        <h2>Ranglijst <span id="stab"></span></h2>
+        <ol class="rank" id="rank"></ol>
+      </div>
+      <div class="panel">
+        <h2>Wat er gebeurde</h2>
+        <ol class="log" id="log"></ol>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+/* ===================== Logica: zuivere module, geen DOM ===================== */
+const Duels = (() => {
+  const CRITERIA = [
+    { key: "zwemmen", label: "Zwemmen" },
+    { key: "rijtijd", label: "Korte rijtijd" },
+    { key: "prijs", label: "Lage prijs" },
+    { key: "reviews", label: "Reviews" },
+    { key: "kinderen", label: "Kinderen" },
+    { key: "accommodatie", label: "Accommodatie" },
+    { key: "weer", label: "Warm weer" },
+  ];
+  const clamp = (x) => Math.max(0, Math.min(1, x));
+  const share = (vals) => { const known = vals.filter((v) => v !== null && v !== undefined); return known.length ? known.filter(Boolean).length / vals.length : null; };
+
+  // Elk criterium als getal 0..1 (hoger = beter) of null als onbekend.
+  function profile(c, ctx) {
+    const f = (k) => c.facts[k] ?? null;
+    const slides = f("slideCount") != null ? clamp(f("slideCount") / 8) : f("slides") === true ? 0.5 : f("slides") === false ? 0 : null;
+    const swimParts = [f("indoorPool"), f("heatedOutdoorPools"), f("toddlerWaterPark"), f("lazyRiver")];
+    const swimShare = share(swimParts);
+    const zwemmen = swimShare === null && slides === null ? null : 0.7 * (swimShare ?? 0.5) + 0.3 * (slides ?? 0.5);
+    const rijtijd = f("driveMinutes") == null ? null : clamp(1 - (f("driveMinutes") - 60) / (480 - 60));
+    const prijs = c.price == null ? null : clamp(1 - (c.price - ctx.minPrice) / (ctx.maxPrice - ctx.minPrice || 1));
+    const reviews = c.review == null ? null : clamp((c.review - 6.5) / (9 - 6.5));
+    const kinderen = share([f("kidsClub"), f("dutchAnimation"), f("playground"), f("indoorPlayground"), f("pettingZoo")]);
+    const accommodatie = share([f("mobileHome3Bedrooms"), f("airConditioning"), f("dishwasher"), f("coveredTerrace"), f("secondToilet")]);
+    const weer = f("augMaxTempC") == null ? null : clamp((f("augMaxTempC") - 20) / (26 - 20));
+    return { zwemmen, rijtijd, prijs, reviews, kinderen, accommodatie, weer };
+  }
+
+  function context(campings) {
+    const prices = campings.map((c) => c.price).filter((p) => p != null);
+    return { minPrice: Math.min(...prices), maxPrice: Math.max(...prices) };
+  }
+
+  // Onbekend telt als het gemiddelde van de bekende matches: geen straf, geen bonus.
+  function filled(profiles) {
+    const mean = {};
+    for (const { key } of CRITERIA) {
+      const known = profiles.map((p) => p[key]).filter((v) => v != null);
+      mean[key] = known.length ? known.reduce((a, b) => a + b, 0) / known.length : 0.5;
+    }
+    return profiles.map((p) => Object.fromEntries(CRITERIA.map(({ key }) => [key, p[key] ?? mean[key]])));
+  }
+
+  const utility = (w, x) => CRITERIA.reduce((s, { key }) => s + w[key] * x[key], 0);
+  const equal = () => Object.fromEntries(CRITERIA.map(({ key }) => [key, 1 / CRITERIA.length]));
+
+  // Bradley-Terry: P(A boven B) = σ(k · w·(xA − xB)), gewichten ≥ 0, som 1.
+  // Een zachte trek naar gelijke gewichten houdt het rustig bij weinig duels.
+  const K = 12, PRIOR = 0.6;
+  function fit(duels, X) {
+    let w = equal();
+    for (let it = 0; it < 400; it++) {
+      const g = Object.fromEntries(CRITERIA.map(({ key }) => [key, 0]));
+      for (const d of duels) {
+        if (d.winner == null) continue;
+        const [a, b] = d.winner === d.a ? [d.a, d.b] : [d.b, d.a];
+        const diff = Object.fromEntries(CRITERIA.map(({ key }) => [key, X[a][key] - X[b][key]]));
+        const p = 1 / (1 + Math.exp(-K * utility(w, diff)));
+        for (const { key } of CRITERIA) g[key] += (1 - p) * K * diff[key];
+      }
+      const eq = equal();
+      for (const { key } of CRITERIA) w[key] = Math.max(0.001, w[key] + 0.01 * (g[key] - PRIOR * 10 * (w[key] - eq[key])));
+      const sum = Object.values(w).reduce((a, b) => a + b, 0);
+      for (const k in w) w[k] /= sum;
+    }
+    return w;
+  }
+
+  function ranking(w, X, ids) {
+    return ids.map((id) => ({ id, score: utility(w, X[id]) })).sort((a, b) => b.score - a.score);
+  }
+
+  // Volgende paar: waar de app het minst zeker is én de campings echt verschillen.
+  function nextPair(duels, X, w, ids) {
+    const seen = new Set(duels.map((d) => [d.a, d.b].sort().join("|")));
+    const shown = {}; duels.forEach((d) => { shown[d.a] = (shown[d.a] ?? 0) + 1; shown[d.b] = (shown[d.b] ?? 0) + 1; });
+    let best = null;
+    for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) {
+      const [a, b] = [ids[i], ids[j]];
+      if (seen.has([a, b].sort().join("|"))) continue;
+      const diff = Object.fromEntries(CRITERIA.map(({ key }) => [key, X[a][key] - X[b][key]]));
+      const p = 1 / (1 + Math.exp(-K * utility(w, diff)));
+      const spread = CRITERIA.reduce((s, { key }) => s + Math.abs(diff[key]), 0);
+      const fresh = 1 / (1 + (shown[a] ?? 0) + (shown[b] ?? 0));
+      const value = (1 - Math.abs(2 * p - 1)) * spread * (0.5 + fresh);
+      if (!best || value > best.value) best = { a, b, value };
+    }
+    return best;
+  }
+
+  // Stabiel: de top 3 is drie duels op rij niet veranderd.
+  function stability(history) {
+    if (history.length < 4) return { stable: false, streak: 0 };
+    const key = (r) => r.slice(0, 3).map((x) => x.id).join(",");
+    let streak = 0;
+    for (let i = history.length - 1; i > 0 && key(history[i]) === key(history[i - 1]); i--) streak++;
+    return { stable: streak >= 3, streak };
+  }
+
+  // Samen: gemiddelde van beide deelnemers.
+  function together(wa, wb) { return Object.fromEntries(CRITERIA.map(({ key }) => [key, (wa[key] + wb[key]) / 2])); }
+
+  return { CRITERIA, profile, context, filled, fit, ranking, nextPair, stability, together, equal };
+})();
+
+/* ===================== Pagina: dunne schil om de module ===================== */
+const CAMPINGS = [{"id":"capfun-wondermolen","name":"Capfun De Wondermolen","region":"Noord-Brabant · Molenschot, Nederland","price":647,"review":8.8,"photo":"https://www.capfun.nl/photo/WONDERMOLEN/Web/grandes1280/01.webp","facts":{"distanceKm":4,"pool":true,"slides":true,"toddlerWaterPark":true,"heatedToddlerPool":true,"heatedOutdoorPools":true,"poolHeatingNotes":"Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.","mobileHome3Bedrooms":true,"airConditioning":true,"driveMinutes":5,"augMaxTempC":23.3,"augRainDays":13,"indoorPool":true,"outdoorPool":true,"dutchAnimation":true,"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["bos"],"operator":"Capfun","pitchCount":708,"poolHours":"Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–18.00.","maxGuests":6,"bedrooms":3,"floorAreaM2":28,"bathrooms":1,"coveredTerrace":true,"dishwasher":true,"kidsClubAges":"mini-club 4–6 jaar, kids-club 7–10 jaar","kidsClub":true,"freeWifi":true}},{"id":"capfun-ponderosa","name":"Capfun Ponderosa","region":"Noord-Brabant · Ulicoten, Nederland","price":538,"review":7.9,"photo":"https://www.capfun.nl/photo/PONDEROSA/Web/grandes1280/01.webp","facts":{"distanceKm":21,"pool":true,"slides":true,"toddlerWaterPark":true,"heatedToddlerPool":true,"heatedOutdoorPools":true,"poolHeatingNotes":"Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.","mobileHome3Bedrooms":true,"airConditioning":true,"driveMinutes":25,"augMaxTempC":23.4,"augRainDays":12,"indoorPool":true,"outdoorPool":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"restaurant":true,"supermarket":"op het terrein","operator":"Capfun","pitchCount":595,"poolHours":"Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–18.00.","wildWaterChannel":true,"kidsClubAges":"mini-club 4–6 jaar, kids-club 7–10 jaar","freeWifi":true}},{"id":"capfun-de-eikenhof","name":"Capfun De Eikenhof","region":"Overijssel · Paasloo, Nederland","price":492,"review":8.1,"photo":"https://www.capfun.nl/photo/DE_EIKENHOF/Web/grandes1280/01.webp","facts":{"distanceKm":180,"pool":true,"slides":true,"toddlerWaterPark":true,"poolHeatingNotes":"Capfun bevestigt dat minimaal één buitenzwembad verwarmd is. Verwarming van het peuterbad en de overige buitenbaden is niet bevestigd.","mobileHome3Bedrooms":true,"airConditioning":true,"driveMinutes":145,"augMaxTempC":22.3,"augRainDays":13,"indoorPool":true,"outdoorPool":true,"heatedToddlerPool":true,"naturalSwimming":true,"swimShortsBan":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["bos","meer"],"operator":"Capfun","pitchCount":365,"poolHours":"Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.","kidsClubAges":"kids-club 4–10 jaar","freeWifi":true,"maxGuests":6,"bedrooms":3,"floorAreaM2":29,"bathrooms":1,"coveredTerrace":true,"dishwasher":true}},{"id":"de-leistert","name":"Recreatiepark De Leistert","region":"Limburg · Roggel, Nederland","price":2181.5,"review":8.8,"photo":"https://www.leistert.nl/assets/uploads/Leistert.nl/Faciliteiten/Subtropisch-zwembad/_1200x630_crop_center-center_82_none/Subtropisch-Zwembad-28.jpg?mtime=1737724538","facts":{"distanceKm":95,"pool":true,"slides":true,"toddlerWaterPark":true,"heatedToddlerPool":true,"heatedOutdoorPools":true,"poolHeatingNotes":"Het kinderbad binnen en het buitengolfslagbad zijn verwarmd. De regionale VVV noemt voor het buitenbad medio mei tot begin september.","mobileHome3Bedrooms":true,"driveMinutes":80,"augMaxTempC":23.9,"augRainDays":12,"indoorPool":true,"outdoorPool":true,"naturalSwimming":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["meer"],"operator":"zelfstandig","pitchCount":1278,"wildWaterChannel":true,"wavePool":true,"lifeguard":true,"bedrooms":3,"bathrooms":1,"maxGuests":5}},{"id":"rcn-de-schotsman","name":"RCN de Schotsman","region":"Zeeland · Kamperland, Nederland","price":2394,"review":7.3,"photo":"https://cdn.acsi.eu/6/9/3/5/693509fc38f40.jpg?impolicy=ec-redesign-detail-image","facts":{"pool":true,"indoorPool":true,"outdoorPool":true,"heatedToddlerPool":true,"slides":true,"naturalSwimming":true,"beachDistanceKm":3,"landscape":["kust","meer"],"kidsClub":true,"dutchAnimation":true,"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","pitchCount":953,"distanceKm":117,"driveMinutes":100,"augMaxTempC":21.7,"augRainDays":14,"augSeaTempC":20.9,"operator":"RCN","toddlerWaterPark":true,"heatedOutdoorPools":true,"poolHeatingNotes":"Het openluchtbad gaat pas open vanaf een buitentemperatuur van 20 graden; het binnenbad heeft plaats voor maximaal 75 personen.","mobileHome3Bedrooms":true,"airConditioning":true,"maxGuests":6,"bedrooms":3,"bathrooms":1,"secondToilet":true,"dishwasher":true}},{"id":"capfun-la-mirabelle","name":"Capfun La Mirabelle","region":"Grand Est · Volstroff, Frankrijk","price":1106,"review":4.9,"photo":"https://www.capfun.nl/photo/MIRABELLE/Web/grandes1280/01.webp","facts":{"distanceKm":364,"pool":true,"slides":true,"toddlerWaterPark":true,"heatedToddlerPool":true,"heatedOutdoorPools":true,"poolHeatingNotes":"Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.","mobileHome3Bedrooms":true,"airConditioning":true,"driveMinutes":250,"augMaxTempC":25.2,"augRainDays":10,"indoorPool":true,"outdoorPool":true,"naturalSwimming":true,"swimShortsBan":true,"kidsClub":true,"dutchAnimation":false,"playground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["meer"],"operator":"Capfun","pitchCount":271,"poolHours":"Waterpark hoogseizoen 09.30–20.00, laagseizoen 09.30–19.30.","kidsClubAges":"mini-club 4–6 jaar, kids-club 7–10 jaar"}},{"id":"sandaya-les-alicourts","name":"Sandaya Les Alicourts","region":"Centre-Val de Loire · Pierrefitte-sur-Sauldre, Frankrijk","price":1305,"review":6.1,"photo":"https://www.pincamp.de/campsites/prn:campsite:les-alicourts-resort/images/Les-Alicourts-Resort---Poolbereich-auf-dem-Campingplatz-786db93c-171c-43d1-a732-530448ef0e46.jpg?auto=compress","facts":{"distanceKm":601,"pool":true,"slides":true,"toddlerWaterPark":true,"poolHeatingNotes":"Sandaya noemt een verwarmd buitenzwembad en een peuterbad. Verwarming van het peuterbad en van alle buitenbaden is niet afzonderlijk bevestigd.","mobileHome3Bedrooms":true,"airConditioning":true,"driveMinutes":405,"augMaxTempC":26,"augRainDays":8,"indoorPool":true,"outdoorPool":true,"heatedToddlerPool":true,"naturalSwimming":true,"swimShortsBan":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["bos","meer","rivier"],"operator":"Sandaya","pitchCount":639,"bedrooms":3,"maxGuests":6,"bathrooms":2}},{"id":"capfun-fredland","name":"Capfun Fredland","region":"Île-de-France · Tournan-en-Brie, Frankrijk","price":938,"review":null,"photo":"https://www.capfun.nl/photo/FREDLAND/Web/grandes1280/01.webp","facts":{"distanceKm":437,"pool":true,"slides":true,"toddlerWaterPark":true,"heatedToddlerPool":true,"heatedOutdoorPools":true,"poolHeatingNotes":"Het buitenzwembad en het buitenpeuterbad zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.","mobileHome3Bedrooms":true,"airConditioning":true,"driveMinutes":295,"augMaxTempC":25,"augRainDays":10,"indoorPool":true,"outdoorPool":true,"swimShortsBan":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["bos","meer"],"operator":"Capfun","pitchCount":203,"poolHours":"Waterpark hoogseizoen 09.30–20.00, laagseizoen 10.00–19.00.","maxGuests":6,"bedrooms":3,"floorAreaM2":29,"bathrooms":1,"dishwasher":true,"kidsClubAges":"mini-club 4–6 jaar, kids-club 7–10 jaar"}},{"id":"flower-les-aubepines","name":"Flower Camping Les Aubépines","region":"Somme · Le Crotoy, Frankrijk","price":725,"review":8.3,"photo":"https://cdn.acsi.eu/6/9/3/5/6935de155a104.jpg?impolicy=ec-redesign-detail-image","facts":{"pool":true,"indoorPool":true,"outdoorPool":true,"heatedToddlerPool":true,"toddlerWaterPark":true,"slides":true,"naturalSwimming":true,"swimShortsBan":true,"beachDistanceKm":2,"landscape":["kust"],"kidsClub":true,"dutchAnimation":false,"playground":true,"restaurant":true,"supermarket":"op het terrein","pitchCount":197,"distanceKm":376,"driveMinutes":255,"augMaxTempC":21.7,"augRainDays":13,"augSeaTempC":20,"operator":"Flower Campings","heatedOutdoorPools":true,"poolHeatingNotes":"Verwarmd buitenbad met waterglijbaan open van 15 juni tot 15 september; verwarmd overdekt bad van 26 maart tot 7 november.","mobileHome3Bedrooms":true,"maxGuests":6,"bedrooms":3,"floorAreaM2":35,"dishwasher":true,"coveredTerrace":false,"pettingZoo":true}},{"id":"capfun-de-fruithof","name":"Capfun De Fruithof","region":"Drenthe · Klijndijk, Nederland","price":612,"review":8.5,"photo":"https://www.capfun.nl/photo/FRUITHOF/Web/grandes1280/01.webp","facts":{"distanceKm":228,"pool":true,"slides":true,"toddlerWaterPark":true,"heatedToddlerPool":true,"heatedOutdoorPools":true,"poolHeatingNotes":"Twee buitenzwembaden en twee buitenpeuterbaden zijn verwarmd. Capfun vermeldt verwarming van Hemelvaart tot half september, zolang de camping geopend is.","mobileHome3Bedrooms":true,"airConditioning":true,"driveMinutes":175,"augMaxTempC":22.6,"augRainDays":14,"indoorPool":true,"outdoorPool":true,"naturalSwimming":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["meer"],"operator":"Capfun","pitchCount":478,"poolHours":"Waterpark hoogseizoen 10.00–20.00, laagseizoen 10.00–18.00.","kidsClubAges":"mini-club 4–6 jaar, kids-club 7–10 jaar"}},{"id":"sudsee-camp","name":"Südsee-Camp","region":"Nedersaksen · Wietzendorf, Duitsland","price":null,"review":8.7,"photo":"https://res.cloudinary.com/eurocamp/image/upload/c_fill,w_1536,g_auto/f_auto/q_auto:good/v1/24_GE019_homair_205300_rwpjm4.jpg?_a=BAVMn6E80","facts":{"distanceKm":486,"pool":true,"slides":true,"toddlerWaterPark":true,"poolHeatingNotes":"De camping toont een overdekt zwemparadijs en een zwemmeer. Een verwarmd peuterbad en verwarmde buitenbaden zijn niet afzonderlijk bevestigd.","driveMinutes":305,"augMaxTempC":23.6,"augRainDays":12,"indoorPool":false,"outdoorPool":true,"heatedToddlerPool":false,"naturalSwimming":true,"dutchAnimation":false,"playground":true,"indoorPlayground":false,"restaurant":true,"supermarket":"op het terrein","landscape":["bos","meer"],"operator":"zelfstandig","pitchCount":1508,"mobileHome3Bedrooms":true}},{"id":"auf-kengert","name":"Camping Auf Kengert","region":"Luxemburg · Larochette, Luxemburg","price":null,"review":8.3,"photo":"https://cdn.acsi.eu/6/9/3/7/6937129e508c6.jpg?impolicy=ec-redesign-detail-image","facts":{"pool":true,"indoorPool":false,"outdoorPool":true,"heatedToddlerPool":true,"landscape":["bos"],"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","pitchCount":203,"distanceKm":274,"driveMinutes":220,"augMaxTempC":23.5,"augRainDays":11,"toddlerWaterPark":true}},{"id":"europacamping-nommerlayen","name":"Europacamping Nommerlayen","region":"Luxemburg · Nommern, Luxemburg","price":null,"review":8.1,"photo":"https://cdn.acsi.eu/6/9/3/5/6935126e272ab.jpg?impolicy=ec-redesign-detail-image","facts":{"pool":true,"indoorPool":true,"outdoorPool":true,"heatedToddlerPool":true,"toddlerWaterPark":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"restaurant":true,"supermarket":"op het terrein","pitchCount":424,"distanceKm":275,"driveMinutes":220,"augMaxTempC":23.6,"augRainDays":11,"slides":true,"slideCount":2,"wildWaterChannel":true,"poolHeatingNotes":"Verwarmd 50-meterbad met schuifdak, een buitenspeelbad van 35 m doorsnee, een binnenspeelbad dat een paar uur per dag extra verwarmd wordt en een waterspeelbad. Open van 3 april tot 27 september (2026). Of het buitenspeelbad verwarmd is, staat er niet."}},{"id":"l-escapade","name":"Camping L’Escapade","region":"Normandië · Cahagnolles, Frankrijk","price":null,"review":8.2,"photo":"https://cdn.acsi.eu/6/9/3/6/6936945c9c1d0.jpg?impolicy=ec-redesign-detail-image","facts":{"pool":true,"indoorPool":true,"outdoorPool":false,"heatedToddlerPool":true,"slides":true,"swimShortsBan":true,"landscape":["meer","rivier"],"kidsClub":true,"dutchAnimation":false,"playground":true,"restaurant":true,"supermarket":"op het terrein","pitchCount":137,"distanceKm":617,"driveMinutes":410,"augMaxTempC":22,"augRainDays":11,"toddlerWaterPark":true,"pettingZoo":true}},{"id":"papillon-country-resort","name":"Papillon Country Resort","region":"Overijssel · Denekamp, Nederland","price":null,"review":6.8,"photo":"https://www.papilloncountryresort.com/files/box/small/Papillon-spotty-spray-park-klein.jpg","facts":{"distanceKm":212,"pool":true,"slides":true,"toddlerWaterPark":true,"poolHeatingNotes":"De aanbieder noemt een verwarmd zwembad met schuifdak, een apart peuterbad en een spraypark. Verwarming van het aparte peuterbad is niet bevestigd.","mobileHome3Bedrooms":true,"driveMinutes":170,"augMaxTempC":23.2,"augRainDays":13,"indoorPool":true,"outdoorPool":false,"heatedToddlerPool":true,"naturalSwimming":true,"kidsClub":true,"dutchAnimation":true,"playground":true,"indoorPlayground":true,"restaurant":true,"supermarket":"op het terrein","landscape":["meer"],"operator":"zelfstandig","pitchCount":322,"pettingZoo":true}}];
+const ctx = Duels.context(CAMPINGS);
+const RAW = Object.fromEntries(CAMPINGS.map((c) => [c.id, Duels.profile(c, ctx)]));
+const FILLED = Duels.filled(CAMPINGS.map((c) => RAW[c.id]));
+const X = Object.fromEntries(CAMPINGS.map((c, i) => [c.id, FILLED[i]]));
+const IDS = CAMPINGS.map((c) => c.id);
+const byId = Object.fromEntries(CAMPINGS.map((c) => [c.id, c]));
+const LABEL = Object.fromEntries(Duels.CRITERIA.map((c) => [c.key, c.label]));
+
+let S;
+function reset() {
+  S = { me: "jij", view: "jij", people: { jij: blank(), partner: blank() }, log: [] };
+  S.people.jij.pair = Duels.nextPair([], X, Duels.equal(), IDS);
+  S.people.partner.pair = Duels.nextPair([], X, Duels.equal(), IDS);
+}
+function blank() { return { duels: [], learned: Duels.equal(), manual: null, history: [], pair: null }; }
+const P = () => S.people[S.me];
+const weightsOf = (who) => who === "samen" ? Duels.together(eff("jij"), eff("partner")) : eff(who);
+const eff = (who) => S.people[who].manual ?? S.people[who].learned;
+
+function choose(side) {
+  const p = P(); const { a, b } = p.pair;
+  const winner = side === "a" ? a : side === "b" ? b : null;
+  p.duels.push({ a, b, winner });
+  const before = Duels.ranking(eff(S.me), X, IDS).map((r) => r.id);
+  p.learned = Duels.fit(p.duels, X);
+  p.history.push(Duels.ranking(p.learned, X, IDS));
+  p.pair = Duels.nextPair(p.duels, X, p.learned, IDS);
+  const top = Object.entries(p.learned).sort((x, y) => y[1] - x[1])[0];
+  S.log.push(`${S.me === "jij" ? "Jij" : "Partner"}: ${winner ? `${byId[winner].name} boven ${byId[winner === a ? b : a].name}` : `geen voorkeur tussen ${byId[a].name} en ${byId[b].name}`}. Zwaarst nu: ${LABEL[top[0]]} (${Math.round(top[1] * 100)}).`);
+  S.prev = before;
+  render();
+}
+// Kies automatisch de camping die beter scoort op één criterium (voor scenario's).
+function chooseBy(key) {
+  const { a, b } = P().pair;
+  const va = RAW[a][key], vb = RAW[b][key];
+  if (va == null || vb == null || Math.abs(va - vb) < 0.02) return choose("tie");
+  choose(va > vb ? "a" : "b");
+}
+function setManual(key, value) {
+  const p = S.people[S.view === "samen" ? S.me : S.view];
+  const w = { ...(p.manual ?? p.learned) };
+  const rest = 1 - value, others = Object.keys(w).filter((k) => k !== key);
+  const otherSum = others.reduce((s, k) => s + w[k], 0) || 1;
+  others.forEach((k) => (w[k] = (w[k] / otherSum) * rest));
+  w[key] = value;
+  S.prev = Duels.ranking(eff(S.view === "samen" ? S.me : S.view), X, IDS).map((r) => r.id);
+  p.manual = w;
+  S.log.push(`${LABEL[key]} handmatig op ${Math.round(value * 100)} gezet.`);
+  render();
+}
+function clearManual() { const p = S.people[S.view === "samen" ? S.me : S.view]; p.manual = null; S.log.push("Handmatige gewichten weggehaald."); render(); }
+function switchMe() { S.me = S.me === "jij" ? "partner" : "jij"; S.view = S.me; S.log.push(`Je bent nu ${S.me}.`); render(); }
+
+/* ---------- weergave ---------- */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
+function fmt(c, key) {
+  const f = c.facts;
+  switch (key) {
+    case "zwemmen": return [f.indoorPool && "binnenbad", f.slideCount ? `${f.slideCount} glijbanen` : f.slides && "glijbanen", f.lazyRiver && "lazy river", f.toddlerWaterPark && "peuterwaterpark"].filter(Boolean).join(", ") || (RAW[c.id].zwemmen == null ? "onbekend" : "weinig");
+    case "rijtijd": return f.driveMinutes == null ? "onbekend" : `${Math.floor(f.driveMinutes / 60)}u${String(f.driveMinutes % 60).padStart(2, "0")}`;
+    case "prijs": return c.price == null ? "onbekend" : `€${Math.round(c.price)}`;
+    case "reviews": return c.review == null ? "onbekend" : String(c.review).replace(".", ",");
+    case "weer": return f.augMaxTempC == null ? "onbekend" : `${String(f.augMaxTempC).replace(".", ",")}°`;
+    default: { const v = RAW[c.id][key]; return v == null ? "onbekend" : v >= 0.7 ? "veel" : v >= 0.4 ? "redelijk" : "weinig"; }
+  }
+}
+function side(id, other, which) {
+  const c = byId[id];
+  const rows = Duels.CRITERIA.map(({ key, label }) => {
+    const v = RAW[id][key], o = RAW[other][key];
+    const cls = v == null ? "unk" : o != null && v - o > 0.05 ? "better" : "";
+    return `<li class="${cls}"><span>${label}</span><span>${esc(fmt(c, key))}</span></li>`;
+  }).join("");
+  return `<div class="side"><img src="${esc(c.photo)}" alt=""><div class="body"><h3>${esc(c.name)}</h3><p class="where">${esc(c.region)}</p><ul class="diff">${rows}</ul></div><button class="pick" onclick="choose('${which}')">Liever deze</button></div>`;
+}
+
+function render() {
+  const p = P();
+  $("who").innerHTML = ["jij", "partner"].map((w) => `<button class="${S.me === w ? "on" : ""}" onclick="${S.me === w ? "" : "switchMe()"}">${w === "jij" ? "Jij" : "Partner"}</button>`).join("");
+  const n = p.duels.length, st = Duels.stability(p.history);
+  $("progress").innerHTML = `${n} duels · <span class="status ${st.stable ? "stable" : ""}">${st.stable ? "top 3 stabiel ✓" : n < 4 ? "nog te weinig duels" : `top 3 ${st.streak}× gelijk`}</span>`;
+  $("duel").innerHTML = p.pair
+    ? `<div class="duel">${side(p.pair.a, p.pair.b, "a")}<div class="vs">of</div>${side(p.pair.b, p.pair.a, "b")}</div><button class="tie" onclick="choose('tie')">Maakt me niet uit</button>`
+    : `<p>Alle paren gehad.</p>`;
+
+  // gewichten
+  const viewSel = ["jij", "partner", "samen"].map((v) => `<button class="${S.view === v ? "on" : ""}" onclick="S.view='${v}';render()">${v === "jij" ? "Jij" : v === "partner" ? "Partner" : "Samen"}</button>`).join("");
+  $("which").innerHTML = `<span class="seg" style="margin-left:8px;font-weight:400">${viewSel}</span>`;
+  const w = weightsOf(S.view);
+  const editable = S.view !== "samen";
+  const manual = editable && S.people[S.view].manual;
+  $("weights").innerHTML = Duels.CRITERIA.map(({ key, label }) => `<div><span>${label}</span>${editable
+    ? `<input type="range" min="0" max="0.6" step="0.01" value="${w[key].toFixed(2)}" onchange="setManual('${key}', +this.value)">`
+    : `<span class="bar"><i style="width:${Math.min(100, w[key] / 0.6 * 100)}%"></i></span>`}<span class="num ${manual ? "changed" : ""}">${Math.round(w[key] * 100)}</span></div>`).join("")
+    + (manual ? `<p><button class="tie" style="margin:6px 0 0" onclick="clearManual()">Terug naar afgeleide gewichten</button></p>` : "");
+  const sorted = Object.entries(w).sort((a, b) => b[1] - a[1]);
+  const times = (v) => (v * Duels.CRITERIA.length).toFixed(1).replace(".", ",");
+  const light = sorted.filter(([, v]) => v * Duels.CRITERIA.length < 0.5).map(([k]) => LABEL[k].toLowerCase());
+  const topOf = (who) => LABEL[Object.entries(eff(who)).sort((a, b) => b[1] - a[1])[0][0]].toLowerCase();
+  $("explain").innerHTML = S.view === "samen"
+    ? `Samen is het gemiddelde van jullie twee. Jij laat ${topOf("jij")} het zwaarst wegen, je partner ${topOf("partner")}.`
+    : `${LABEL[sorted[0][0]]} telt ${times(sorted[0][1])}× zo zwaar als gemiddeld${sorted[1][1] * 7 > 1.2 ? `, ${LABEL[sorted[1][0]].toLowerCase()} ${times(sorted[1][1])}×` : ""}.${light.length ? ` Telt bijna niet: ${light.join(", ")}.` : ""} ${manual ? "Je hebt de gewichten zelf aangepast." : n ? `Afgeleid uit ${n} duels.` : "Nog geen duels: alles telt even zwaar."}`;
+
+  // ranglijst
+  const r = Duels.ranking(w, X, IDS);
+  const prev = S.prev ?? r.map((x) => x.id);
+  $("rank").innerHTML = r.map(({ id, score }, i) => {
+    const was = prev.indexOf(id), move = was - i;
+    const contrib = Duels.CRITERIA.map(({ key }) => [key, w[key] * X[id][key]]).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([k]) => LABEL[k].toLowerCase()).join(" en ");
+    const unknown = Duels.CRITERIA.filter(({ key }) => RAW[id][key] == null).map(({ label }) => label.toLowerCase());
+    return `<li><b>${esc(byId[id].name)}</b> ${move > 0 ? `<span class="moved-up">▲${move}</span>` : move < 0 ? `<span class="moved-down">▼${-move}</span>` : ""}<br><small>${Math.round(score * 100)} punten · sterk in ${contrib}${unknown.length ? ` · onbekend: ${unknown.join(", ")}` : ""}</small></li>`;
+  }).join("");
+  $("stab").innerHTML = `<small style="font-weight:400;color:#62706a">(${S.view === "samen" ? "samen" : S.view})</small>`;
+  $("log").innerHTML = S.log.slice(-30).map((l) => `<li>${esc(l)}</li>`).join("");
+}
+
+/* ---------- vrij spelen ---------- */
+$("free").innerHTML = `
+  <button onclick="choose('a')">Kies links</button>
+  <button onclick="choose('b')">Kies rechts</button>
+  <button onclick="choose('tie')">Maakt niet uit</button>
+  <button onclick="chooseBy('zwemmen')">Kies beste zwembad</button>
+  <button onclick="chooseBy('rijtijd')">Kies kortste rit</button>
+  <button onclick="chooseBy('prijs')">Kies goedkoopste</button>
+  <button onclick="switchMe()">Wissel deelnemer</button>
+  <button onclick="reset();S.log.push('Opnieuw begonnen.');render()">Opnieuw</button>`;
+
+/* ---------- scenario's ---------- */
+const rep = (n, label, fn) => Array.from({ length: n }, (_, i) => ({ label: `${label} (${i + 1}/${n})`, run: fn }));
+const SCENARIOS = [
+  { name: "Zwembad boven alles", text: "Je kiest tien keer de camping met het beste zwembad. Let op: stijgt het gewicht van zwemmen duidelijk, en hoeveel duels duurt het voordat de top 3 stabiel is?", steps: rep(10, "Kies het beste zwembad", () => chooseBy("zwemmen")) },
+  { name: "Wisselvallig kiezen", text: "Je kiest afwisselend op zwembad en op rijtijd, zoals een echt mens die twijfelt. Let op: blijven de gewichten verdeeld, en wordt de ranglijst wel stabiel?", steps: Array.from({ length: 10 }, (_, i) => ({ label: `Kies op ${i % 2 ? "rijtijd" : "zwembad"} (${i + 1}/10)`, run: () => chooseBy(i % 2 ? "rijtijd" : "zwemmen") })) },
+  { name: "Onbekende prijs", text: "Van 5 van de 15 campings weten we de prijs niet; die tellen als gemiddeld geprijsd. Je kiest acht keer de goedkoopste. Let op: waar belanden de campings zonder prijs in de ranglijst? Is dat eerlijk?", steps: rep(8, "Kies de goedkoopste", () => chooseBy("prijs")) },
+  { name: "Jullie verschillen", text: "Jij kiest zes keer op zwembad, je partner zes keer op rijtijd. Kijk daarna bij de gewichten op ‘Samen’. Let op: welke ranglijst levert het gemiddelde op, en voelt dat als een compromis?", steps: [...rep(6, "Jij: kies het beste zwembad", () => chooseBy("zwemmen")), { label: "Wissel naar partner", run: switchMe }, ...rep(6, "Partner: kies de kortste rit", () => chooseBy("rijtijd")), { label: "Bekijk ‘Samen’", run: () => { S.view = "samen"; render(); } }] },
+  { name: "Zelf bijstellen", text: "Na zes duels op zwembad zet je prijs zelf hoger. Let op: hoe ver schuift de ranglijst, en is het duidelijk dat je de afgeleide gewichten hebt overschreven?", steps: [...rep(6, "Kies het beste zwembad", () => chooseBy("zwemmen")), { label: "Zet ‘Lage prijs’ op 40", run: () => setManual("prijs", 0.4) }, { label: "Terug naar afgeleide gewichten", run: clearManual }] },
+];
+let active = 0, stepAt = 0;
+function renderScenario() {
+  $("tabs").innerHTML = SCENARIOS.map((s, i) => `<button class="${i === active ? "on" : ""}" onclick="startScenario(${i})">${esc(s.name)}</button>`).join("");
+  const s = SCENARIOS[active];
+  $("scenario").innerHTML = `<p style="margin:0 0 8px;font-size:.9rem">${esc(s.text)}</p><div class="steps">${s.steps.map((st, i) => `<button class="${i === stepAt ? "next" : ""}" ${i === stepAt ? "" : "disabled"} onclick="runStep(${i})">${esc(st.label)}</button>`).join("")}</div>`;
+}
+function startScenario(i) { active = i; stepAt = 0; reset(); S.log.push(`Scenario “${SCENARIOS[i].name}” gestart.`); render(); renderScenario(); }
+function runStep(i) { SCENARIOS[active].steps[i].run(); stepAt = i + 1; renderScenario(); }
+
+reset(); render(); renderScenario();
+</script>
+</body>
+</html>
