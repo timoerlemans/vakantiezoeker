@@ -60,7 +60,18 @@
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .card { border: 0; padding: 0; text-align: left; background: #fff; border-radius: 16px; overflow: hidden; cursor: pointer; box-shadow: 0 1px 3px #0002; font: inherit; color: inherit; transition: transform .15s; }
   .card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px #0002; }
-  .card img, .card .ph { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; background: #cfd8d0; }
+  .card { cursor: default; display: flex; flex-direction: column; } .card:hover { transform: none; }
+  .car { position: relative; }
+  .track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .track::-webkit-scrollbar { display: none; }
+  .track img, .track .ph { flex: 0 0 100%; width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; background: #cfd8d0; scroll-snap-align: start; }
+  .car .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fffd; font-size: 1.3rem; cursor: pointer; box-shadow: 0 1px 4px #0003; }
+  .car .prev { left: 8px; } .car .next { right: 8px; }
+  .car .cap { position: absolute; left: 8px; bottom: 8px; background: #000a; color: #fff; font-size: .78rem; padding: 3px 9px; border-radius: 99px; }
+  .fixed { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: .95rem; }
+  .fixed span { white-space: nowrap; } .fixed .unk { color: #8a948f; }
+  .card .pick2 { margin: auto 14px 14px; padding: 12px; border: 0; border-radius: 12px; background: var(--accent); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  .chip i { display: block; font-style: normal; font-weight: 400; color: #8a948f; font-size: .8rem; }
   .card .t { display: block; padding: 12px 14px 14px; } .card b { display: block; font-size: 1.05rem; } .card small { color: #62706a; }
   .chips { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
   .chip { font-size: .88rem; padding: 5px 10px; border-radius: 8px; background: #f2f4ef; }
@@ -79,7 +90,14 @@
   .tweak div:last-child { border: 0; } .tweak em { color: #62706a; font-style: normal; font-size: .88rem; }
   .tweak button { height: 44px; border-radius: 10px; border: 1px solid var(--line); background: #fff; font-size: 1.2rem; cursor: pointer; }
   body:not(.lab) main { display: none; } body.lab #calm { display: none; }
-  @media (max-width: 560px) { .pair { grid-template-columns: 1fr; } }
+  #calm .sub { white-space: nowrap; } .dots { flex: 1 1 auto; min-width: 0; max-width: 260px; } .dots i { flex: 1 1 0; min-width: 0; max-width: 22px; } .pair { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  @media (max-width: 560px) {
+    #calm { padding: 14px 10px 40px; } .pair { gap: 8px; } #calm h2 { font-size: 1.35rem; }
+    .card .t { padding: 8px 9px 10px; } .card b { font-size: .92rem; } .card small { font-size: .75rem; }
+    .fixed { font-size: .82rem; gap: 2px 8px; } .chip { font-size: .76rem; padding: 4px 7px; } .chip i { font-size: .7rem; }
+    .car .nav { display: none; } .car .cap { font-size: .68rem; }
+    .card .pick2 { margin: auto 8px 8px; padding: 10px 6px; }
+  }
 </style>
 </head>
 <body>
@@ -299,6 +317,15 @@ function switchMe() { S.me = S.me === "jij" ? "partner" : "jij"; S.view = S.me; 
 /* ---------- weergave ---------- */
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
+const ITEMS = {
+  kinderen: [["kidsClub", "miniclub"], ["dutchAnimation", "NL animatie"], ["playground", "speeltuin"], ["indoorPlayground", "binnenspeeltuin"], ["pettingZoo", "kinderboerderij"]],
+  accommodatie: [["mobileHome3Bedrooms", "3 slaapkamers"], ["airConditioning", "airco"], ["dishwasher", "vaatwasser"], ["coveredTerrace", "overdekt terras"], ["secondToilet", "2e toilet"]],
+};
+function items(c, key) {
+  const yes = [], no = [];
+  for (const [k, label] of ITEMS[key]) { if (c.facts[k] === true) yes.push(label); else if (c.facts[k] === false) no.push(label); }
+  return { yes, no };
+}
 function fmt(c, key) {
   const f = c.facts;
   switch (key) {
@@ -307,7 +334,8 @@ function fmt(c, key) {
     case "prijs": return c.price == null ? "onbekend" : `€${Math.round(c.price)}`;
     case "reviews": return c.review == null ? "onbekend" : String(c.review).replace(".", ",");
     case "weer": return f.augMaxTempC == null ? "onbekend" : `${String(f.augMaxTempC).replace(".", ",")}°`;
-    default: { const v = RAW[c.id][key]; return v == null ? "onbekend" : v >= 0.7 ? "veel" : v >= 0.4 ? "redelijk" : "weinig"; }
+    case "kinderen": case "accommodatie": { const { yes, no } = items(c, key); return yes.length ? yes.join(", ") : no.length ? "niets hiervan" : "onbekend"; }
+    default: return "?";
   }
 }
 function side(id, other, which) {
@@ -397,16 +425,38 @@ let calm = { view: "duel", extraFrom: null };
 const firstName = (w) => (w === "jij" ? "Jij" : "Partner");
 function photo(c, cls = "") { return c.photo ? `<img src="${esc(c.photo)}" alt="" class="${cls}">` : `<div class="ph ${cls}"></div>`; }
 function differences(a, b) {
-  return Duels.CRITERIA.filter(({ key }) => RAW[a][key] != null && RAW[b][key] != null)
+  return Duels.CRITERIA.filter(({ key }) => key !== "reviews" && key !== "prijs" && RAW[a][key] != null && RAW[b][key] != null)
     .map(({ key }) => ({ key, d: RAW[a][key] - RAW[b][key] }))
     .filter(({ d }) => Math.abs(d) > 0.08)
     .sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).slice(0, 3);
 }
 const CHIP = { zwemmen: "Zwemmen", rijtijd: "Rijden", prijs: "Week", reviews: "Reviews", kinderen: "Voor kinderen", accommodatie: "Accommodatie", weer: "Augustus" };
+function carousel(c) {
+  const list = c.photos?.length ? c.photos : [{ src: "", category: "" }];
+  const imgs = list.map((ph) => ph.src ? `<img src="${esc(ph.src)}" alt="${esc(ph.category)}" loading="lazy">` : `<div class="ph"></div>`).join("");
+  const nav = list.length > 1 ? `<button class="nav prev" aria-label="vorige foto" onclick="slide(this,-1)">‹</button><button class="nav next" aria-label="volgende foto" onclick="slide(this,1)">›</button>` : "";
+  return `<div class="car"><div class="track" onscroll="capOf(this)">${imgs}</div>${nav}<span class="cap">${esc(list[0].category || "")} · 1/${list.length}</span></div>`;
+}
+function slide(btn, dir) { const t = btn.parentElement.querySelector(".track"); t.scrollBy({ left: dir * t.clientWidth, behavior: "smooth" }); }
+function capOf(t) {
+  if (!t.clientWidth) return;
+  const imgs = t.children, i = Math.min(imgs.length - 1, Math.round(t.scrollLeft / t.clientWidth));
+  t.parentElement.querySelector(".cap").textContent = `${imgs[i]?.alt || ""} · ${i + 1}/${imgs.length}`;
+}
+function chipText(c, key) {
+  if (key === "kinderen" || key === "accommodatie") {
+    const { yes, no } = items(c, key);
+    return `${CHIP[key]}: ${esc(yes.length ? yes.join(", ") : no.length ? "niets hiervan" : "onbekend")}${no.length ? `<i>geen ${esc(no.join(", "))}</i>` : ""}`;
+  }
+  return `${CHIP[key]}: ${esc(fmt(c, key))}`;
+}
 function card(id, diffs, sign, which) {
   const c = byId[id];
-  const chips = diffs.map(({ key, d }) => `<span class="chip ${d * sign > 0 ? "win" : ""}">${CHIP[key]}: ${esc(fmt(c, key))}</span>`).join("");
-  return `<button class="card" onclick="choose('${which}')">${photo(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small><span class="chips">${chips}</span></span></button>`;
+  const fixed = `<span class="fixed">
+    <span class="${c.review == null ? "unk" : ""}">★ ${c.review == null ? "geen reviews" : `${esc(fmt(c, "reviews"))} <small>(${c.reviewCount ? c.reviewCount.toLocaleString("nl-NL") : "?"} reviews)</small>`}</span>
+    <span class="${c.price == null ? "unk" : ""}">${c.price == null ? "prijs onbekend" : `€ ${Math.round(c.price).toLocaleString("nl-NL")} <small>per week</small>`}</span></span>`;
+  const chips = diffs.map(({ key, d }) => `<span class="chip ${d * sign > 0 ? "win" : ""}">${chipText(c, key)}</span>`).join("");
+  return `<div class="card">${carousel(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small>${fixed}<span class="chips">${chips}</span></span><button class="pick2" onclick="choose('${which}')">Liever deze</button></div>`;
 }
 function verdict(w) {
   const sorted = Object.entries(w).sort((a, b) => b[1] - a[1]);
