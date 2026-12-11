@@ -108,14 +108,17 @@
   /* kaart: één typografisch systeem */
   .card .t { font-size: .9rem; color: #23332d; }
   .card .t > b { font-size: 1.05rem; } .card .t > small { color: #6b7570; font-size: .9rem; }
-  .spec { display: grid; grid-template-columns: 92px 1fr; gap: 0 10px; margin: 12px 0 0; }
-  .spec dt, .spec dd { margin: 0; padding: 7px 0; border-top: 1px solid #eceeea; line-height: 1.4; }
+  .spec { display: flex; flex-direction: column; gap: 6px; margin: 12px 0 0; }
+  .spec > div { display: grid; grid-template-columns: 92px 1fr; gap: 0 10px; padding: 7px 10px; border-radius: 8px; background: #f2f4ef; line-height: 1.4; }
+  .spec dt, .spec dd { margin: 0; }
   .spec dt { color: #6b7570; }
-  .spec dd.b { font-weight: 700; }
   .spec .m { color: #6b7570; font-weight: 400; }
+  .spec > div.b { background: #d3eadb; color: #17432d; }
+  .spec > div.b dd { font-weight: 700; }
+  .spec > div.b dt, .spec > div.b .m { color: #3f6a52; }
   @media (max-width: 560px) {
     .card .t, .card .t > small { font-size: .78rem; } .card .t > b { font-size: .9rem; }
-    .spec { grid-template-columns: 1fr; } .spec dt { padding: 6px 0 0; } .spec dd { border: 0; padding: 0 0 6px; }
+    .spec > div { grid-template-columns: 1fr; padding: 6px 8px; }
   }
 </style>
 </head>
@@ -511,7 +514,7 @@ function card(id, which, other) {
   const rows = ROWS.map(([key, label]) => {
     const v = RAW[id][key], o = RAW[other][key];
     const better = v != null && o != null && v - o > 0.08;
-    return `<dt>${label}</dt><dd class="${better ? "b" : ""}">${rowValue(c, key)}</dd>`;
+    return `<div class="${better ? "b" : ""}"><dt>${label}</dt><dd>${rowValue(c, key)}</dd></div>`;
   }).join("");
   return `<div class="card">${carousel(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small><dl class="spec">${rows}</dl></span><button class="pick2" onclick="choose('${which}')">Liever deze</button></div>`;
 }
