@@ -104,6 +104,19 @@
     .car .nav { display: none; } .car .cap { font-size: .68rem; }
     .card .pick2 { margin: auto 8px 8px; padding: 10px 6px; }
   }
+
+  /* kaart: één typografisch systeem */
+  .card .t { font-size: .9rem; color: #23332d; }
+  .card .t > b { font-size: 1.05rem; } .card .t > small { color: #6b7570; font-size: .9rem; }
+  .spec { display: grid; grid-template-columns: 92px 1fr; gap: 0 10px; margin: 12px 0 0; }
+  .spec dt, .spec dd { margin: 0; padding: 7px 0; border-top: 1px solid #eceeea; line-height: 1.4; }
+  .spec dt { color: #6b7570; }
+  .spec dd.b { font-weight: 700; }
+  .spec .m { color: #6b7570; font-weight: 400; }
+  @media (max-width: 560px) {
+    .card .t, .card .t > small { font-size: .78rem; } .card .t > b { font-size: .9rem; }
+    .spec { grid-template-columns: 1fr; } .spec dt { padding: 6px 0 0; } .spec dd { border: 0; padding: 0 0 6px; }
+  }
 </style>
 </head>
 <body>
@@ -473,16 +486,34 @@ function swimRow(c, other) {
   return `<span class="swim">${mine.filter((x) => !(x.k === "lazy" && x.s !== "yes")).map((x) =>
     `<span class="${x.s === "yes" ? (theirs[x.k] !== "yes" ? "edge" : "") : x.s}" title="${x.s === "unk" ? "onbekend" : ""}">${esc(x.s === "unk" ? x.t + "?" : x.t)}</span>`).join("")}</span>`;
 }
-function card(id, diffs, sign, which, other) {
-  const c = byId[id], f = c.facts;
-  const drive = f.driveMinutes == null && f.distanceKm == null ? `<span class="unk">rijtijd onbekend</span>`
-    : `<span>Vanaf Rijen ${f.driveMinutes != null ? esc(fmt(c, "rijtijd")) : "?"} <small>(${f.distanceKm != null ? Math.round(f.distanceKm) + " km" : "? km"})</small></span>`;
-  const fixed = `<span class="fixed">
-    <span class="${c.review == null ? "unk" : ""}">★ ${c.review == null ? "geen reviews" : `${esc(fmt(c, "reviews"))} <small>(${c.reviewCount ? c.reviewCount.toLocaleString("nl-NL") : "?"} reviews)</small>`}</span>
-    <span class="${c.price == null ? "unk" : ""}">${c.price == null ? "prijs onbekend" : `€ ${Math.round(c.price).toLocaleString("nl-NL")} <small>per week</small>`}</span>
-    ${drive}</span>`;
-  const chips = diffs.map(({ key, d }) => `<span class="chip ${d * sign > 0 ? "win" : ""}">${chipText(c, key)}</span>`).join("");
-  return `<div class="card">${carousel(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small>${fixed}${swimRow(c, byId[other])}<span class="chips">${chips}</span></span><button class="pick2" onclick="choose('${which}')">Liever deze</button></div>`;
+// Eén regel per kenmerk, altijd dezelfde volgorde. Enige nadruk: de duidelijk betere waarde is vet.
+const ROWS = [["reviews", "Reviews"], ["prijs", "Prijs"], ["rijtijd", "Vanaf Rijen"], ["zwemmen", "Zwemmen"], ["kinderen", "Kinderen"], ["accommodatie", "Verblijf"], ["weer", "Augustus"]];
+function rowValue(c, key) {
+  const f = c.facts, muted = (t) => `<span class="m">${esc(t)}</span>`;
+  switch (key) {
+    case "reviews": return c.review == null ? muted("geen reviews") : `${esc(fmt(c, "reviews"))} ${muted(`· ${c.reviewCount ? c.reviewCount.toLocaleString("nl-NL") : "?"} reviews`)}`;
+    case "prijs": return c.price == null ? muted("onbekend") : `€ ${Math.round(c.price).toLocaleString("nl-NL")} ${muted("per week")}`;
+    case "rijtijd": return f.driveMinutes == null ? muted("onbekend") : `${esc(fmt(c, "rijtijd"))} ${muted(`· ${f.distanceKm != null ? Math.round(f.distanceKm) + " km" : "? km"}`)}`;
+    case "zwemmen": {
+      const all = swimItems(c), yes = all.filter((x) => x.s === "yes").map((x) => x.t);
+      const no = all.filter((x) => x.s === "no" && x.k !== "lazy").map((x) => x.t), unk = all.filter((x) => x.s === "unk" && x.k !== "lazy").map((x) => x.t);
+      return [yes.length ? esc(yes.join(", ")) : "", no.length ? muted(`geen ${no.join(", ")}`) : "", unk.length ? muted(`onbekend: ${unk.join(", ")}`) : ""].filter(Boolean).join("<br>");
+    }
+    case "kinderen": case "accommodatie": {
+      const { yes, no } = items(c, key);
+      return [yes.length ? esc(yes.join(", ")) : "", no.length ? muted(`geen ${no.join(", ")}`) : ""].filter(Boolean).join("<br>") || muted("onbekend");
+    }
+    case "weer": return f.augMaxTempC == null ? muted("onbekend") : `${esc(fmt(c, "weer"))} ${muted("max. gemiddeld")}`;
+  }
+}
+function card(id, which, other) {
+  const c = byId[id];
+  const rows = ROWS.map(([key, label]) => {
+    const v = RAW[id][key], o = RAW[other][key];
+    const better = v != null && o != null && v - o > 0.08;
+    return `<dt>${label}</dt><dd class="${better ? "b" : ""}">${rowValue(c, key)}</dd>`;
+  }).join("");
+  return `<div class="card">${carousel(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small><dl class="spec">${rows}</dl></span><button class="pick2" onclick="choose('${which}')">Liever deze</button></div>`;
 }
 function verdict(w) {
   const sorted = Object.entries(w).sort((a, b) => b[1] - a[1]);
@@ -509,7 +540,7 @@ function renderCalm() {
     const { a, b } = p.pair, diffs = differences(a, b);
     const dots = Array.from({ length: GOAL }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("");
     html += `<h2>Waar ga je liever heen?</h2><p class="sub" style="display:flex;gap:10px;align-items:center"><span class="dots">${dots}</span> ${n < GOAL ? `nog ongeveer ${GOAL - n}` : "bijna klaar"}</p>
-      <div class="pair">${card(a, diffs, 1, "a", b)}${card(b, diffs, -1, "b", a)}</div>
+      <div class="pair">${card(a, "a", b)}${card(b, "b", a)}</div>
       <p class="center"><button class="link" onclick="choose('tie')">Maakt me niet uit</button></p>`;
   } else {
     const w = eff(S.me), r = Duels.ranking(w, X, IDS).slice(0, 3);
