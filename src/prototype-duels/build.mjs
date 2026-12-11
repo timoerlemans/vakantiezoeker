@@ -39,7 +39,9 @@ if (at > 0) {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 560, height: 420 } });
   const shot = async (url) => {
-    await p.setContent(`<body style="margin:0"><img id=i src="${url}" style="width:560px;height:420px;object-fit:cover;display:block"></body>`);
+    if (!/^https?:\/\//.test(url)) return "";
+    await p.setContent(`<body style="margin:0"><img id=i style="width:560px;height:420px;object-fit:cover;display:block"></body>`);
+    await p.$eval("#i", (i, u) => { i.src = u; }, url);
     await p.waitForFunction(() => document.getElementById("i").complete, null, { timeout: 15000 });
     if (!(await p.$eval("#i", (i) => i.naturalWidth > 0))) return "";
     return "data:image/jpeg;base64," + (await p.screenshot({ type: "jpeg", quality: 62 })).toString("base64");
