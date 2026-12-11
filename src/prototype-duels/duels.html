@@ -71,6 +71,11 @@
   .fixed { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: .95rem; }
   .fixed span { white-space: nowrap; } .fixed .unk { color: #8a948f; }
   .card .pick2 { margin: auto 14px 14px; padding: 12px; border: 0; border-radius: 12px; background: var(--accent); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  .swim { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+  .swim span { font-size: .82rem; padding: 3px 8px; border-radius: 99px; background: #e3f0f6; color: #14455c; }
+  .swim span.no { background: none; color: #8a948f; text-decoration: line-through; }
+  .swim span.unk { background: none; color: #8a948f; border: 1px dashed #c5ccc8; }
+  .swim span.edge { font-weight: 700; box-shadow: inset 0 0 0 1.5px #14455c; }
   .chip i { display: block; font-style: normal; font-weight: 400; color: #8a948f; font-size: .8rem; }
   .card .t { display: block; padding: 12px 14px 14px; } .card b { display: block; font-size: 1.05rem; } .card small { color: #62706a; }
   .chips { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
@@ -92,6 +97,7 @@
   body:not(.lab) main { display: none; } body.lab #calm { display: none; }
   #calm .sub { white-space: nowrap; } .dots { flex: 1 1 auto; min-width: 0; max-width: 260px; } .dots i { flex: 1 1 0; min-width: 0; max-width: 22px; } .pair { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
   @media (max-width: 560px) {
+    .swim span { font-size: .7rem; padding: 2px 6px; }
     #calm { padding: 14px 10px 40px; } .pair { gap: 8px; } #calm h2 { font-size: 1.35rem; }
     .card .t { padding: 8px 9px 10px; } .card b { font-size: .92rem; } .card small { font-size: .75rem; }
     .fixed { font-size: .82rem; gap: 2px 8px; } .chip { font-size: .76rem; padding: 4px 7px; } .chip i { font-size: .7rem; }
@@ -424,11 +430,10 @@ const GOAL = 10;
 let calm = { view: "duel", extraFrom: null };
 const firstName = (w) => (w === "jij" ? "Jij" : "Partner");
 function photo(c, cls = "") { return c.photo ? `<img src="${esc(c.photo)}" alt="" class="${cls}">` : `<div class="ph ${cls}"></div>`; }
+// Alle overige kenmerken, altijd in dezelfde volgorde; d > 0.08 betekent duidelijk beter.
 function differences(a, b) {
-  return Duels.CRITERIA.filter(({ key }) => key !== "reviews" && key !== "prijs" && RAW[a][key] != null && RAW[b][key] != null)
-    .map(({ key }) => ({ key, d: RAW[a][key] - RAW[b][key] }))
-    .filter(({ d }) => Math.abs(d) > 0.08)
-    .sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).slice(0, 3);
+  return Duels.CRITERIA.filter(({ key }) => !["reviews", "prijs", "zwemmen", "rijtijd"].includes(key))
+    .map(({ key }) => ({ key, d: RAW[a][key] != null && RAW[b][key] != null && Math.abs(RAW[a][key] - RAW[b][key]) > 0.08 ? RAW[a][key] - RAW[b][key] : 0 }));
 }
 const CHIP = { zwemmen: "Zwemmen", rijtijd: "Rijden", prijs: "Week", reviews: "Reviews", kinderen: "Voor kinderen", accommodatie: "Accommodatie", weer: "Augustus" };
 function carousel(c) {
@@ -450,13 +455,34 @@ function chipText(c, key) {
   }
   return `${CHIP[key]}: ${esc(fmt(c, key))}`;
 }
-function card(id, diffs, sign, which) {
-  const c = byId[id];
+function swimItems(c) {
+  const f = c.facts, yn = (v) => (v === true ? "yes" : v === false ? "no" : "unk");
+  const slides = f.slideCount ? { s: "yes", t: `${f.slideCount} glijbanen` } : { s: yn(f.slides), t: "glijbanen" };
+  return [
+    { k: "binnen", s: yn(f.indoorPool), t: "binnenbad" },
+    { k: "buiten", s: yn(f.outdoorPool), t: "buitenbad" },
+    { k: "warm", s: yn(f.heatedOutdoorPools), t: "buitenbaden verwarmd" },
+    { k: "glij", ...slides },
+    { k: "peuter", s: yn(f.heatedToddlerPool), t: "peuterbad verwarmd" },
+    { k: "park", s: yn(f.toddlerWaterPark), t: "peuterwaterpark" },
+    { k: "lazy", s: yn(f.lazyRiver), t: "lazy river" },
+  ];
+}
+function swimRow(c, other) {
+  const mine = swimItems(c), theirs = Object.fromEntries(swimItems(other).map((x) => [x.k, x.s]));
+  return `<span class="swim">${mine.filter((x) => !(x.k === "lazy" && x.s !== "yes")).map((x) =>
+    `<span class="${x.s === "yes" ? (theirs[x.k] !== "yes" ? "edge" : "") : x.s}" title="${x.s === "unk" ? "onbekend" : ""}">${esc(x.s === "unk" ? x.t + "?" : x.t)}</span>`).join("")}</span>`;
+}
+function card(id, diffs, sign, which, other) {
+  const c = byId[id], f = c.facts;
+  const drive = f.driveMinutes == null && f.distanceKm == null ? `<span class="unk">rijtijd onbekend</span>`
+    : `<span>Vanaf Rijen ${f.driveMinutes != null ? esc(fmt(c, "rijtijd")) : "?"} <small>(${f.distanceKm != null ? Math.round(f.distanceKm) + " km" : "? km"})</small></span>`;
   const fixed = `<span class="fixed">
     <span class="${c.review == null ? "unk" : ""}">★ ${c.review == null ? "geen reviews" : `${esc(fmt(c, "reviews"))} <small>(${c.reviewCount ? c.reviewCount.toLocaleString("nl-NL") : "?"} reviews)</small>`}</span>
-    <span class="${c.price == null ? "unk" : ""}">${c.price == null ? "prijs onbekend" : `€ ${Math.round(c.price).toLocaleString("nl-NL")} <small>per week</small>`}</span></span>`;
+    <span class="${c.price == null ? "unk" : ""}">${c.price == null ? "prijs onbekend" : `€ ${Math.round(c.price).toLocaleString("nl-NL")} <small>per week</small>`}</span>
+    ${drive}</span>`;
   const chips = diffs.map(({ key, d }) => `<span class="chip ${d * sign > 0 ? "win" : ""}">${chipText(c, key)}</span>`).join("");
-  return `<div class="card">${carousel(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small>${fixed}<span class="chips">${chips}</span></span><button class="pick2" onclick="choose('${which}')">Liever deze</button></div>`;
+  return `<div class="card">${carousel(c)}<span class="t"><b>${esc(c.name)}</b><small>${esc(c.region)}</small>${fixed}${swimRow(c, byId[other])}<span class="chips">${chips}</span></span><button class="pick2" onclick="choose('${which}')">Liever deze</button></div>`;
 }
 function verdict(w) {
   const sorted = Object.entries(w).sort((a, b) => b[1] - a[1]);
@@ -483,7 +509,7 @@ function renderCalm() {
     const { a, b } = p.pair, diffs = differences(a, b);
     const dots = Array.from({ length: GOAL }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("");
     html += `<h2>Waar ga je liever heen?</h2><p class="sub" style="display:flex;gap:10px;align-items:center"><span class="dots">${dots}</span> ${n < GOAL ? `nog ongeveer ${GOAL - n}` : "bijna klaar"}</p>
-      <div class="pair">${card(a, diffs, 1, "a")}${card(b, diffs, -1, "b")}</div>
+      <div class="pair">${card(a, diffs, 1, "a", b)}${card(b, diffs, -1, "b", a)}</div>
       <p class="center"><button class="link" onclick="choose('tie')">Maakt me niet uit</button></p>`;
   } else {
     const w = eff(S.me), r = Duels.ranking(w, X, IDS).slice(0, 3);
