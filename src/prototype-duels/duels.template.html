@@ -120,6 +120,18 @@
     .card .t, .card .t > small { font-size: .78rem; } .card .t > b { font-size: .9rem; }
     .spec > div { grid-template-columns: 1fr; padding: 6px 8px; }
   }
+
+  /* regels van beide kaarten lopen gelijk: elke kaart is een subgrid over 11 rijen */
+  .pair { grid-template-rows: repeat(11, auto); row-gap: 0; }
+  .card { display: grid; grid-row: span 11; grid-template-rows: subgrid; row-gap: 6px; padding-bottom: 14px; }
+  .card .t, .card .spec { display: contents; }
+  .card .t > b { margin: 8px 14px 0; } .card .t > small { margin: -6px 14px 6px; }
+  .card .spec > div { margin: 0 14px; align-content: start; } .card .t > b { align-self: end; }
+  .card .pick2 { margin: 8px 14px 0; align-self: end; }
+  @media (max-width: 560px) {
+    .card { padding-bottom: 8px; } .card .t > b { margin: 6px 8px 0; } .card .t > small { margin: -6px 8px 4px; }
+    .card .spec > div { margin: 0 8px; } .card .pick2 { margin: 6px 8px 0; }
+  }
 </style>
 </head>
 <body>
