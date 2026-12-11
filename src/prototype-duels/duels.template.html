@@ -85,7 +85,12 @@
   .top3 { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 10px; }
   .top3 li { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: center; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px #0002; }
   .top3 img, .top3 .ph { width: 96px; height: 72px; object-fit: cover; background: #cfd8d0; }
-  .top3 small { color: #62706a; display: block; }
+  .top3 small { color: #62706a; display: block; line-height: 1.4; } .top3 li > span { padding: 8px 12px 8px 0; }
+  .top3 li { align-items: start; } .top3 img, .top3 .ph { height: 100%; min-height: 72px; }
+  .whois { display: grid; gap: 10px; margin: 0 0 18px; }
+  .whois button { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border: 0; border-radius: 14px; background: #fff; box-shadow: 0 1px 3px #0002; font: inherit; cursor: pointer; text-align: left; }
+  .whois b { font-size: 1.2rem; } .whois small { color: #6b7570; }
+  .whois button:hover { background: #f2f4ef; }
   .say { font-size: 1.05rem; background: #fff; border-radius: 14px; padding: 14px 16px; margin: 0 0 14px; }
   .actions { display: flex; flex-wrap: wrap; gap: 8px; }
   .btn { padding: 11px 18px; border-radius: 99px; border: 1px solid var(--accent); background: #fff; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
@@ -95,7 +100,7 @@
   .tweak div:last-child { border: 0; } .tweak em { color: #62706a; font-style: normal; font-size: .88rem; }
   .tweak button { height: 44px; border-radius: 10px; border: 1px solid var(--line); background: #fff; font-size: 1.2rem; cursor: pointer; }
   body:not(.lab) main { display: none; } body.lab #calm { display: none; }
-  #calm .sub { white-space: nowrap; } .dots { flex: 1 1 auto; min-width: 0; max-width: 260px; } .dots i { flex: 1 1 0; min-width: 0; max-width: 22px; } .pair { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  #calm .sub:has(.dots) { white-space: nowrap; } .dots { flex: 1 1 auto; min-width: 0; max-width: 260px; } .dots i { flex: 1 1 0; min-width: 0; max-width: 22px; } .pair { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
   @media (max-width: 560px) {
     .swim span { font-size: .7rem; padding: 2px 6px; }
     #calm { padding: 14px 10px 40px; } .pair { gap: 8px; } #calm h2 { font-size: 1.35rem; }
@@ -286,10 +291,23 @@ const Duels = (() => {
     return { stable: streak >= 3, streak };
   }
 
-  // Samen: gemiddelde van beide deelnemers.
-  function together(wa, wb) { return Object.fromEntries(CRITERIA.map(({ key }) => [key, (wa[key] + wb[key]) / 2])); }
+  // Samen, eerlijk: elke deelnemer geeft elke camping een cijfer 0..1 binnen de eigen ranglijst
+  // (beste = 1, slechtste = 0). De groep rangschikt op het laagste cijfer, dus op wie hem het minst
+  // ziet zitten; bij gelijkspel telt het gemiddelde. Zo wint nooit een camping die één van jullie slecht vindt.
+  function together(weightsList, X, ids) {
+    const per = weightsList.map((w) => {
+      const r = ranking(w, X, ids), hi = r[0].score, lo = r.at(-1).score;
+      return Object.fromEntries(r.map(({ id, score }, i) => [id, { grade: (score - lo) / (hi - lo || 1), place: i + 1 }]));
+    });
+    return ids.map((id) => {
+      const grades = per.map((m) => m[id].grade);
+      const min = Math.min(...grades), mean = grades.reduce((a, b) => a + b, 0) / grades.length;
+      return { id, score: min + 0.001 * mean, min, mean, places: per.map((m) => m[id].place) };
+    }).sort((a, b) => b.score - a.score);
+  }
+  const average = (ws) => Object.fromEntries(CRITERIA.map(({ key }) => [key, ws.reduce((s, w) => s + w[key], 0) / ws.length]));
 
-  return { CRITERIA, profile, context, filled, fit, ranking, nextPair, stability, together, equal };
+  return { CRITERIA, profile, context, filled, fit, ranking, nextPair, stability, together, average, equal };
 })();
 
 /* ===================== Pagina: dunne schil om de module ===================== */
@@ -302,15 +320,20 @@ const IDS = CAMPINGS.map((c) => c.id);
 const byId = Object.fromEntries(CAMPINGS.map((c) => [c.id, c]));
 const LABEL = Object.fromEntries(Duels.CRITERIA.map((c) => [c.key, c.label]));
 
+const PEOPLE = /*PEOPLE*/["Sam", "Noor", "Mees"];
+const NAME = Object.fromEntries(PEOPLE.map((n, i) => [`p${i}`, n]));
+const PIDS = Object.keys(NAME);
 let S;
 function reset() {
-  S = { me: "jij", view: "jij", people: { jij: blank(), partner: blank() }, log: [] };
-  S.people.jij.pair = Duels.nextPair([], X, Duels.equal(), IDS);
-  S.people.partner.pair = Duels.nextPair([], X, Duels.equal(), IDS);
+  S = { me: PIDS[0], view: PIDS[0], people: Object.fromEntries(PIDS.map((id) => [id, blank()])), log: [] };
+  for (const id of PIDS) S.people[id].pair = Duels.nextPair([], X, Duels.equal(), IDS);
 }
-function blank() { return { duels: [], learned: Duels.equal(), manual: null, history: [], pair: null }; }
+function blank() { return { duels: [], learned: Duels.equal(), manual: null, history: [], pair: null, finished: false }; }
 const P = () => S.people[S.me];
-const weightsOf = (who) => who === "samen" ? Duels.together(eff("jij"), eff("partner")) : eff(who);
+// Wie meetelt voor samen: iedereen die al gekozen heeft (in de echte app: wie klaar is).
+const voters = () => PIDS.filter((id) => S.people[id].duels.length);
+const weightsOf = (who) => who === "samen" ? Duels.average((voters().length ? voters() : PIDS).map(eff)) : eff(who);
+const rankOf = (who) => who === "samen" ? Duels.together((voters().length ? voters() : PIDS).map(eff), X, IDS) : Duels.ranking(eff(who), X, IDS);
 const eff = (who) => S.people[who].manual ?? S.people[who].learned;
 
 function choose(side) {
@@ -322,7 +345,7 @@ function choose(side) {
   p.history.push(Duels.ranking(p.learned, X, IDS));
   p.pair = Duels.nextPair(p.duels, X, p.learned, IDS);
   const top = Object.entries(p.learned).sort((x, y) => y[1] - x[1])[0];
-  S.log.push(`${S.me === "jij" ? "Jij" : "Partner"}: ${winner ? `${byId[winner].name} boven ${byId[winner === a ? b : a].name}` : `geen voorkeur tussen ${byId[a].name} en ${byId[b].name}`}. Zwaarst nu: ${LABEL[top[0]]} (${Math.round(top[1] * 100)}).`);
+  S.log.push(`${NAME[S.me]}: ${winner ? `${byId[winner].name} boven ${byId[winner === a ? b : a].name}` : `geen voorkeur tussen ${byId[a].name} en ${byId[b].name}`}. Zwaarst nu: ${LABEL[top[0]]} (${Math.round(top[1] * 100)}).`);
   S.prev = before;
   render();
 }
@@ -346,7 +369,7 @@ function setManual(key, value) {
   render();
 }
 function clearManual() { const p = S.people[S.view === "samen" ? S.me : S.view]; p.manual = null; S.log.push("Handmatige gewichten weggehaald."); render(); }
-function switchMe() { S.me = S.me === "jij" ? "partner" : "jij"; S.view = S.me; S.log.push(`Je bent nu ${S.me}.`); render(); }
+function switchMe(id) { S.me = id ?? PIDS[(PIDS.indexOf(S.me) + 1) % PIDS.length]; S.view = S.me; S.log.push(`Nu kiest ${NAME[S.me]}.`); render(); }
 
 /* ---------- weergave ---------- */
 const $ = (id) => document.getElementById(id);
@@ -384,7 +407,7 @@ function side(id, other, which) {
 
 function render() {
   const p = P();
-  $("who").innerHTML = ["jij", "partner"].map((w) => `<button class="${S.me === w ? "on" : ""}" onclick="${S.me === w ? "" : "switchMe()"}">${w === "jij" ? "Jij" : "Partner"}</button>`).join("");
+  $("who").innerHTML = PIDS.map((w) => `<button class="${S.me === w ? "on" : ""}" onclick="switchMe('${w}')">${esc(NAME[w])}</button>`).join("");
   const n = p.duels.length, st = Duels.stability(p.history);
   $("progress").innerHTML = `${n} duels · <span class="status ${st.stable ? "stable" : ""}">${st.stable ? "top 3 stabiel ✓" : n < 4 ? "nog te weinig duels" : `top 3 ${st.streak}× gelijk`}</span>`;
   $("duel").innerHTML = p.pair
@@ -392,7 +415,7 @@ function render() {
     : `<p>Alle paren gehad.</p>`;
 
   // gewichten
-  const viewSel = ["jij", "partner", "samen"].map((v) => `<button class="${S.view === v ? "on" : ""}" onclick="S.view='${v}';render()">${v === "jij" ? "Jij" : v === "partner" ? "Partner" : "Samen"}</button>`).join("");
+  const viewSel = [...PIDS, "samen"].map((v) => `<button class="${S.view === v ? "on" : ""}" onclick="S.view='${v}';render()">${v === "samen" ? "Samen" : esc(NAME[v])}</button>`).join("");
   $("which").innerHTML = `<span class="seg" style="margin-left:8px;font-weight:400">${viewSel}</span>`;
   const w = weightsOf(S.view);
   const editable = S.view !== "samen";
@@ -406,19 +429,19 @@ function render() {
   const light = sorted.filter(([, v]) => v * Duels.CRITERIA.length < 0.5).map(([k]) => LABEL[k].toLowerCase());
   const topOf = (who) => LABEL[Object.entries(eff(who)).sort((a, b) => b[1] - a[1])[0][0]].toLowerCase();
   $("explain").innerHTML = S.view === "samen"
-    ? `Samen is het gemiddelde van jullie twee. Jij laat ${topOf("jij")} het zwaarst wegen, je partner ${topOf("partner")}.`
+    ? `De balken tonen het gemiddelde, maar de ranglijst niet: samen rangschikt op wie een camping het minst ziet zitten. ${(voters().length ? voters() : PIDS).map((id) => `${esc(NAME[id])} laat ${topOf(id)} het zwaarst wegen`).join(", ")}.`
     : `${LABEL[sorted[0][0]]} telt ${times(sorted[0][1])}× zo zwaar als gemiddeld${sorted[1][1] * 7 > 1.2 ? `, ${LABEL[sorted[1][0]].toLowerCase()} ${times(sorted[1][1])}×` : ""}.${light.length ? ` Telt bijna niet: ${light.join(", ")}.` : ""} ${manual ? "Je hebt de gewichten zelf aangepast." : n ? `Afgeleid uit ${n} duels.` : "Nog geen duels: alles telt even zwaar."}`;
 
   // ranglijst
-  const r = Duels.ranking(w, X, IDS);
+  const r = rankOf(S.view);
   const prev = S.prev ?? r.map((x) => x.id);
   $("rank").innerHTML = r.map(({ id, score }, i) => {
     const was = prev.indexOf(id), move = was - i;
     const contrib = Duels.CRITERIA.map(({ key }) => [key, w[key] * X[id][key]]).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([k]) => LABEL[k].toLowerCase()).join(" en ");
     const unknown = Duels.CRITERIA.filter(({ key }) => RAW[id][key] == null).map(({ label }) => label.toLowerCase());
-    return `<li><b>${esc(byId[id].name)}</b> ${move > 0 ? `<span class="moved-up">▲${move}</span>` : move < 0 ? `<span class="moved-down">▼${-move}</span>` : ""}<br><small>${Math.round(score * 100)} punten · sterk in ${contrib}${unknown.length ? ` · onbekend: ${unknown.join(", ")}` : ""}</small></li>`;
+    return `<li><b>${esc(byId[id].name)}</b> ${move > 0 ? `<span class="moved-up">▲${move}</span>` : move < 0 ? `<span class="moved-down">▼${-move}</span>` : ""}<br><small>${S.view === "samen" ? `plekken ${(voters().length ? voters() : PIDS).map((v, k) => `${esc(NAME[v])} ${r[i].places[k]}`).join(", ")}` : `${Math.round(score * 100)} punten`} · sterk in ${contrib}${unknown.length ? ` · onbekend: ${unknown.join(", ")}` : ""}</small></li>`;
   }).join("");
-  $("stab").innerHTML = `<small style="font-weight:400;color:#62706a">(${S.view === "samen" ? "samen" : S.view})</small>`;
+  $("stab").innerHTML = `<small style="font-weight:400;color:#62706a">(${S.view === "samen" ? "samen" : esc(NAME[S.view])})</small>`;
   renderCalm();
   $("log").innerHTML = S.log.slice(-30).map((l) => `<li>${esc(l)}</li>`).join("");
 }
@@ -431,7 +454,7 @@ $("free").innerHTML = `
   <button onclick="chooseBy('zwemmen')">Kies beste zwembad</button>
   <button onclick="chooseBy('rijtijd')">Kies kortste rit</button>
   <button onclick="chooseBy('prijs')">Kies goedkoopste</button>
-  <button onclick="switchMe()">Wissel deelnemer</button>
+  <button onclick="switchMe()">Volgende deelnemer</button>
   <button onclick="reset();S.log.push('Opnieuw begonnen.');render()">Opnieuw</button>`;
 
 /* ---------- scenario's ---------- */
@@ -440,7 +463,7 @@ const SCENARIOS = [
   { name: "Zwembad boven alles", text: "Je kiest tien keer de camping met het beste zwembad. Let op: stijgt het gewicht van zwemmen duidelijk, en hoeveel duels duurt het voordat de top 3 stabiel is?", steps: rep(10, "Kies het beste zwembad", () => chooseBy("zwemmen")) },
   { name: "Wisselvallig kiezen", text: "Je kiest afwisselend op zwembad en op rijtijd, zoals een echt mens die twijfelt. Let op: blijven de gewichten verdeeld, en wordt de ranglijst wel stabiel?", steps: Array.from({ length: 10 }, (_, i) => ({ label: `Kies op ${i % 2 ? "rijtijd" : "zwembad"} (${i + 1}/10)`, run: () => chooseBy(i % 2 ? "rijtijd" : "zwemmen") })) },
   { name: "Onbekende prijs", text: "Van 5 van de 15 campings weten we de prijs niet; die tellen als gemiddeld geprijsd. Je kiest acht keer de goedkoopste. Let op: waar belanden de campings zonder prijs in de ranglijst? Is dat eerlijk?", steps: rep(8, "Kies de goedkoopste", () => chooseBy("prijs")) },
-  { name: "Jullie verschillen", text: "Jij kiest zes keer op zwembad, je partner zes keer op rijtijd. Kijk daarna bij de gewichten op ‘Samen’. Let op: welke ranglijst levert het gemiddelde op, en voelt dat als een compromis?", steps: [...rep(6, "Jij: kies het beste zwembad", () => chooseBy("zwemmen")), { label: "Wissel naar partner", run: switchMe }, ...rep(6, "Partner: kies de kortste rit", () => chooseBy("rijtijd")), { label: "Bekijk ‘Samen’", run: () => { S.view = "samen"; render(); } }] },
+  { name: "Jullie verschillen", text: `${PEOPLE[0]} kiest zes keer op zwembad, ${PEOPLE[1]} zes keer op rijtijd, ${PEOPLE[2]} zes keer op kinderen. Kijk daarna bij de gewichten op ‘Samen’. Let op: staat er bovenaan een camping die niemand slecht vindt, en voelt dat als een compromis?`, steps: [{ label: `Begin als ${PEOPLE[0]}`, run: () => switchMe(PIDS[0]) }, ...rep(6, `${PEOPLE[0]}: kies het beste zwembad`, () => chooseBy("zwemmen")), { label: `Wissel naar ${PEOPLE[1]}`, run: () => switchMe(PIDS[1]) }, ...rep(6, `${PEOPLE[1]}: kies de kortste rit`, () => chooseBy("rijtijd")), { label: `Wissel naar ${PEOPLE[2]}`, run: () => switchMe(PIDS[2]) }, ...rep(6, `${PEOPLE[2]}: kies op kinderen`, () => chooseBy("kinderen")), { label: "Bekijk ‘Samen’", run: () => { S.view = "samen"; render(); } }] },
   { name: "Zelf bijstellen", text: "Na zes duels op zwembad zet je prijs zelf hoger. Let op: hoe ver schuift de ranglijst, en is het duidelijk dat je de afgeleide gewichten hebt overschreven?", steps: [...rep(6, "Kies het beste zwembad", () => chooseBy("zwemmen")), { label: "Zet ‘Lage prijs’ op 40", run: () => setManual("prijs", 0.4) }, { label: "Terug naar afgeleide gewichten", run: clearManual }] },
 ];
 let active = 0, stepAt = 0;
@@ -455,8 +478,7 @@ function runStep(i) { SCENARIOS[active].steps[i].run(); stepAt = i + 1; renderSc
 
 /* ---------- rustige weergave ---------- */
 const GOAL = 10;
-let calm = { view: "duel", extraFrom: null };
-const firstName = (w) => (w === "jij" ? "Jij" : "Partner");
+let calm = { view: "who", extraFrom: null };
 function photo(c, cls = "") { return c.photo ? `<img src="${esc(c.photo)}" alt="" class="${cls}">` : `<div class="ph ${cls}"></div>`; }
 // Alle overige kenmerken, altijd in dezelfde volgorde; d > 0.08 betekent duidelijk beter.
 function differences(a, b) {
@@ -535,7 +557,7 @@ function verdict(w) {
   const heavy = sorted.filter(([, v]) => v * 7 >= 1.4).map(([k]) => LABEL[k].toLowerCase());
   const light = sorted.filter(([, v]) => v * 7 < 0.5).map(([k]) => LABEL[k].toLowerCase());
   const list = (xs) => xs.length > 1 ? xs.slice(0, -1).join(", ") + " en " + xs.at(-1) : xs[0];
-  return `${heavy.length ? `Voor ${S.me === "jij" ? "jou" : "je partner"} tellen vooral <b>${list(heavy)}</b>.` : "Alles telt ongeveer even zwaar."}${light.length ? ` ${list(light)[0].toUpperCase() + list(light).slice(1)} ${light.length > 1 ? "tellen" : "telt"} nauwelijks.` : ""}`;
+  return `${heavy.length ? `Voor jou tellen vooral <b>${list(heavy)}</b>.` : "Alles telt ongeveer even zwaar."}${light.length ? ` ${list(light)[0].toUpperCase() + list(light).slice(1)} ${light.length > 1 ? "tellen" : "telt"} nauwelijks.` : ""}`;
 }
 const LEVEL = (v) => (v * 7 >= 1.4 ? "telt zwaar" : v * 7 < 0.5 ? "telt nauwelijks" : "telt gewoon");
 function nudge(key, f) {
@@ -545,11 +567,60 @@ function nudge(key, f) {
   for (const k in w) w[k] /= sum;
   p.manual = w; S.log.push(`${LABEL[key]} ${f > 1 ? "zwaarder" : "lichter"} gemaakt.`); render();
 }
+// Korte, concrete waarde voor in een motivatie.
+// Bij een zwak punt (neg) noemt hij wat er ontbreekt.
+function short(c, key, neg) {
+  const f = c.facts, few = (xs, pre = "") => (xs.length ? pre + xs.slice(0, 3).join(", ") : null);
+  switch (key) {
+    case "zwemmen": { const all = swimItems(c).filter((x) => x.k !== "lazy"); return neg ? few(all.filter((x) => x.s === "no").map((x) => x.t), "geen ") : few(all.filter((x) => x.s === "yes").map((x) => x.t)); }
+    case "kinderen": case "accommodatie": { const { yes, no } = items(c, key); return neg ? few(no, "geen ") : few(yes); }
+    case "reviews": return c.review == null ? null : `${fmt(c, "reviews")} uit ${c.reviewCount ?? "?"} reviews`;
+    case "prijs": return c.price == null ? "prijs onbekend" : `€ ${Math.round(c.price).toLocaleString("nl-NL")} per week`;
+    case "rijtijd": return f.driveMinutes == null ? null : `${fmt(c, "rijtijd")} rijden`;
+    case "weer": return f.augMaxTempC == null ? null : `${fmt(c, "weer")} in augustus`;
+  }
+}
+const WHY = { zwemmen: "zwemmen", rijtijd: "rijtijd", prijs: "prijs", reviews: "reviews", kinderen: "kinderen", accommodatie: "verblijf", weer: "weer" };
+const MEAN = Object.fromEntries(Duels.CRITERIA.map(({ key }) => [key, IDS.reduce((s, id) => s + X[id][key], 0) / IDS.length]));
+// Waarom staat deze camping hoog: de twee kenmerken die het meest bijdragen boven het gemiddelde, en het zwakste punt.
+function why(id, w) {
+  const c = byId[id], part = Duels.CRITERIA.map(({ key }) => ({ key, v: w[key] * (X[id][key] - MEAN[key]) })).sort((a, b) => b.v - a.v);
+  const say = ({ key, v }) => { const t = short(c, key, v < 0); return `${WHY[key]}${t ? ` (${esc(t)})` : ""}`; };
+  const plus = part.filter((x) => x.v > 0.004).slice(0, 2), min = part.at(-1);
+  return `${plus.length ? `Sterk in ${plus.map(say).join(" en ")}.` : "Overal ongeveer gemiddeld."}${min.v < -0.004 ? ` Minder: ${say(min)}.` : ""}`;
+}
+function statusOf(id) {
+  const q = S.people[id];
+  return q.finished ? "klaar" : q.duels.length ? `${q.duels.length} duels gekozen` : "nog niet begonnen";
+}
+function pick(id) {
+  S.me = id; S.view = id; calm.extraFrom = null;
+  calm.view = S.people[id].finished ? "result" : "duel"; render();
+}
 function renderCalm() {
+  const lab = `<button onclick="document.body.classList.add('lab')">Toon rekenkant</button>`;
+  if (calm.view === "who") {
+    const ready = PIDS.filter((id) => S.people[id].finished);
+    $("calm").innerHTML = `<div class="top"><span></span>${lab}</div><h2>Wie ben je?</h2><p class="sub">Iedereen kiest apart. Daarna zien jullie samen wat het wordt.</p>
+      <div class="whois">${PIDS.map((id) => `<button onclick="pick('${id}')"><b>${esc(NAME[id])}</b><small>${statusOf(id)}</small></button>`).join("")}</div>
+      ${ready.length >= 2 ? `<p class="center"><button class="btn main" onclick="calm.view='samen';render()">Bekijk samen (${ready.map((id) => esc(NAME[id])).join(", ")})</button></p>` : `<p class="sub center">Samen kijken kan zodra minstens twee mensen klaar zijn.</p>`}`;
+    return;
+  }
+  if (calm.view === "samen") {
+    const ready = PIDS.filter((id) => S.people[id].finished), r = Duels.together(ready.map(eff), X, IDS).slice(0, 3);
+    const avg = Duels.average(ready.map(eff));
+    const worst = (row) => Math.max(...row.places);
+    $("calm").innerHTML = `<div class="top"><span><button onclick="calm.view='who';render()">‹ terug</button></span>${lab}</div>
+      <h2>Samen</h2><p class="sub">Bovenaan staat de camping waar degene die hem het minst ziet zitten nog het blijst mee is. Zo wint er niets dat één van jullie slecht vindt.</p>
+      <ol class="top3">${r.map((row, i) => { const c = byId[row.id]; return `<li>${photo(c)}<span><b>${i + 1}. ${esc(c.name)}</b><small>${ready.map((id, k) => `${esc(NAME[id])} ${row.places[k]}e`).join(" · ")}</small><small>Voor niemand lager dan plek ${worst(row)}. ${why(row.id, avg)}</small></span></li>`; }).join("")}</ol>
+      ${ready.length < PIDS.length ? `<p class="sub">${PIDS.filter((id) => !S.people[id].finished).map((id) => esc(NAME[id])).join(" en ")} ${PIDS.length - ready.length > 1 ? "doen" : "doet"} nog niet mee.</p>` : ""}`;
+    return;
+  }
   const p = P(), n = p.duels.length, st = Duels.stability(p.history);
   const done = calm.extraFrom == null ? (st.stable && n >= 6) || n >= 12 : n >= calm.extraFrom + 5;
   if (calm.view === "duel" && (done || !p.pair)) calm.view = "result";
-  const top = `<div class="top"><span>${firstName(S.me)} · <button onclick="switchMe();calm.view='duel';calm.extraFrom=null;render()">wissel naar ${S.me === "jij" ? "partner" : "jij"}</button></span><button onclick="document.body.classList.add('lab')">Toon rekenkant</button></div>`;
+  if (calm.view !== "duel") p.finished = true;
+  const top = `<div class="top"><span>${esc(NAME[S.me])} · <button onclick="calm.view='who';render()">iemand anders</button></span>${lab}</div>`;
   let html = top;
   if (calm.view === "duel" && p.pair) {
     const { a, b } = p.pair, diffs = differences(a, b);
@@ -559,19 +630,18 @@ function renderCalm() {
       <p class="center"><button class="link" onclick="choose('tie')">Maakt me niet uit</button></p>`;
   } else {
     const w = eff(S.me), r = Duels.ranking(w, X, IDS).slice(0, 3);
-    html += `<h2>${firstName(S.me) === "Jij" ? "Jouw" : "Partners"} top 3</h2><p class="sub">Na ${n} duels.</p>
-      <ol class="top3">${r.map(({ id }, i) => { const c = byId[id]; const strong = Duels.CRITERIA.map(({ key }) => [key, w[key] * X[id][key]]).sort((x, y) => y[1] - x[1]).slice(0, 2).map(([k]) => LABEL[k].toLowerCase()).join(" en "); return `<li>${photo(c)}<span><b>${i + 1}. ${esc(c.name)}</b><small>sterk in ${strong}</small></span></li>`; }).join("")}</ol>
+    html += `<h2>Jouw top 3</h2><p class="sub">Na ${n} duels.</p>
+      <ol class="top3">${r.map(({ id }, i) => { const c = byId[id]; return `<li>${photo(c)}<span><b>${i + 1}. ${esc(c.name)}</b><small>${why(id, w)}</small></span></li>`; }).join("")}</ol>
       <p class="say">${verdict(w)}</p>
       ${calm.view === "tweak" ? `<div class="tweak">${Duels.CRITERIA.map(({ key, label }) => `<div><span>${label}</span><em>${LEVEL(w[key])}</em><button onclick="nudge('${key}',1/1.6)" aria-label="minder">−</button><button onclick="nudge('${key}',1.6)" aria-label="meer">+</button></div>`).join("")}</div>` : ""}
       <div class="actions">
-        <button class="btn main" onclick="S.log.push('Uitkomst goedgekeurd.');alertish()">Klopt</button>
+        <button class="btn main" onclick="S.log.push(NAME[S.me] + ': uitkomst goedgekeurd.');calm.view='who';render()">Klopt, volgende</button>
         ${calm.view === "tweak" ? `<button class="btn" onclick="calm.view='result';render()">Klaar met bijstellen</button>` : `<button class="btn" onclick="calm.view='tweak';render()">Bijstellen</button>`}
         <button class="btn" onclick="calm.view='duel';calm.extraFrom=P().duels.length;render()">Nog een paar duels</button>
       </div><p id="ok" class="sub" style="margin-top:12px"></p>`;
   }
   $("calm").innerHTML = html;
 }
-function alertish() { $("ok").textContent = "Mooi. In de echte app gaat deze ranglijst mee naar de matchpagina en de finale."; }
 
 reset(); render(); renderScenario();
 </script>

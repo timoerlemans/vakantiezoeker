@@ -1,5 +1,6 @@
 // PROTOTYPE: bouwt duels.html uit duels.template.html en campings.json.
-// node src/prototype-duels/build.mjs [--inline <uitvoer.html>]
+// node src/prototype-duels/build.mjs [--people "Naam,Naam,Naam"] [--inline <uitvoer.html>]
+// Echte namen alleen via --people meegeven: de repo is openbaar, de template bevat fictieve namen.
 // Met --inline worden de foto's verkleind en als data-URI ingebed (nodig voor een artifact).
 import { readFileSync, writeFileSync } from "node:fs";
 import { averageReview } from "../facets.mjs";
@@ -30,8 +31,11 @@ const data = ids.map((id) => {
   };
 });
 
-const tpl = readFileSync(new URL("duels.template.html", here), "utf8");
-writeFileSync(new URL("duels.html", here), tpl.replace("/*DATA*/", JSON.stringify(data)));
+const pi = process.argv.indexOf("--people");
+const people = pi > 0 ? process.argv[pi + 1].split(",").map((n) => n.trim()).filter(Boolean) : null;
+const tpl0 = readFileSync(new URL("duels.template.html", here), "utf8");
+const tpl = people ? tpl0.replace(/\/\*PEOPLE\*\/\[[^\]]*\]/, JSON.stringify(people)) : tpl0;
+writeFileSync(new URL("duels.html", here), tpl0.replace("/*DATA*/", JSON.stringify(data)));
 
 const at = process.argv.indexOf("--inline");
 if (at > 0) {
