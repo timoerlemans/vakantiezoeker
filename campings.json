@@ -164,6 +164,12 @@
         "scale": 10,
         "count": 359,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.2,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -202,6 +208,10 @@
       "zoover": {
         "label": "Zoover · Capfun Wondermolen",
         "url": "https://www.zoover.nl/a/200107/capfun-wondermolen"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+Wondermolen/@51.575858,4.894248,14z/data=!4m9!3m8!1s0x47c6a2840b66b837:0x723f25d9423c3930!5m2!4m1!1i2!8m2!3d51.5765024!4d4.8950539!16s%2Fg%2F1thx7v0y"
       }
     },
     "photos": [
@@ -428,6 +438,12 @@
         "scale": 10,
         "count": 170,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -466,6 +482,10 @@
       "zoover": {
         "label": "Zoover · Capfun Ponderosa",
         "url": "https://www.zoover.nl/a/102616/capfun-ponderosa"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+Ponderosa/@51.4704609,4.8780229,14z/data=!4m9!3m8!1s0x47c6a4f1eab0845d:0x21b5b1c37e1fe1ce!5m2!4m1!1i2!8m2!3d51.470621!4d4.879345!16s%2Fg%2F1tn00fwc"
       }
     },
     "photos": [
@@ -716,6 +736,12 @@
         "scale": 10,
         "count": 173,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.0,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -754,6 +780,10 @@
       "zoover": {
         "label": "Zoover · Capfun Rakelbos",
         "url": "https://www.zoover.nl/a/102905/capfun-rakelbos"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+Rakelbos/@51.4470019,5.2111681,17z/data=!4m9!3m8!1s0x47c6c685716f5799:0xe3bb5ff76568bd20!5m2!4m1!1i2!8m2!3d51.4470019!4d5.2111681!16s%2Fg%2F11bvt4lplm"
       }
     },
     "photos": [
@@ -974,6 +1004,12 @@
         "scale": 10,
         "count": 21,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -1028,6 +1064,10 @@
       "eigen-site": {
         "label": "De Schatberg · eigen site",
         "url": "https://www.schatberg.nl/"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/RCN+Vakantiepark+De+Schatberg/@51.383244,5.976197,14z/data=!4m9!3m8!1s0x47c747c74d22ba19:0x60751f718aed793f!5m2!4m1!1i2!8m2!3d51.3832054!4d5.9760227!16s%2Fg%2F1vntj3k5"
       }
     },
     "photos": [
@@ -1277,6 +1317,12 @@
         "scale": 10,
         "count": 443,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -1342,6 +1388,10 @@
       "zoover": {
         "label": "Zoover · Camping De Leistert",
         "url": "https://www.zoover.nl/a/102438/camping-de-leistert"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Recreatiepark+de+Leistert/@51.274693,5.931329,14z/data=!4m9!3m8!1s0x47c74a04758011f3:0x23a2051cb2891e31!5m2!4m1!1i2!8m2!3d51.274375!4d5.9317755!16s%2Fg%2F11b75k0_cw"
       }
     },
     "photos": [
@@ -1586,6 +1636,12 @@
         "scale": 10,
         "count": 143,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -1619,6 +1675,10 @@
       "zoover": {
         "label": "Zoover · Capfun De Pekelinge",
         "url": "https://www.zoover.nl/a/104035/capfun-de-pekelinge"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+De+Pekelinge/@51.5567552,3.5481642,14z/data=!4m9!3m8!1s0x47c495d27eb487b7:0xa046433a8796ac7b!5m2!4m1!1i2!8m2!3d51.55683!4d3.550467!16s%2Fg%2F1tmg5qwd"
       }
     },
     "photos": [
@@ -1883,6 +1943,12 @@
         "scale": 10,
         "count": 96,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -1921,6 +1987,10 @@
       "zoover": {
         "label": "Zoover · Capfun IJsselstrand",
         "url": "https://www.zoover.nl/a/101769/capfun-ijsselstrand"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+IJsselstrand/@52.031582,6.1255901,14z/data=!4m13!1m2!2m1!1sCapfun+IJsselstrand+Doesburg!3m9!1s0x47c79766ccfa4741:0x322712d33494d1f3!5m2!4m1!1i2!8m2!3d52.031582!4d6.161639!15sChxDYXBmdW4gSUpzc2Vsc3RyYW5kIERvZXNidXJnWh4iHGNhcGZ1biBpanNzZWxzdHJhbmQgZG9lc2J1cmeSAQpjYW1wZ3JvdW5kmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVI0ZUY4eU1WTjNFQUXgAQD6AQQIABA1!16s%2Fg%2F1vyk1rc5"
       }
     },
     "photos": [
@@ -2113,6 +2183,12 @@
         "scale": 10,
         "count": 93,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 3.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -2150,6 +2226,10 @@
       "zoover": {
         "label": "Zoover · Capfun L'Hirondelle",
         "url": "https://www.zoover.nl/a/239366/capfun-lhirondelle"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Capfun+-+Hirondelle/@50.582225,5.124315,14z/data=!4m9!3m8!1s0x47c10831358a0e89:0xcced251656d83880!5m2!4m1!1i2!8m2!3d50.582525!4d5.124853!16s%2Fg%2F1tdvcr0h"
       }
     },
     "photos": [
@@ -2416,6 +2496,12 @@
         "scale": 10,
         "count": 102,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -2449,6 +2535,10 @@
       "zoover": {
         "label": "Zoover · Capfun Eikenhof",
         "url": "https://www.zoover.nl/a/103735/capfun-eikenhof"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+De+Eikenhof/@52.8157586,5.9976588,14z/data=!4m9!3m8!1s0x47c8667a751baf37:0x5013f4d5aa1fdc15!5m2!4m1!1i2!8m2!3d52.815721!4d5.99777!16s%2Fg%2F1tg6tyxb"
       }
     },
     "photos": [
@@ -2719,6 +2809,12 @@
         "scale": 10,
         "count": 292,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.2,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -2757,6 +2853,10 @@
       "zoover": {
         "label": "Zoover · Capfun de Belten",
         "url": "https://www.zoover.nl/a/103641/capfun-de-belten"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+De+Belten/@52.5509974,6.5766789,14z/data=!4m9!3m8!1s0x47c800f7371d66db:0x468858c10b15e6ae!5m2!4m1!1i2!8m2!3d52.5508801!4d6.5768582!16s%2Fg%2F1thf7tf5"
       }
     },
     "photos": [
@@ -2977,6 +3077,12 @@
         "scale": 10,
         "count": 46,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -3024,6 +3130,10 @@
       "zoover": {
         "label": "Zoover · Papillon Country Resort",
         "url": "https://www.zoover.nl/a/103590/papillon-country-resort"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/RCN+Vakantiepark+Papillon/@52.3920519,7.0130457,14z/data=!4m13!1m2!2m1!1sPapillon+Country+Resort+Denekamp!3m9!1s0x47b8220963730d99:0x85c0659994c4c3a6!5m2!4m1!1i2!8m2!3d52.3920519!4d7.0490946!15sCiBQYXBpbGxvbiBDb3VudHJ5IFJlc29ydCBEZW5la2FtcFoiIiBwYXBpbGxvbiBjb3VudHJ5IHJlc29ydCBkZW5la2FtcJIBCmNhbXBncm91bmSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUk1ORFoyY0doQlJSQULgAQD6AQQIABA8!16s%2Fg%2F1tcvsygw"
       }
     },
     "photos": [
@@ -3254,6 +3364,12 @@
         "scale": 10,
         "count": 191,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -3288,6 +3404,10 @@
       "zoover": {
         "label": "Zoover · Capfun De Fruithof",
         "url": "https://www.zoover.nl/a/101344/capfun-de-fruithof"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Vakantiepark+Capfun+-+Fruithof/@52.829535,6.857442,14z/data=!4m9!3m8!1s0x47b7e772818ce777:0xdffae38a4ed785!5m2!4m1!1i2!8m2!3d52.8287438!4d6.8576141!16s%2Fg%2F1tcvyhdl"
       }
     },
     "photos": [
@@ -3523,6 +3643,12 @@
         "scale": 10,
         "count": 67,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.2,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -3564,6 +3690,10 @@
       "zoover": {
         "label": "Zoover · Camping Sandaya Parc la Clusure",
         "url": "https://www.zoover.nl/a/72039/sandaya-parc-la-clusure"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Sandaya+Camping+Parc+La+Clusure/@50.096668,5.285717,14z/data=!4m9!3m8!1s0x47c032d1a0e93e89:0xa83f7bf6a0e192c8!5m2!4m1!1i2!8m2!3d50.0966872!4d5.2855704!16s%2Fg%2F1tdm7g9w"
       }
     },
     "photos": [
@@ -3776,6 +3906,12 @@
         "scale": 10,
         "count": 64,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -3823,6 +3959,10 @@
       "zoover": {
         "label": "Zoover · Ardennen Camping Bertrix",
         "url": "https://www.zoover.nl/a/72031/bertrix"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Ardennen+Camping+Bertrix/@49.838238,5.251751,14z/data=!4m9!3m8!1s0x47ea80bfdee2dd09:0xc894acaf2f0215c1!5m2!4m1!1i2!8m2!3d49.8383743!4d5.2521662!16s%2Fg%2F113g33r27"
       }
     },
     "photos": [
@@ -4302,6 +4442,12 @@
         "scale": 10,
         "count": 40,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -4360,6 +4506,10 @@
       "zoover": {
         "label": "Zoover · Camping La Croix du Vieux Pont",
         "url": "https://www.zoover.nl/a/88029/la-croix-du-vieux-pont"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+La+Croix+Du+Vieux+Pont/@49.41114,3.11548,14z/data=!4m9!3m8!1s0x47e8640a07c93bcb:0xa698a3a2308e5d94!5m2!4m1!1i2!8m2!3d49.405284!4d3.128581!16s%2Fg%2F1tdb_zjz"
       }
     },
     "photos": [
@@ -4568,6 +4718,12 @@
         "scale": 10,
         "count": 2,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "google",
+        "score": 3.8,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -4605,6 +4761,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=50.3181&longitude=1.5828&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Capfun+-+Dune+Fleurie/@50.318075,1.582771,14z/data=!4m9!3m8!1s0x47dde76c8ba8873d:0x67546bb1fd2f09d3!5m2!4m1!1i2!8m2!3d50.3187692!4d1.583376!16s%2Fg%2F1tj95pzn"
       }
     },
     "photos": [
@@ -4828,6 +4988,12 @@
         "scale": 10,
         "count": 7,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "google",
+        "score": 3.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -4857,6 +5023,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/lotharingen/moselle/volstroff/capfun-camping-la-mirabelle-111115/"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Capfun+-+Mirabelle/@49.298659,6.270373,14z/data=!4m9!3m8!1s0x47952240c184b9bf:0x4790ffc2d1320a1e!5m2!4m1!1i2!8m2!3d49.298081!4d6.270549!16s%2Fg%2F1tf3mvvx"
       }
     },
     "photos": [
@@ -5095,7 +5265,14 @@
         "note": "4 dagen per week, 's ochtends en 's middags."
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "google",
+        "score": 3.9,
+        "scale": 5,
+        "checked": "2026-12-13"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 938,
@@ -5123,6 +5300,10 @@
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
         "url": "https://www.eurocampings.nl/frankrijk/ile-de-france/seine-et-marne/tournan-en-brie/capfun-camping-fredland-125405/"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Capfun+-+Fredland/@48.734422,2.764357,14z/data=!4m9!3m8!1s0x47e601a87a30c41d:0x29c0bb91efeb751f!5m2!4m1!1i2!8m2!3d48.733029!4d2.761359!16s%2Fg%2F1tdh34sg"
       }
     },
     "photos": [
@@ -5341,6 +5522,12 @@
         "scale": 10,
         "count": 6,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 3.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -5394,6 +5581,10 @@
       "zoover": {
         "label": "Zoover · Camping Flower Vitamin",
         "url": "https://www.zoover.nl/a/235023/camping-flower-vitamin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Flower+Camping+Vitamin'/@49.9002778,1.0744444,14z/data=!4m9!3m8!1s0x47e09882b776f2bb:0xeefe3e90bda9aae4!5m2!4m1!1i2!8m2!3d49.9002171!4d1.0736702!16s%2Fg%2F1thtnwpz"
       }
     },
     "photos": [
@@ -5601,6 +5792,12 @@
         "scale": 10,
         "count": 404,
         "checked": "2026-12-06"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -5651,6 +5848,10 @@
       "eigen-site": {
         "label": "Südsee-Camp · eigen site",
         "url": "https://www.suedsee-camp.de/"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/S%C3%BCdsee-Camp/@52.9319167,9.9650667,14z/data=!3m1!5s0x47b035784567a14f:0xad73d8990e613597!4m9!3m8!1s0x47b03570c614a745:0x83ea5b1df676e2ae!5m2!4m1!1i2!8m2!3d52.931671!4d9.965242!16s%2Fg%2F1tw_m8ns"
       }
     },
     "photos": [
@@ -5871,6 +6072,12 @@
         "scale": 10,
         "count": 16,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 3.9,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -5910,6 +6117,10 @@
       "zoover": {
         "label": "Zoover · Village Le Domaine des Bans",
         "url": "https://www.zoover.nl/a/87176/village-le-domaine-des-bans"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Domaine+des+Bans/@48.1689021,6.8800182,14z/data=!4m9!3m8!1s0x4793c1b74c54df23:0xf0ffac14d84abd52!5m2!4m1!1i2!8m2!3d48.168869!4d6.880012!16s%2Fg%2F1ths88ng"
       }
     },
     "photos": [
@@ -6150,6 +6361,12 @@
         "scale": 10,
         "count": 41,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 3.9,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -6203,6 +6420,10 @@
       "zoover": {
         "label": "Zoover · Camping Côte de Nacre",
         "url": "https://www.zoover.nl/a/87631/camping-cote-de-nacre"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Sandaya+C%C3%B4te+de+Nacre+%E2%80%93+5-Star+Campsite/@49.325806,-0.390444,14z/data=!4m9!3m8!1s0x480a5faa5665fff9:0xe0c0c1282e40d533!5m2!4m1!1i2!8m2!3d49.3258842!4d-0.3903472!16s%2Fg%2F1hm68tv_4"
       }
     },
     "photos": [
@@ -6441,6 +6662,12 @@
         "scale": 10,
         "count": 64,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 3.9,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -6482,6 +6709,10 @@
       "zoover": {
         "label": "Zoover · Camping Sandaya Les Alicourts",
         "url": "https://www.zoover.nl/a/84059/sandaya-les-alicourts"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Sandaya+Alicourts+Resort/@47.544212,2.191726,14z/data=!4m9!3m8!1s0x47e53032c6afff91:0x7298df039eb91300!5m2!4m1!1i2!8m2!3d47.5443084!4d2.1918804!16s%2Fg%2F1tfmmpr6"
       }
     },
     "photos": [
@@ -6667,7 +6898,14 @@
         "source": "capfun-camping-en-waterpark"
       }
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "google",
+        "score": 3.9,
+        "scale": 5,
+        "checked": "2026-12-13"
+      }
+    ],
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 994,
@@ -6695,6 +6933,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.3869&longitude=-1.0543&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Capfun+-+Joncal/@49.386871,-1.054301,14z/data=!4m9!3m8!1s0x480b0acf29fe7453:0xe7f14896906415eb!5m2!4m1!1i2!8m2!3d49.388297!4d-1.051525!16s%2Fg%2F1tfvglwk"
       }
     },
     "photos": [
@@ -6936,6 +7178,12 @@
         "scale": 10,
         "count": 32,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 3.9,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -6982,6 +7230,10 @@
       "zoover": {
         "label": "Zoover · Camping La Vallée",
         "url": "https://www.zoover.nl/a/87563/la-vallee"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Homair+-+La+Vall%C3%A9e/@49.29361,-0.06828,14z/data=!4m9!3m8!1s0x480a7eb7c5ce8429:0xef5d206c55bdf9c9!5m2!4m1!1i2!8m2!3d49.293789!4d-0.0683272!16s%2Fg%2F1vc815xd"
       }
     },
     "photos": [
@@ -7162,6 +7414,12 @@
         "scale": 10,
         "count": 2976,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -7181,6 +7439,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=50.2704&longitude=1.6010&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+du+Champ+Neuf/@50.27036,1.601,14z/data=!4m9!3m8!1s0x47dde663c1386a1b:0x1ef5848ebf52f193!5m2!4m1!1i2!8m2!3d50.2687242!4d1.6021109!16s%2Fg%2F1tw1d34_"
       }
     },
     "photos": [
@@ -7400,6 +7662,12 @@
         "scale": 10,
         "count": 52,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.6,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -7431,6 +7699,10 @@
       "ardoer-julianahoeve": {
         "label": "Ardoer: Julianahoeve",
         "url": "https://julianahoeve.ardoer.com"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Ardoer+Camping+%26+Beachresort+Julianahoeve/@51.73053,3.75522,14z/data=!4m9!3m8!1s0x47c4f1bff53f07e3:0x20d0ffc5e1edf729!5m2!4m1!1i2!8m2!3d51.7297004!4d3.7557139!16s%2Fg%2F1tct7xd_"
       }
     },
     "photos": [
@@ -7637,6 +7909,12 @@
         "scale": 10,
         "count": 13,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -7672,6 +7950,10 @@
       "zoover": {
         "label": "Zoover · Ardoer Camping Westhove",
         "url": "https://www.zoover.nl/a/103960/ardoer-camping-westhove"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Westhove+Domburg/@51.55581,3.51442,14z/data=!4m9!3m8!1s0x47c495fb2227bd8d:0xf5688d6dbe398ccd!5m2!4m1!1i2!8m2!3d51.5564645!4d3.5148614!16s%2Fg%2F1tkl2hl5"
       }
     },
     "photos": [
@@ -7910,6 +8192,12 @@
         "scale": 10,
         "count": 30,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.2,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -7951,6 +8239,10 @@
       "zoover": {
         "label": "Zoover · Flower Camping Les Aubépines",
         "url": "https://www.zoover.nl/a/88042/les-aubepines"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Flower+Camping+Les+Aub%C3%A9pines/@50.24975,1.612,14z/data=!4m9!3m8!1s0x47dde5d97df9840d:0xfd0ee9c2390ceaf4!5m2!4m1!1i2!8m2!3d50.249238!4d1.612503!16s%2Fg%2F1tcy3l6c"
       }
     },
     "photos": [
@@ -8155,6 +8447,12 @@
         "scale": 10,
         "count": 14,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -8174,6 +8472,10 @@
       "zoover": {
         "label": "Zoover · Camping Le Lac d'Orient",
         "url": "https://www.zoover.nl/a/238953/kawan-resort-le-lac-dorient"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Le+Lac+d'Orient/@48.26331,4.34678,14z/data=!4m9!3m8!1s0x47ec239f2e371eb5:0xe9757c6b2d8e8221!5m2!4m1!1i2!8m2!3d48.2627273!4d4.3462663!16s%2Fg%2F1hg4vpp1t"
       }
     },
     "photos": [
@@ -8414,6 +8716,12 @@
         "scale": 10,
         "count": 16,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -8447,6 +8755,10 @@
       "zoover": {
         "label": "Zoover · Flower Camping La Steniole",
         "url": "https://www.zoover.nl/a/87187/flower-camping-la-steniole"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+La+St%C3%A9niole/@48.12122,6.82858,14z/data=!4m9!3m8!1s0x4793c0b156320bf3:0xde33fba13b82207b!5m2!4m1!1i2!8m2!3d48.1202742!4d6.8309113!16s%2Fg%2F1td125w_"
       }
     },
     "photos": [
@@ -8645,6 +8957,12 @@
         "scale": 10,
         "count": 75,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -8668,6 +8986,10 @@
       "zoover": {
         "label": "Zoover · Nommerlayen",
         "url": "https://www.zoover.nl/a/100676/nommerlayen"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Nommerlayen+-+Europacamping/@49.78497,6.16514,14z/data=!4m9!3m8!1s0x479557264992432f:0x736b16ddbd8d4abf!5m2!4m1!1i2!8m2!3d49.7848003!4d6.1658037!16s%2Fg%2F1tdm2nrg"
       }
     },
     "photos": [
@@ -8852,6 +9174,12 @@
         "scale": 10,
         "count": 2,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -8875,6 +9203,10 @@
       "zoover": {
         "label": "Zoover · Camping Le Clos de Balleroy",
         "url": "https://www.zoover.nl/a/236242/camping-le-clos-de-balleroy"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/CAMPING+%22Le+Clos+de+Balleroy%22/@49.18678,-0.82458,14z/data=!4m9!3m8!1s0x480bb1cc443dd641:0x63596f9e792183e8!5m2!4m1!1i2!8m2!3d49.186852!4d-0.82468!16s%2Fg%2F1tls271w"
       }
     },
     "photos": [
@@ -9086,6 +9418,12 @@
         "scale": 10,
         "count": 12,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -9109,6 +9447,10 @@
       "zoover": {
         "label": "Zoover · Camping Kompas Nieuwpoort",
         "url": "https://www.zoover.nl/a/143451/camping-kompas-nieuwpoort"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Kompas+Beach+Resort+Nieuwpoort/@51.1308476,2.772183,17z/data=!4m9!3m8!1s0x47c3c33e34846289:0xec26f58c721f4ef4!5m2!4m1!1i2!8m2!3d51.1308476!4d2.772183!16s%2Fg%2F1tf9s2rj"
       }
     },
     "photos": [
@@ -9307,6 +9649,12 @@
         "scale": 10,
         "count": 9,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -9341,6 +9689,10 @@
       "landal-warsberg-accommodaties": {
         "label": "Landal Warsberg, accommodaties",
         "url": "https://www.landal.nl/parken/warsberg/accommodaties"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Landal+Warsberg/@49.62053,6.54258,14z/data=!4m9!3m8!1s0x47956e38cfb989e1:0x39fcdacfb52a8655!5m2!4m1!1i2!8m2!3d49.6190534!4d6.5434222!16s%2Fg%2F1v_0hpyt"
       }
     },
     "photos": [
@@ -9516,6 +9868,12 @@
         "scale": 10,
         "count": 213,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.7,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -9541,6 +9899,10 @@
       "zoover": {
         "label": "Zoover · Prümtal-Camping Oberweis",
         "url": "https://www.zoover.nl/a/138713/prumtal-camping-oberweis"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Pr%C3%BCmtal-Camping+Oberweis+(Eifel)/@49.95889,6.42453,14z/data=!4m9!3m8!1s0x47bfe70c9f4c1c89:0x238ae8bc85a1419e!5m2!4m1!1i2!8m2!3d49.958806!4d6.423847!16s%2Fg%2F1thbvt1j"
       }
     },
     "photos": [
@@ -9727,6 +10089,12 @@
         "scale": 10,
         "count": 1381,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -9757,6 +10125,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.6832&longitude=0.2137&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Abijune/@49.68317,0.21369,14z/data=!4m9!3m8!1s0x47e03d1bef74e33b:0xeabe39ac6cd12081!5m2!4m1!1i2!8m2!3d49.6833844!4d0.2139983!16s%2Fg%2F11h5qf7y0s"
       }
     },
     "photos": [
@@ -9991,6 +10363,12 @@
         "scale": 10,
         "count": 120,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.2,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -10024,6 +10402,10 @@
       "zoover": {
         "label": "Zoover · Camping L'Ile des Trois Rois",
         "url": "https://www.zoover.nl/a/87589/camping-l-ile-des-trois-rois"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Normandie+%7C+Flower+Camping+les+trois+rois/@49.23564,1.40025,14z/data=!4m9!3m8!1s0x47e12cd5d3c05321:0xacaa7e937c9697e5!5m2!4m1!1i2!8m2!3d49.235518!4d1.4000041!16s%2Fg%2F1tjwh0mm"
       }
     },
     "photos": [
@@ -10217,6 +10599,12 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -10240,6 +10628,10 @@
       "zoover": {
         "label": "Zoover · Le Vivier aux Carpes",
         "url": "https://www.zoover.nl/a/88053/le-vivier-aux-carpes"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+du+Vivier+aux+Carpes/@49.78197,3.21314,14z/data=!4m9!3m8!1s0x47e8173c8c5eccc3:0x8dc37cc95b70b354!5m2!4m1!1i2!8m2!3d49.7816612!4d3.2130847!16s%2Fg%2F1vv2rks2"
       }
     },
     "photos": [
@@ -10426,6 +10818,12 @@
         "scale": 10,
         "count": 138,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -10456,6 +10854,10 @@
       "anwb-camping": {
         "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-domaine-de-champe"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Domaine+de+Champ%C3%A9/@47.88878,6.85758,14z/data=!4m9!3m8!1s0x4793cca45e669e19:0x7352a1f2d86ccdf5!5m2!4m1!1i2!8m2!3d47.8887405!4d6.8575644!16s%2Fg%2F1thw12hp"
       }
     },
     "photos": [
@@ -10678,6 +11080,12 @@
         "scale": 10,
         "count": 24,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -10709,6 +11117,10 @@
       "zoover": {
         "label": "Zoover · Camping De Vogel",
         "url": "https://www.zoover.nl/a/103975/de-vogel"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Recreatiecentrum+de+Vogel/@51.3416667,3.9539511,14z/data=!3m1!5s0x47c47937d0131453:0xd78d0d5a3df46125!4m13!1m2!2m1!1sRecreatiecentrum+De+Vogel+Hengstdijk!3m9!1s0x47c47937d42cc1cd:0x144a2aa66580d728!5m2!4m1!1i2!8m2!3d51.3416667!4d3.99!15sCiRSZWNyZWF0aWVjZW50cnVtIERlIFZvZ2VsIEhlbmdzdGRpamtaJiIkcmVjcmVhdGllY2VudHJ1bSBkZSB2b2dlbCBoZW5nc3RkaWprkgEKY2FtcGdyb3VuZJoBI0NoWkRTVWhOTUc5blMwVk1lbEE0VDNZMVh6Y3RTRWRuRUFF4AEA-gEECAAQMg!16s%2Fg%2F1tdp46nb"
       }
     },
     "photos": [
@@ -10894,6 +11306,12 @@
         "scale": 10,
         "count": 496,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -10913,6 +11331,10 @@
       "capfun-verte-vallee": {
         "label": "Capfun: ClicoChic L'Écrin de Longemer",
         "url": "https://www.capfun.com/camping-france-lorraine-verte_vallee-FR.html"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Clicochic+-+L'Ecrin+de+Longemer/@48.06247,6.96472,14z/data=!4m9!3m8!1s0x4793c51934e5dbff:0xa0fd47ed3b9f8062!5m2!4m1!1i2!8m2!3d48.062095!4d6.965798!16s%2Fg%2F1tj99ydy"
       }
     },
     "photos": [
@@ -11103,6 +11525,12 @@
         "scale": 10,
         "count": 602,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -11122,6 +11550,10 @@
       "zeewater-augustus": {
         "label": "Open-Meteo · zeewatertemperatuur, augustus 2023–2025",
         "url": "https://marine-api.open-meteo.com/v1/marine?latitude=49.3032&longitude=-1.6883&start_date=2023-08-01&end_date=2025-08-31&hourly=sea_surface_temperature&timezone=Europe%2FBerlin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+L'Esp%C3%A9rance/@49.30322,-1.68825,14z/data=!4m9!3m8!1s0x480c617ad4b88115:0x82d27de6a623e8db!5m2!4m1!1i2!8m2!3d49.3033148!4d-1.6884018!16s%2Fg%2F1td_x_3p"
       }
     },
     "photos": [
@@ -11305,6 +11737,12 @@
         "scale": 10,
         "count": 15,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -11324,6 +11762,10 @@
       "zoover": {
         "label": "Zoover · Camping Hohenbusch",
         "url": "https://www.zoover.nl/a/143096/hohenbusch"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Hohenbusch/@50.24167,6.09306,14z/data=!4m9!3m8!1s0x47c0759f3f5b6b09:0x576ef25ebf7134e0!5m2!4m1!1i2!8m2!3d50.2423867!4d6.0927998!16s%2Fg%2F1xpwhy2z"
       }
     },
     "photos": [
@@ -11514,6 +11956,12 @@
         "scale": 10,
         "count": 567,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -11541,6 +11989,10 @@
       "gallouette-site": {
         "label": "Camping La Gallouette (eigen site)",
         "url": "https://www.camping-lagallouette.fr/"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+La+Gallouette+Port+%26+Plage+-+Normandie/@49.58447,-1.26889,14z/data=!4m9!3m8!1s0x480b65c1aa68d313:0xf704a4132fb64908!5m2!4m1!1i2!8m2!3d49.5842276!4d-1.268823!16s%2Fg%2F1tz953_m"
       }
     },
     "photos": [
@@ -11687,6 +12139,12 @@
         "scale": 10,
         "count": 686,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -11702,6 +12160,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.5478&longitude=3.4706&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Les+%C3%89tangs+du+Moulin/@49.54781,3.47061,14z/data=!4m9!3m8!1s0x47e84f489c97b8c3:0xe74bcae50b352f79!5m2!4m1!1i2!8m2!3d49.5483839!4d3.470673!16s%2Fg%2F1v_w1pp4"
       }
     },
     "photos": [
@@ -11890,6 +12352,12 @@
         "scale": 10,
         "count": 29,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -11909,6 +12377,10 @@
       "zoover": {
         "label": "Zoover · Auf Kengert",
         "url": "https://www.zoover.nl/a/100672/auf-kengert"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Auf+Kengert/@49.79994,6.19792,14z/data=!4m9!3m8!1s0x4795576e516c7291:0x337d3303825c4148!5m2!4m1!1i2!8m2!3d49.7998494!4d6.198137!16s%2Fg%2F1vmr09tt"
       }
     },
     "photos": [
@@ -12085,6 +12557,12 @@
         "scale": 10,
         "count": 25,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.5,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -12108,6 +12586,10 @@
       "campingdirect-bords-de-l-aure": {
         "label": "Campingdirect, Camping municipal des Bords de l'Aure",
         "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/calvados/camping-bayeux/camping-municipal-des-bords-de-l-aure"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+De+oevers+van+de+Aure/@49.28406,-0.69775,14z/data=!4m9!3m8!1s0x480bacaeb7caa7af:0x47268adeebebc4b6!5m2!4m1!1i2!8m2!3d49.2841528!4d-0.6974929!16s%2Fg%2F1tz70t0r"
       }
     },
     "photos": [
@@ -12282,6 +12764,12 @@
         "scale": 10,
         "count": 39,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.2,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -12305,6 +12793,10 @@
       "briquerie-site": {
         "label": "Camping La Briquerie (eigen site)",
         "url": "https://www.campinglabriquerie.com/"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+La+Briquerie/@49.39797,0.20861,14z/data=!4m9!3m8!1s0x47e032f0812f5d0f:0x61999f8b47a0b7dd!5m2!4m1!1i2!8m2!3d49.3984957!4d0.2073136!16s%2Fg%2F1tjdw5qf"
       }
     },
     "photos": [
@@ -12520,6 +13012,12 @@
         "scale": 10,
         "count": 13,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -12547,6 +13045,10 @@
       "zoover": {
         "label": "Zoover · Domaine La Catiniere",
         "url": "https://www.zoover.nl/a/236546/domaine-la-catiniere"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Domaine+de+la+Catini%C3%A8re/@49.40086,0.30661,14z/data=!4m9!3m8!1s0x47e034fe69ad5adf:0x10044ff40eceb08c!5m2!4m1!1i2!8m2!3d49.400893!4d0.30651!16s%2Fg%2F1tf706kq"
       }
     },
     "photos": [
@@ -12750,6 +13252,12 @@
         "scale": 10,
         "count": 155,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -12791,6 +13299,10 @@
       "zoover": {
         "label": "Zoover · RCN De Schotsman",
         "url": "https://www.zoover.nl/a/103984/rcn-de-schotsman"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/RCN+Vakantiepark+De+Schotsman+-+Camping+en+bungalowpark/@51.56842,3.66322,14z/data=!4m9!3m8!1s0x47c4924bf3d7e3e9:0xef6e437375ef6cc5!5m2!4m1!1i2!8m2!3d51.5691506!4d3.6627723!16s%2Fg%2F11bv30kh1s"
       }
     },
     "photos": [
@@ -12976,6 +13488,12 @@
         "scale": 10,
         "count": 23,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -12995,6 +13513,10 @@
       "zoover": {
         "label": "Zoover · Camping Sites et Paysages Au Clos de la Chaume",
         "url": "https://www.zoover.nl/a/87178/le-clos-de-la-chaume"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Sites+and+Landscapes+Au+Clos+de+la+Chaume/@48.16819,6.88997,14z/data=!4m9!3m8!1s0x4793c1be8fa32773:0xd6f5ff0c0ac2016a!5m2!4m1!1i2!8m2!3d48.1687037!4d6.8902345!16s%2Fg%2F1tf9rrp6"
       }
     },
     "photos": [
@@ -13221,6 +13743,12 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -13254,6 +13782,10 @@
       "zoover": {
         "label": "Zoover · Camping Flower les Bouleaux",
         "url": "https://www.zoover.nl/a/82971/camping-flower-les-bouleaux"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Flower+Camping+Les+Bouleaux+Ranspach/@47.88006,7.01022,14z/data=!4m9!3m8!1s0x4793d3396b9d0289:0xc7d0a1bc5f177f8a!5m2!4m1!1i2!8m2!3d47.8793781!4d7.0090333!16s%2Fg%2F1tgdbb9m"
       }
     },
     "photos": [
@@ -13430,6 +13962,12 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -13449,6 +13987,10 @@
       "zoover": {
         "label": "Zoover · Camping de La Forêt",
         "url": "https://www.zoover.nl/a/131512/camping-de-la-foret"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Forest/@49.435,0.82889,14z/data=!4m9!3m8!1s0x47e0fc7b7b8ca521:0xa6211bbd6993d92f!5m2!4m1!1i2!8m2!3d49.4348623!4d0.8289873!16s%2Fg%2F1tfj_473"
       }
     },
     "photos": [
@@ -13625,6 +14167,12 @@
         "scale": 10,
         "count": 1,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -13648,6 +14196,10 @@
       "zoover": {
         "label": "Zoover · Camping Les Portes d'Alsace Saverne",
         "url": "https://www.zoover.nl/a/82974/camping-les-portes-d-alsace-saverne"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Seasonova+Camping+Les+Portes+d'Alsace/@48.73111,7.35522,14z/data=!4m9!3m8!1s0x4796a0a99e9df01b:0x18cc6c70776c2ad9!5m2!4m1!1i2!8m2!3d48.7306217!4d7.3552073!16s%2Fg%2F1tr8khy6"
       }
     },
     "photos": [
@@ -13824,6 +14376,12 @@
         "scale": 10,
         "count": 1,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -13861,6 +14419,10 @@
       "zoover": {
         "label": "Zoover · Le Point du Jour",
         "url": "https://www.zoover.nl/a/234444/le-point-du-jour"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Le+Point+du+Jour/@49.28344,-0.19144,14z/data=!4m9!3m8!1s0x480a64a0961523c3:0x3ee14a00588c5658!5m2!4m1!1i2!8m2!3d49.2831762!4d-0.1910553!16s%2Fg%2F1tdwzy3p"
       }
     },
     "photos": [
@@ -14009,6 +14571,12 @@
         "scale": 10,
         "count": 3,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -14039,6 +14607,10 @@
       "zoover": {
         "label": "Zoover · Camping Pommiers Des 3 Pays",
         "url": "https://www.zoover.nl/a/159024/camping-pommiers-des-3-pays"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Pommiers+Des+Trois+Pays/@50.77975,1.94767,14z/data=!4m9!3m8!1s0x47dc492f90c700f5:0x3a4a682409249006!5m2!4m1!1i2!8m2!3d50.7803057!4d1.9489069!16s%2Fg%2F1tg789tj"
       }
     },
     "photos": [
@@ -14245,6 +14817,12 @@
         "scale": 10,
         "count": 17,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.3,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -14275,6 +14853,10 @@
       "zoover": {
         "label": "Zoover · Camping L' Escapade",
         "url": "https://www.zoover.nl/a/237581/camping-l-escapade"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+l'Escapade/@49.15725,-0.76017,14z/data=!4m9!3m8!1s0x480bb3b5772ae7d7:0x48d690d226ce4e32!5m2!4m1!1i2!8m2!3d49.1573659!4d-0.7599822!16s%2Fg%2F1thbw157"
       }
     },
     "photos": [
@@ -14461,6 +15043,12 @@
         "scale": 10,
         "count": 2173,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {},
@@ -14488,6 +15076,10 @@
       "longemer-fotos": {
         "label": "Domaine de Longemer · eigen site en fototheek",
         "url": "https://www.domaine-longemer.com/fr/phototheque"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Domaine+De+Longemer/@48.07822,6.94253,14z/data=!4m9!3m8!1s0x4793c457dd6a932b:0x98c8179699591d05!5m2!4m1!1i2!8m2!3d48.078296!4d6.942607!16s%2Fg%2F1tcxnlv5"
       }
     },
     "photos": [
@@ -14751,6 +15343,12 @@
         "scale": 10,
         "count": 21,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.4,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "sources": {
@@ -14769,6 +15367,10 @@
       "zoover": {
         "label": "Zoover · Camping Kleinenzhof",
         "url": "https://www.zoover.nl/a/177171/camping-kleinenzhof"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Family+-+Resort+Kleinenzhof/@48.73744,8.57622,14z/data=!4m9!3m8!1s0x47976abb969d05ff:0xab09ee11bec7efb4!5m2!4m1!1i2!8m2!3d48.737798!4d8.576353!16s%2Fg%2F1tc_7m4w"
       }
     }
   },
@@ -14966,6 +15568,12 @@
         "scale": 10,
         "count": 8,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.1,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "sources": {
@@ -14988,6 +15596,10 @@
       "zoover": {
         "label": "Zoover · Camping Landal Wirfttal ",
         "url": "https://www.zoover.nl/a/243194/camping-landal-wirfttal"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Landal+Wirfttal/@50.33836,6.53914,14z/data=!3m1!5s0x47bf9807c7514b6b:0x4871da3686c72502!4m9!3m8!1s0x47bf9807ee0a3355:0x9beb0c06c316c9f9!5m2!4m1!1i2!8m2!3d50.3393254!4d6.5386653!16s%2Fg%2F1thzn0rx"
       }
     }
   },
@@ -15155,6 +15767,12 @@
         "scale": 10,
         "count": 13,
         "checked": "2026-12-07"
+      },
+      {
+        "source": "google",
+        "score": 4.6,
+        "scale": 5,
+        "checked": "2026-12-13"
       }
     ],
     "sources": {
@@ -15169,6 +15787,10 @@
       "klimaat-augustus": {
         "label": "Open-Meteo · ERA5, augustus 2015–2024",
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.0255&longitude=9.8598&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
+      },
+      "google": {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/place/Camping+Auf+dem+Simpel/@53.02553,9.85975,14z/data=!4m9!3m8!1s0x47b1b38210310cc1:0xba9c7d14f6bfde42!5m2!4m1!1i2!8m2!3d53.0245499!4d9.8580428!16s%2Fg%2F11h0ll5hx"
       }
     }
   }
