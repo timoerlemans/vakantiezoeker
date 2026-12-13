@@ -8,11 +8,12 @@ import { currentDealbreakers } from "./wizard.js";
 
 export const MIN_MATCHES_FOR_DUELS = 5;
 
+const VERDICT_CLASS = { like: "like", nope: "nope" };
 const verdictMark = (kind) => (kind === "like" ? "♥" : kind === "nope" ? "✕" : "nog niet");
 
 function whoThinksWhat(ctx, byParticipant) {
   return ctx.state.participants
-    .map((participant) => `<span class="${byParticipant?.get(participant.id) ?? "open"}">${esc(participant.name)} ${verdictMark(byParticipant?.get(participant.id))}</span>`)
+    .map((participant) => `<span class="${VERDICT_CLASS[byParticipant?.get(participant.id)] ?? "open"}">${esc(participant.name)} ${verdictMark(byParticipant?.get(participant.id))}</span>`)
     .join(" · ");
 }
 
