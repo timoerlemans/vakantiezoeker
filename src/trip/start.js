@@ -1,7 +1,7 @@
 // Home screen: the current dealbreakers and the size of the stack.
 import { count, formatEuro } from "./catalogue.js";
 import { escapeHtml as esc } from "./dom.js";
-import { swipeProgress } from "./swipe.js";
+import { resetMySwipes, swipeProgress } from "./swipe.js";
 import { checksFrom, matches } from "./verdicts.js";
 import { currentDealbreakers, openWizard, wizardBusyBy } from "./wizard.js";
 
@@ -49,8 +49,16 @@ export function renderStart(ctx) {
         <button class="knop" type="button" id="swipen">${swipeLabel(mine)}</button>
         <button class="knop licht" type="button" id="matches">${matchCount ? `Matches (${matchCount})` : "Matches"}</button>
         <button class="knop licht" type="button" id="wizard">Dealbreakers aanpassen</button>
-      </div>`;
+      </div>
+      ${mine.done ? `<p class="midden reset"><button class="link" type="button" id="reset">Mijn swipes wissen en opnieuw beginnen</button></p>` : ""}`;
   }
+  ctx.app.querySelector("#reset")?.addEventListener("click", async (event) => {
+    const { done } = swipeProgress(ctx);
+    if (!confirm(`Al je ${done} oordelen wissen en opnieuw swipen? De oordelen van de anderen blijven staan.`)) return;
+    event.target.disabled = true;
+    event.target.textContent = "Bezig met wissen…";
+    await resetMySwipes(ctx);
+  });
   ctx.app.querySelector("#wizard").addEventListener("click", () => openWizard(ctx));
   ctx.app.querySelector("#matches")?.addEventListener("click", () => {
     ctx.view = "matches";

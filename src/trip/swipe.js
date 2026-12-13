@@ -14,7 +14,7 @@ const AMENITIES = [
   ["supermarket", "Winkel"],
   ["kidsClub", "Kidsclub"],
 ];
-const DRAG_THRESHOLD = 100;
+const PHOTO_SWIPE = 40;
 
 // Verdicts not yet confirmed by the server, shown right away so swiping feels instant.
 const pending = new Map();
@@ -29,6 +29,17 @@ function currentVerdicts(ctx) {
   const merged = ctx.state.verdicts.filter((verdict) => !(verdict.participant === ctx.me && pending.has(verdict.camping)));
   for (const [camping, kind] of pending) if (kind) merged.push({ participant: ctx.me, camping, kind });
   return merged;
+}
+
+// Starts my swiping over: removes all my verdicts in this trip, the others' stay.
+export function resetMySwipes(ctx) {
+  const mine = ctx.state.verdicts.filter((verdict) => verdict.participant === ctx.me).map((verdict) => verdict.camping);
+  pending.clear();
+  last = null;
+  shownCamping = null;
+  return ctx.save(async (api) => {
+    for (const camping of mine) await api.putVerdict({ participant: ctx.me, camping, kind: null });
+  });
 }
 
 export function swipeProgress(ctx, participant = ctx.me) {
@@ -62,14 +73,32 @@ function revealBar(ctx) {
   const byParticipant = verdictIndex(currentVerdicts(ctx)).get(last.camping);
   const others = ctx.state.participants.filter((participant) => participant.id !== ctx.me);
   const isMatch = last.kind === "like" && likeCount(byParticipant) >= MATCH_LIKES;
-  return `<div class="onthulling${isMatch ? " match" : ""}" role="status">
-    <span>${isMatch ? `<strong>Match!</strong> ` : ""}${esc(camping?.name)}: ${others.map((participant) => `${esc(participant.name)} ${verdictLabel(byParticipant?.get(participant.id))}`).join(" · ")}</span>
+  return `<div class="onthulling ${isMatch ? "match" : last.kind === "like" ? "was-leuk" : "was-nee"}" role="status">
+    <span><strong>${isMatch ? "Match!" : last.kind === "like" ? "♥ Leuk" : "✕ Niet leuk"}</strong> ${esc(camping?.name)}<br><small>${others.map((participant) => `${esc(participant.name)} ${verdictLabel(byParticipant?.get(participant.id))}`).join(" · ")}</small></span>
     <button class="link" type="button" id="ongedaan">ongedaan maken</button>
   </div>`;
 }
 
+const FLY_MS = 280;
+let flying = false;
+let entering = false;
+
+// ✕ or ♥: the card flies out to that side first, so you see that the next camping is a new one.
 function judge(ctx, camping, kind) {
+  const card = kind && ctx.app.querySelector("#kaart");
+  if (flying) return;
+  if (card && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    flying = true;
+    card.classList.add(kind === "like" ? "naar-leuk" : "naar-nee", kind === "like" ? "weg-leuk" : "weg-nee");
+    setTimeout(() => { flying = false; record(ctx, camping, kind); }, FLY_MS);
+    return;
+  }
+  record(ctx, camping, kind);
+}
+
+function record(ctx, camping, kind) {
   renderDeferred = false;
+  entering = Boolean(kind);
   pending.set(camping, kind);
   last = kind ? { camping, kind } : null;
   photoIndex = 0;
@@ -118,7 +147,7 @@ export function renderSwipe(ctx) {
   const { questions } = assess(camping, currentDealbreakers(ctx.state), checksFrom(ctx.state.settings)[camping.id]);
   ctx.app.innerHTML = `${revealBar(ctx)}
     <div class="swipe-kop"><button class="link" type="button" id="naar-start">‹ terug</button><span>${progress.done + 1} van ${progress.total}</span></div>
-    <section class="kaart" id="kaart">
+    <section class="kaart${entering ? " binnen" : ""}" id="kaart">
       ${photo ? `<img class="kaart-foto" src="${esc(photo.src)}" alt="${esc(photo.caption)}" referrerpolicy="no-referrer" draggable="false">` : ""}
       ${photos.length > 1 ? `<div class="balkjes">${photos.map((_, index) => `<i class="${index === photoIndex % photos.length ? "aan" : ""}"></i>`).join("")}</div>` : ""}
       <div class="stempel leuk">LEUK</div><div class="stempel nee">NEE</div>
@@ -135,9 +164,12 @@ export function renderSwipe(ctx) {
       <button class="nee" type="button" aria-label="Niet leuk" id="nee">✕</button>
       <button class="leuk" type="button" aria-label="Leuk" id="leuk">♥</button>
     </div>
-    <p class="meer">Scroll voor voorzieningen en meer foto's</p>
+    <p class="meer">Veeg opzij voor meer foto's · kies met ✕ of ♥ · scroll voor voorzieningen</p>
     ${details(camping)}`;
 
+  entering = false;
+  // The next photo of this camping and the first photo of the next camping load ahead.
+  if (photos.length > 1) Object.assign(new Image(), { referrerPolicy: "no-referrer", src: photos[(photoIndex + 1) % photos.length].src });
   const next = progress.open.find((item) => item.id !== camping.id);
   const nextPhoto = next && orderedPhotos(next)[0];
   if (nextPhoto) Object.assign(new Image(), { referrerPolicy: "no-referrer", src: nextPhoto.src });
@@ -150,20 +182,25 @@ export function renderSwipe(ctx) {
   bindDrag(ctx, camping, photos.length);
 }
 
+// Swiping sideways over the card flips through the photos; a tap on the left or right half too.
+// A verdict is only given with ✕ or ♥, so flipping photos never judges a camping by accident.
 function bindDrag(ctx, camping, photoCount) {
   const card = ctx.app.querySelector("#kaart");
+  const image = () => card.querySelector(".kaart-foto");
   let start = null;
+  const show = (step) => {
+    photoIndex = (photoIndex + step + photoCount) % photoCount;
+    ctx.render();
+  };
   card.addEventListener("pointerdown", (event) => {
     start = { x: event.clientX, y: event.clientY };
     dragging = true;
     card.setPointerCapture(event.pointerId);
   });
   card.addEventListener("pointermove", (event) => {
-    if (!start) return;
+    if (!start || photoCount < 2) return;
     const dx = event.clientX - start.x;
-    card.style.transform = `translateX(${dx}px) rotate(${dx / 20}deg)`;
-    card.classList.toggle("naar-leuk", dx > DRAG_THRESHOLD / 2);
-    card.classList.toggle("naar-nee", dx < -DRAG_THRESHOLD / 2);
+    if (Math.abs(dx) > Math.abs(event.clientY - start.y) && image()) image().style.transform = `translateX(${dx * 0.6}px)`;
   });
   const end = (event) => {
     if (!start) return;
@@ -171,14 +208,13 @@ function bindDrag(ctx, camping, photoCount) {
     const dy = event.clientY - start.y;
     start = null;
     dragging = false;
-    if (Math.abs(dx) > DRAG_THRESHOLD) return judge(ctx, camping.id, dx > 0 ? "like" : "nope");
-    card.style.transform = "";
-    card.classList.remove("naar-leuk", "naar-nee");
-    // A tap (no real movement) on the photo switches to the previous or next photo.
-    if (event.type === "pointerup" && Math.abs(dx) < 10 && Math.abs(dy) < 10 && photoCount > 1) {
-      const { left, width } = card.getBoundingClientRect();
-      photoIndex = (photoIndex + (event.clientX - left < width / 2 ? photoCount - 1 : 1)) % photoCount;
-      return ctx.render();
+    if (image()) image().style.transform = "";
+    if (event.type === "pointerup" && photoCount > 1) {
+      if (Math.abs(dx) > PHOTO_SWIPE && Math.abs(dx) > Math.abs(dy)) return show(dx < 0 ? 1 : -1);
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10) {
+        const { left, width } = card.getBoundingClientRect();
+        return show(event.clientX - left < width / 2 ? -1 : 1);
+      }
     }
     if (renderDeferred) {
       renderDeferred = false;
