@@ -29,6 +29,7 @@ test("the catalogue check reports schema, source and photo problems", () => {
     name: "Goede camping",
     country: "Frankrijk",
     location: { lat: 49.3, lon: 0.07 },
+    mood: "Kleine camping met binnenbad.",
     facts: { distanceKm: { value: 500, source: "route" }, slideCount: { value: 3, source: "site" } },
     reviews: [{ source: "site", score: 4.2, scale: 5, count: 10, checked: "2026-12-06" }],
     sources: {
@@ -49,7 +50,9 @@ test("the catalogue check reports schema, source and photo problems", () => {
   broken.sources.site.url = "http://example.org/";
   broken.photos[0].category = "eten";
   broken.photos.pop();
-  const { errors, warnings } = validateCatalogue([valid, broken, { ...valid }]);
+  broken.mood = " ";
+  const tooLong = { ...valid, id: "lang", mood: "x".repeat(181) };
+  const { errors, warnings } = validateCatalogue([valid, broken, tooLong, { ...valid }]);
   const expected = [
     /kapot: kenmerk "slideCount": verwacht een getal/,
     /kapot: onbekend kenmerk "lazyRivr"/,
@@ -59,6 +62,8 @@ test("the catalogue check reports schema, source and photo problems", () => {
     /kapot: bron site is geen https-link/,
     /kapot: foto 1: onbekende categorie "eten"/,
     /kapot: 2 foto's; minimaal 3/,
+    /kapot: sfeerzin \(mood\) is leeg/,
+    /lang: sfeerzin \(mood\) is langer dan 180 tekens/,
     /goed: dubbele id/,
   ];
   for (const pattern of expected) assert.ok(errors.some((error) => pattern.test(error)), `${pattern} in ${errors.join("\n")}`);
