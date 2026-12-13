@@ -5,7 +5,8 @@ Een Nederlandstalige, statische campingvergelijker voor week 34 van 2027, met ve
 ## Stack en vereisten
 
 - HTML, CSS, JavaScript en JSON. De pagina heeft geen framework of buildstap.
-- Een moderne browser en Node.js 20 of hoger. De lokale server en de tests gebruiken alleen ingebouwde Node.js-modules.
+- Een moderne browser en Node.js 22.13 of hoger. De lokale server en de tests gebruiken alleen ingebouwde Node.js-modules (de Worker-tests draaien op `node:sqlite`).
+- De beslisflow (`reis.html`, `src/reis/`) draait op een [Cloudflare Worker](https://developers.cloudflare.com/workers/) met static assets en een [D1](https://developers.cloudflare.com/d1/)-database. De Worker (`worker/index.mjs`) draait alleen voor `/api/*`; al het andere zijn statische bestanden. [Wrangler](https://developers.cloudflare.com/workers/wrangler/) wordt via `npx` gestart en hoeft niet geïnstalleerd te worden.
 - [Leaflet](https://leafletjs.com/) 1.9.4 voor de kaart. Leaflet staat in `vendor/leaflet/` (de ESM-build uit het npm-pakket, met `LICENSE.txt`, BSD-2-Clause). De kaarttegels komen van OpenStreetMap, met de vereiste bronvermelding.
 
 ## Installeren
@@ -28,6 +29,27 @@ node --watch server.mjs
 Open <http://127.0.0.1:8000> in je browser. Node start de server automatisch opnieuw als `server.mjs` verandert. Ververs de pagina om wijzigingen te zien en stop de server met `Ctrl+C`.
 
 Als er nog een server draait met het oude startcommando, stop die dan eerst met `Ctrl+C`. Wil je een andere poort gebruiken, start dan bijvoorbeeld met `node --watch server.mjs 8001` en open <http://127.0.0.1:8001>.
+
+## Beslisflow lokaal en online
+
+De flow werkt met een reislink: `/reis#r=<token>`. Het token staat in het fragment en komt dus niet in serverlogs. Alleen de bestanden die in `.assetsignore` met `!` staan, komen online.
+
+Lokaal (Worker, statische bestanden en een lokale D1 op <http://localhost:8787>):
+
+```sh
+npm run dev                                          # past migraties lokaal toe en start wrangler dev
+npm run reis:nieuw -- "Naam 1,Naam 2,Naam 3" --local # maakt een lokale reis en toont de reislink
+```
+
+Online (eenmalig `npx wrangler login`):
+
+```sh
+npm run deploy                                    # past migraties toe op D1 en deployt de Worker
+npm run reis:nieuw -- "Naam 1,Naam 2,Naam 3"      # maakt de reis en toont het token
+npm run reis:nieuwe-link -- [reis-id]             # nieuw token; de oude link werkt niet meer
+```
+
+Zet `VAKANTIEZOEKER_URL` op het adres van de Worker om een volledige reislink te krijgen. Op de site zelf kun je geen reis aanmaken. Namen van deelnemers staan alleen in D1, niet in de repository.
 
 ## Campinggegevens
 
@@ -135,6 +157,8 @@ Voer de JavaScript-tests uit en controleer de catalogus:
 node --test tests/*.test.mjs
 node scripts/check-catalogue.mjs
 ```
+
+Of allebei in één keer met `npm test`.
 
 Controleer ook de patch op witruimtefouten:
 

@@ -1,0 +1,14 @@
+# Alleen wat hieronder met ! staat, komt online. Al het andere (server.mjs,
+# scripts/, tests/, worker/, migrations/, documentatie) blijft privé.
+*
+!index.html
+!reis.html
+!startup.js
+!styles.css
+!reis.css
+!campings.json
+!_headers
+!src/
+!src/**
+!vendor/
+!vendor/**
