@@ -426,6 +426,21 @@ fieldset legend {
   margin: 0;
 }
 
+.photo-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  cursor: zoom-in;
+}
+
+.photo-open:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
 .photo-strip .photo-tile {
   aspect-ratio: 4 / 3;
 }

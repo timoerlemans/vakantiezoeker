@@ -11597,42 +11597,6 @@
         "caption": "Glijbaan en springkussen in de speeltuin",
         "category": "park",
         "source": "anwb-camping"
-      },
-      {
-        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/10/camping-avec-animations-pour-enfants-normandie.jpg",
-        "caption": "Spelletjes van de kinderanimatie",
-        "category": "park",
-        "source": "gallouette-site"
-      },
-      {
-        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/10/camping-location-chalet-terrasse-normandie.jpg",
-        "caption": "Chalet met overdekt terras",
-        "category": "accommodatie",
-        "source": "gallouette-site"
-      },
-      {
-        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2023/11/location-camping-vue-mer-manche-normandie.jpg",
-        "caption": "Houten lodge met terras",
-        "category": "accommodatie",
-        "source": "gallouette-site"
-      },
-      {
-        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2024/04/Mobil-home-Optimal-avec-terrasse-scaled.jpg",
-        "caption": "Stacaravan Optimal met terras",
-        "category": "accommodatie",
-        "source": "gallouette-site"
-      },
-      {
-        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2021/09/location-emplacement-camping-cotentin.jpg",
-        "caption": "Ingerichte tentlodge",
-        "category": "accommodatie",
-        "source": "gallouette-site"
-      },
-      {
-        "src": "https://www.camping-lagallouette.fr/wp-content/uploads/2024/04/Emplacements-camping-terrain-de-camping-Manche-scaled.jpg",
-        "caption": "Kampeerplaatsen met camper en tent",
-        "category": "park",
-        "source": "gallouette-site"
       }
     ]
   },
@@ -12615,42 +12579,6 @@
         "caption": "Honfleur weerspiegeld in de haven",
         "category": "omgeving",
         "source": "acsi"
-      },
-      {
-        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-honfleur-avec-espace-aquatique.webp",
-        "caption": "Buitenbad met parasols en ligbedden",
-        "category": "zwemmen",
-        "source": "catiniere-site"
-      },
-      {
-        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-hebergement-a-louer-calvados.webp",
-        "caption": "Stacaravan met houten terras",
-        "category": "accommodatie",
-        "source": "catiniere-site"
-      },
-      {
-        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/11/location-camping-la-catiniere.jpg",
-        "caption": "Chalet met overdekt terras",
-        "category": "accommodatie",
-        "source": "catiniere-site"
-      },
-      {
-        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-location-mobil-homes-calvados.webp",
-        "caption": "Stacaravans langs een groene laan",
-        "category": "accommodatie",
-        "source": "catiniere-site"
-      },
-      {
-        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-location-emplacement-calvados.webp",
-        "caption": "Kampeerplaats met tent",
-        "category": "park",
-        "source": "catiniere-site"
-      },
-      {
-        "src": "https://www.camping-honfleur.com/wp-content/uploads/2024/09/camping-honfleur.webp",
-        "caption": "Kind speelt in het beekje",
-        "category": "park",
-        "source": "catiniere-site"
       }
     ]
   },
