@@ -103,7 +103,24 @@ node scripts/check-catalogue.js --verbose   # toont ook de gegevens zonder eigen
 
 `scripts/migrate-v1.js` heeft de catalogus eenmalig omgezet van het oude platte schema. Op een omgezet bestand verandert het script niets.
 
-De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 en 7 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
+De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
+
+Geschiedenis van de prijzen:
+
+- **6 en 7 december 2026:** eerste ronde, 23 campings met een tarief.
+- **13 december 2026:** de 37 campings zonder prijs nagezocht (#31). Alleen Prümtal-Camping Oberweis publiceert al een tarief voor augustus 2027: het bedrag is de nachtprijs vanaf zeven nachten maal zeven. Bij de andere campings staat er nog geen tarief voor augustus 2027 op de site, of laadt de boekingsmodule de prijs pas na een zoekopdracht. Kleinenzhof opent bijvoorbeeld pas op 20 januari 2027 voor het nieuwe seizoen. Voor die campings vult iemand in de finale de prijs met de hand in.
+- **13 december 2026, tweede ronde:** de boekingsmodules in de browser doorlopen, alleen met datumkeuze en zoeken; cookies geweigerd. Twaalf campings kregen zo een prijs: via Secureholiday Flower Camping Vitamin, Domaine de Champé, Abijune, L’Escapade, Pommiers des Trois Pays en Seasonova Le Point du Jour; via Roan La Croix du Vieux Pont en De Schatberg; via Homair hu Birkelt village, Südsee-Camp en Landal Wirfttal; en Landal Warsberg via Landal zelf. Bijzonderheden:
+  - Landal kent geen zaterdagaankomst. De prijs van Warsberg onder 21 augustus geldt voor aankomst op vrijdag 20 augustus.
+  - Homair toont prijzen exclusief boekingskosten en toeristenbelasting.
+  - Roan toont naast de prijs een tweede, lager bedrag zonder uitleg. De catalogus neemt het eerste bedrag.
+  - Waar er een accommodatie met airco is, staat die in de catalogus; een goedkopere zonder airco staat in de omschrijving.
+  - Geen beschikbaarheid in augustus 2027: Domaine de Longemer, ClicoChic L’Écrin de Longemer (vol), Ardennen Camping Bertrix, Papillon Country Resort en Seasonova Les Portes d’Alsace.
+  - De reserveringen van Camping des Bords de l’Aure openen pas in januari 2027.
+- **13 december 2026, controle van de lage prijzen:** de goedkoopste prijzen uit de eerste ronde opnieuw bekeken, om uit te sluiten dat ze bij een kleinere accommodatie hoorden. Alle Capfun- en Flower-prijzen blijken te gelden voor een accommodatie met 3 slaapkamers; de omschrijving noemt dat nu. Wat er veranderde:
+  - De lage prijzen bij Capfun komen doordat de prijzen in de laatste week van augustus flink zakken: een Resort Top Presta kost begin augustus ruim het dubbele.
+  - Bij Flower geldt tot eind januari 2027 een vroegboekkorting van 10 tot 20 procent. De omschrijving noemt nu ook de prijs zonder korting.
+  - Capfun De Pekelinge, aankomst 23 augustus: de prijs is gestegen van € 696 naar € 731.
+  - Capfun IJsselstrand, aankomst 21 augustus: alle accommodaties met 3 slaapkamers zijn inmiddels vol. De prijs blijft staan, met die opmerking erbij.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De foto’s staan in een strook die je op mobiel opzij veegt en op een computer met de pijltjes of de knoppen ‹ › doorloopt. De app laadt ze via de openbare links van de aanbieders. Op de detailpagina staat bij elke foto de fotobron.
 

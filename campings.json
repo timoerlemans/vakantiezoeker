@@ -168,12 +168,12 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 723,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=wondermolen&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7378&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       },
       "2027-08-23": {
         "amountEUR": 647,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=wondermolen&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7378&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -431,12 +431,12 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 602,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ponderosa&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7548&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       },
       "2027-08-23": {
         "amountEUR": 538,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ponderosa&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7548&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -718,12 +718,12 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 616,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=rakelbos&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7174&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       },
       "2027-08-23": {
         "amountEUR": 552,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=rakelbos&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7174&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -972,7 +972,18 @@
         "checked": "2026-12-06"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1218,
+        "accommodation": "Stacaravan Comfort Plus Lounge 30 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.162 (lodgetent met 3 slaapkamers: € 818)",
+        "sourceUrl": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg?arrival-date=21-08-2027&departure-date=28-08-2027&date-offset=0"
+      },
+      "2027-08-23": {
+        "amountEUR": 1088,
+        "accommodation": "Stacaravan Comfort Plus Lounge 30 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.012 (lodgetent met 3 slaapkamers: € 740)",
+        "sourceUrl": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg?arrival-date=23-08-2027&departure-date=30-08-2027&date-offset=0"
+      }
+    },
     "sources": {
       "roan-camping-en-waterpark": {
         "label": "Roan · camping en waterpark",
@@ -1573,8 +1584,8 @@
     ],
     "priceQuotes": {
       "2027-08-23": {
-        "amountEUR": 696,
-        "accommodation": "Resort Top Presta 6 pers",
+        "amountEUR": 731,
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers); op 6 december 2026 stond hier € 696",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_pekelinge&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7403&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -1870,12 +1881,12 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 616,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers); op 13 december 2026 vol voor alle accommodaties met 3 slaapkamers",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ijsselstrand&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7512&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       },
       "2027-08-23": {
         "amountEUR": 552,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=ijsselstrand&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7512&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -2099,7 +2110,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1253,
-        "accommodation": "Raoul Tip Top Presta 6 Pers",
+        "accommodation": "Raoul Tip Top Presta 6 Pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=hirondelle&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=4079&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -2401,7 +2412,7 @@
     "priceQuotes": {
       "2027-08-23": {
         "amountEUR": 492,
-        "accommodation": "Resort Top Presta 6 personen",
+        "accommodation": "Resort Top Presta 6 personen (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_eikenhof&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7775&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -2703,12 +2714,12 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 631,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_belten&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=8035&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       },
       "2027-08-23": {
         "amountEUR": 563,
-        "accommodation": "Resort Top Presta 6 pers",
+        "accommodation": "Resort Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=de_belten&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=8035&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -3236,12 +3247,12 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 684,
-        "accommodation": "Resort Tip Top Presta 6 pers",
+        "accommodation": "Resort Tip Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fruithof&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7175&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       },
       "2027-08-23": {
         "amountEUR": 612,
-        "accommodation": "Resort Tip Top Presta 6 pers",
+        "accommodation": "Resort Tip Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fruithof&lang=NL&mois=8&annee=2027&sejour_arrivee=LUNDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=7175&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -4010,7 +4021,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1505,
+        "accommodation": "Mobile home Comfort ≥ 32 m², 3 slaapkamers, airco; Homair-prijs exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/hu-birkelt-village?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-21&end_date=2027-08-28"
+      },
+      "2027-08-23": {
+        "amountEUR": 1287,
+        "accommodation": "Mobile home Comfort ≥ 32 m², 3 slaapkamers, airco; Homair-prijs exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/hu-birkelt-village?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-23&end_date=2027-08-30"
+      }
+    },
     "sources": {
       "hu-openair-waterpark": {
         "label": "hu Openair · waterpark",
@@ -4266,7 +4288,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1449,
+        "accommodation": "Premium Lounge Compact 32 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.386",
+        "sourceUrl": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont?arrival-date=21-08-2027&departure-date=28-08-2027&date-offset=0"
+      },
+      "2027-08-23": {
+        "amountEUR": 1267,
+        "accommodation": "Premium Lounge Compact 32 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.182",
+        "sourceUrl": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont?arrival-date=23-08-2027&departure-date=30-08-2027&date-offset=0"
+      }
+    },
     "sources": {
       "homair-camping-en-waterpark": {
         "label": "Homair · camping en waterpark",
@@ -4523,7 +4556,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1169,
-        "accommodation": "Resort Tip Top Presta 6 pers",
+        "accommodation": "Resort Tip Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=dune_fleurie&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=1595&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -4782,7 +4815,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 1106,
-        "accommodation": "Jasmijn Top Presta 6 pers",
+        "accommodation": "Jasmijn Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=la_mirabelle&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=6593&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -5047,7 +5080,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 938,
-        "accommodation": "Resort Top Presta 6 Pers",
+        "accommodation": "Resort Top Presta 6 Pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=fredland&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=734&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -5290,7 +5323,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1089,
+        "accommodation": "Premium stacaravan 32 m², 3 slaapkamers, airco (zonder airco: stacaravan Malin 32 m², € 973); op 23 aug geen stacaravan met 3 slaapkamers vrij",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/2436/search/"
+      }
+    },
     "sources": {
       "vacansoleil-camping": {
         "label": "Vacansoleil · camping",
@@ -5542,7 +5581,18 @@
         "checked": "2026-12-06"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1694,
+        "accommodation": "Mobile home Premium 35 m², 3 slaapkamers, airco niet vermeld, via Homair; exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/sudsee-camp?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-21&end_date=2027-08-28"
+      },
+      "2027-08-23": {
+        "amountEUR": 1522,
+        "accommodation": "Mobile home Premium 35 m², 3 slaapkamers, airco niet vermeld, via Homair; exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/sudsee-camp?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-23&end_date=2027-08-30"
+      }
+    },
     "sources": {
       "eurocamp-zwemmen-en-camping": {
         "label": "Eurocamp · zwemmen en camping",
@@ -6595,7 +6645,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 994,
-        "accommodation": "ResortBay Top Presta 6 pers",
+        "accommodation": "ResortBay Top Presta 6 pers (3 slaapkamers)",
         "sourceUrl": "https://www.capfun.nl/php/tableau_resa2024.php?bouton=mois-8-2027&page=camping2020&camping=joncal&lang=NL&mois=8&annee=2027&sejour_arrivee=SAMEDI&sejour_option=CLIMATISATION&sejour_nb_pers=4&id_resa_thelis=6534&sejour_type=LOCATION&sejour_duree=8&no_cascade=1"
       }
     },
@@ -7834,7 +7884,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 725,
-        "accommodation": "Stacaravan 35 m² Standard (3 slaapkamers), airco niet vermeld",
+        "accommodation": "Stacaravan 35 m² Standard (3 slaapkamers), airco niet vermeld; prijs na vroegboekkorting van 10% tot 1 februari 2027, daarna € 805",
         "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-aubepines?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
@@ -8336,7 +8386,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 851,
-        "accommodation": "Premium Standard-stacaravan (3 slaapkamers), zonder airco",
+        "accommodation": "Premium Standard-stacaravan (3 slaapkamers), zonder airco; prijs na vroegboekkorting van 10% tot 31 januari 2027, daarna € 945",
         "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-la-steniole?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
@@ -9222,7 +9272,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1464,
+        "accommodation": "Aankomst vrijdag 20 aug (Landal kent geen zaterdagaankomst): 6-persoons stacaravan 6MH2, ca. 38 m², 3 slaapkamers, 2 badkamers, airco niet vermeld; € 1.464,20 inclusief toeslagen voor 4 personen",
+        "sourceUrl": "https://www.landal.nl/parken/warsberg/prijzen-en-beschikbaarheid"
+      },
+      "2027-08-23": {
+        "amountEUR": 1574,
+        "accommodation": "6-persoons bungalow 6B1, ca. 62 m², 3 slaapkamers (geen stacaravan vrij); € 1.574,20 inclusief toeslagen voor 4 personen",
+        "sourceUrl": "https://www.landal.nl/parken/warsberg/prijzen-en-beschikbaarheid"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -9419,7 +9480,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1036,
+        "accommodation": "6-Personen Mobilheim (3 slaapkamers), airco niet vermeld; 7 × € 148 per nacht, bedlinnen optioneel € 9,80 per bed",
+        "sourceUrl": "https://pruemtal.de/index.php/pruemtal-camping/mobilheime"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -9623,7 +9690,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 742,
+        "accommodation": "Stacaravan Famille, 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/15917/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 702,
+        "accommodation": "Stacaravan Famille, 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/15917/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -9878,7 +9956,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 599,
-        "accommodation": "Homeflower Premium 34 m² (3 slaapkamers), zonder airco",
+        "accommodation": "Homeflower Premium 34 m² (3 slaapkamers), zonder airco; prijs na vroegboekkorting van 20% tot 31 januari 2027, daarna € 749",
         "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-l-ile-des-trois-rois?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
@@ -10308,7 +10386,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1472,
+        "accommodation": "Stacaravan Loisir Pacifique 40 m², 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/2006/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 1472,
+        "accommodation": "Stacaravan Loisir Pacifique 40 m², 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/2006/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -13154,7 +13243,7 @@
     "priceQuotes": {
       "2027-08-21": {
         "amountEUR": 788,
-        "accommodation": "Chalet Comfort+ 35 m² (3 kamers), airco niet vermeld",
+        "accommodation": "Chalet Comfort+ 35 m² (3 slaapkamers), airco niet vermeld; prijs na vroegboekkorting van 10% tot 31 januari 2027, daarna € 875",
         "sourceUrl": "https://nl.flowercampings.com/get-camping-accommodation/camping-les-bouleaux?searchStartDate=21%2F08%2F2027&searchEndDate=28%2F08%2F2027&nbPerson=4&fallback="
       }
     },
@@ -13751,7 +13840,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 880,
+        "accommodation": "Cottage Privilege, 3 slaapkamers, 1 badkamer, geen airco vermeld; op 23 aug geen accommodatie met 3 slaapkamers vrij",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/3724/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -13929,7 +14024,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 770,
+        "accommodation": "Stacaravan 33 m², 3 slaapkamers, geen airco vermeld; prijs na € 20 tijdelijke korting",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/1891/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 790,
+        "accommodation": "Stacaravan 33 m², 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/1891/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -14153,7 +14259,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1168,
+        "accommodation": "Stacaravan Taos 40 m², 3 slaapkamers, 2 badkamers, airco (zonder airco: stacaravan Florès 34 m², € 951)",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/4529/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 1074,
+        "accommodation": "Stacaravan Taos 40 m², 3 slaapkamers, 2 badkamers, airco (zonder airco: stacaravan Florès 34 m², € 853)",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/4529/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -14758,7 +14875,18 @@
         "note": "Bungalows 5B, 6B1, 6B2, 6BD en 6CE (ca. 60–70 m²) en safaritent 6ST (ca. 40 m²) met 3 slaapkamers. Airco wordt bij geen van de typen genoemd."
       }
     },
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 903,
+        "accommodation": "Mobile home Comfort 33 m², 3 slaapkamers, airco, via Homair (Landal toont nog niets); exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/wirfttal?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-21&end_date=2027-08-28"
+      },
+      "2027-08-23": {
+        "amountEUR": 787,
+        "accommodation": "Mobile home Comfort 33 m², 3 slaapkamers, airco, via Homair (Landal toont nog niets); exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/wirfttal?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-23&end_date=2027-08-30"
+      }
+    },
     "photos": [
       {
         "src": "https://cdn.acsi.eu/6/9/3/1/6931c8a567e26.jpg?impolicy=ec-redesign-detail-image",
