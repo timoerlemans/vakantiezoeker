@@ -1,11 +1,11 @@
 // Compacte specificatietabel: één rij per camping, vaste kolommen plus de
 // kenmerken waarop gefilterd wordt of die als wens gelden.
 
-import { FACETS_BY_KEY, factValue } from "../facets.mjs";
-import { PRICE_FACET, valueOf } from "../search.mjs";
-import { createCompareToggle, createSaveButton } from "./actions.mjs";
-import { detailHref, element, link } from "./dom.mjs";
-import { formatValue } from "./format.mjs";
+import { FACETS_BY_KEY, factValue } from "../facets.js";
+import { PRICE_FACET, valueOf } from "../search.js";
+import { createCompareToggle, createSaveButton } from "./actions.js";
+import { detailHref, element, link } from "./dom.js";
+import { formatValue } from "./format.js";
 
 const BASE_COLUMNS = ["distanceKm", "price", "reviewScore", "slides", "toddlerWaterPark", "heatedToddlerPool", "heatedOutdoorPools", "airConditioning"];
 

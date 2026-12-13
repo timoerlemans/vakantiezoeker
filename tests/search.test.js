@@ -12,8 +12,8 @@ import {
   relaxations,
   sortCampings,
   wishScore,
-} from "../src/search.mjs";
-import { decodeState, encodeState } from "../src/url-state.mjs";
+} from "../src/search.js";
+import { decodeState, encodeState } from "../src/url-state.js";
 
 // Bouwt een fictieve camping in schema v2 uit losse kenmerken.
 function camping({ id, country = null, name = id, region, notes, priceQuotes, reviews, ...facts }) {

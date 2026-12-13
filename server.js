@@ -11,7 +11,6 @@ const contentTypes = new Map([
   [".html", "text/html"],
   [".css", "text/css"],
   [".js", "text/javascript"],
-  [".mjs", "text/javascript"],
   [".json", "application/json"],
   [".webp", "image/webp"],
   [".png", "image/png"],

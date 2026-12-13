@@ -1,9 +1,9 @@
 // Resultaatkaarten en de fotoviewer.
 
-import { factValue, FACETS_BY_KEY } from "../facets.mjs";
-import { createCardActions } from "./actions.mjs";
-import { detailHref, link } from "./dom.mjs";
-import { formatFact, formatPrice, formatValue } from "./format.mjs";
+import { factValue, FACETS_BY_KEY } from "../facets.js";
+import { createCardActions } from "./actions.js";
+import { detailHref, link } from "./dom.js";
+import { formatFact, formatPrice, formatValue } from "./format.js";
 
 export function fact(label, value) {
   const item = document.createElement("div");

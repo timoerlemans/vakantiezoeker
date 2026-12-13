@@ -12,7 +12,7 @@
 //   &sort=price-asc  &aankomst=2027-08-23
 //   &weergave=kaart  &vergelijk=id-a,id-b  &bewaard=ja
 
-import { MAX_COMPARE } from "./compare.mjs";
+import { MAX_COMPARE } from "./compare.js";
 import {
   ARRIVAL_DATES,
   MAX_WISH_WEIGHT,
@@ -21,7 +21,7 @@ import {
   defaultState,
   filterFacet,
   isActive,
-} from "./search.mjs";
+} from "./search.js";
 
 const RESERVED = new Set(["q", "onbekend", "wens", "sort", "aankomst", "weergave", "vergelijk", "bewaard"]);
 

@@ -1,8 +1,8 @@
 // Vult de foto's van campings aan uit de galerij op een bronpagina.
 //
 // Gebruik:
-//   node scripts/import-photos.mjs                       # alle campings met een Capfun-campingpagina
-//   node scripts/import-photos.mjs id:bronsleutel ...    # één of meer gekozen pagina's
+//   node scripts/import-photos.js                       # alle campings met een Capfun-campingpagina
+//   node scripts/import-photos.js id:bronsleutel ...    # één of meer gekozen pagina's
 //   ... --write                                          # schrijft campings.json bij
 //
 // Het script neemt afbeeldingen met een alt-tekst uit de map waar de meeste

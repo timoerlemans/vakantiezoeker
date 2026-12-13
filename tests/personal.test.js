@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { bestIndexes, compareRows, toggleCompare } from "../src/compare.mjs";
-import { createPersonalStore } from "../src/personal.mjs";
+import { bestIndexes, compareRows, toggleCompare } from "../src/compare.js";
+import { createPersonalStore } from "../src/personal.js";
 
 function memoryStorage(initial = {}) {
   const data = new Map(Object.entries(initial));

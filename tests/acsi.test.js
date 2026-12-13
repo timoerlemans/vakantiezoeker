@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { applyAcsi, extractAcsi, extractSize, mapAmenities, mapRating, mapSize } from "../scripts/import-acsi.mjs";
+import { applyAcsi, extractAcsi, extractSize, mapAmenities, mapRating, mapSize } from "../scripts/import-acsi.js";
 
 // Fictieve pagina: de schema.org-JSON staat ge-escaped in een Next.js-stream,
 // zoals op Eurocampings.

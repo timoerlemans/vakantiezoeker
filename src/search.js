@@ -1,15 +1,15 @@
 // De zoekmachine zonder DOM: filteren, teltallen per filteroptie, vrij zoeken,
 // wensscore en sorteren. Alles werkt op een zoekstatus (zie createState) en
-// leest kenmerken uit src/facets.mjs.
+// leest kenmerken uit src/facets.js.
 
-import { FACETS, FACETS_BY_KEY, GROUPS, factValue } from "./facets.mjs";
+import { FACETS, FACETS_BY_KEY, GROUPS, factValue } from "./facets.js";
 
 export const ARRIVAL_DATES = [
   { value: "2027-08-21", label: "Za 21–28 aug" },
   { value: "2027-08-23", label: "Ma 23–30 aug" },
 ];
 
-// De prijs hangt af van de gekozen aankomstdag en staat daarom niet in facets.mjs.
+// De prijs hangt af van de gekozen aankomstdag en staat daarom niet in facets.js.
 export const PRICE_FACET = {
   key: "price",
   label: "Huurprijs voor 7 nachten",

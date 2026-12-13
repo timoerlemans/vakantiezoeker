@@ -1,9 +1,9 @@
 // Opstart: laadt de catalogus, leest de zoekstatus uit de URL en tekent het
 // filterpaneel, de chips en de resultaten opnieuw bij elke wijziging.
 
-import { toggleCompare } from "./compare.mjs";
-import { factValue } from "./facets.mjs";
-import { createPersonalStore } from "./personal.mjs";
+import { toggleCompare } from "./compare.js";
+import { factValue } from "./facets.js";
+import { createPersonalStore } from "./personal.js";
 import {
   ARRIVAL_DATES,
   SORTS,
@@ -15,16 +15,16 @@ import {
   relaxations,
   sortCampings,
   wishScore,
-} from "./search.mjs";
-import { decodeState, encodeState } from "./url-state.mjs";
-import { createCompareView } from "./ui/compare-view.mjs";
-import { createDetailView } from "./ui/detail.mjs";
-import { element } from "./ui/dom.mjs";
-import { createFilterPanel, renderChips } from "./ui/filters.mjs";
-import { plural } from "./ui/format.mjs";
-import { createResultsMap } from "./ui/map.mjs";
-import { createCampingCard } from "./ui/results.mjs";
-import { createResultsTable } from "./ui/table.mjs";
+} from "./search.js";
+import { decodeState, encodeState } from "./url-state.js";
+import { createCompareView } from "./ui/compare-view.js";
+import { createDetailView } from "./ui/detail.js";
+import { element } from "./ui/dom.js";
+import { createFilterPanel, renderChips } from "./ui/filters.js";
+import { plural } from "./ui/format.js";
+import { createResultsMap } from "./ui/map.js";
+import { createCampingCard } from "./ui/results.js";
+import { createResultsTable } from "./ui/table.js";
 
 const DETAIL_HASH = /^#camping\/(.+)$/;
 const COMPARE_HASH = "#vergelijken";

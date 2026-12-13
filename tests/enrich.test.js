@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { applyEnrichment, augustSeaTemp, augustStats, climateUrl, driveMinutes, isCoastal, seaTempUrl } from "../scripts/enrich-open-data.mjs";
+import { applyEnrichment, augustSeaTemp, augustStats, climateUrl, driveMinutes, isCoastal, seaTempUrl } from "../scripts/enrich-open-data.js";
 
 test("drive time rounds to five minutes and rejects missing durations", () => {
   assert.equal(driveMinutes(0), 0);

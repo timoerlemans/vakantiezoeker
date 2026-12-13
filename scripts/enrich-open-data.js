@@ -7,9 +7,9 @@
 //     van Open-Meteo, alleen voor campings aan of bij de kust
 //
 // Gebruik:
-//   node scripts/enrich-open-data.mjs           # toont wat er zou veranderen
-//   node scripts/enrich-open-data.mjs --write   # schrijft campings.json bij
-//   node scripts/enrich-open-data.mjs <id> ...  # alleen deze campings
+//   node scripts/enrich-open-data.js           # toont wat er zou veranderen
+//   node scripts/enrich-open-data.js --write   # schrijft campings.json bij
+//   node scripts/enrich-open-data.js <id> ...  # alleen deze campings
 //
 // Bestaande waarden met een andere bron dan deze scripts blijven staan.
 

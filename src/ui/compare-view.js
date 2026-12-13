@@ -1,10 +1,10 @@
 // Vaste balk onderin met de campings die je vergelijkt, en een pagina
 // (#vergelijken) met de vergelijkingstabel per kenmerkgroep.
 
-import { MAX_COMPARE, bestIndexes, compareRows } from "../compare.mjs";
-import { detailHref, element, link } from "./dom.mjs";
-import { formatValue } from "./format.mjs";
-import { createPhoto } from "./results.mjs";
+import { MAX_COMPARE, bestIndexes, compareRows } from "../compare.js";
+import { detailHref, element, link } from "./dom.js";
+import { formatValue } from "./format.js";
+import { createPhoto } from "./results.js";
 
 function cellText(facet, value) {
   if (value === true) return "✓ Ja";

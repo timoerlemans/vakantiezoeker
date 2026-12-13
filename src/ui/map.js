@@ -1,11 +1,11 @@
 // Kaartweergave met Leaflet (staat in vendor/leaflet) en tegels van
 // OpenStreetMap. Leaflet laadt pas als iemand de kaart opent.
 
-import { FACETS_BY_KEY, factValue } from "../facets.mjs";
-import { createSaveButton } from "./actions.mjs";
-import { detailHref, element, link } from "./dom.mjs";
-import { formatPrice, formatValue } from "./format.mjs";
-import { createPhoto } from "./results.mjs";
+import { FACETS_BY_KEY, factValue } from "../facets.js";
+import { createSaveButton } from "./actions.js";
+import { detailHref, element, link } from "./dom.js";
+import { formatPrice, formatValue } from "./format.js";
+import { createPhoto } from "./results.js";
 
 export const ORIGIN = { lat: 51.589, lon: 4.919, label: "Rijen (vertrekpunt)" };
 

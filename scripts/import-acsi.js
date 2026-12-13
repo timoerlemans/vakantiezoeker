@@ -3,9 +3,9 @@
 //
 // Een camping doet mee als hij een bron "acsi" heeft met de URL van zijn
 // Eurocampings-pagina. Gebruik:
-//   node scripts/import-acsi.mjs            # toont wat er zou veranderen
-//   node scripts/import-acsi.mjs --write    # schrijft campings.json bij
-//   node scripts/import-acsi.mjs --list id  # toont alle ACSI-voorzieningen van één camping
+//   node scripts/import-acsi.js            # toont wat er zou veranderen
+//   node scripts/import-acsi.js --write    # schrijft campings.json bij
+//   node scripts/import-acsi.js --list id  # toont alle ACSI-voorzieningen van één camping
 //
 // ACSI laat campings jaarlijks inspecteren. De pagina bevat schema.org-gegevens
 // (aggregateRating en amenityFeature); die leest dit script. Waarden uit een
@@ -123,7 +123,7 @@ export function mapAmenities(amenities) {
   else if (toddler && /^(ja|nee)$/i.test(toddler[1].properties.Verwarmd ?? "")) {
     facts.heatedToddlerPool = /^ja$/i.test(toddler[1].properties.Verwarmd);
   }
-  // Een apart peuterbad telt als peuterwaterpark (zie de uitleg in facets.mjs).
+  // Een apart peuterbad telt als peuterwaterpark (zie de uitleg in facets.js).
   if (has(amenities, /^Waterspeeltuin/) || toddler?.[1].present) facts.toddlerWaterPark = true;
   if (has(amenities, /glijbaan/i)) facts.slides = true;
   if (has(amenities, /golfslagbad/i)) facts.wavePool = true;

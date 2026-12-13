@@ -1,12 +1,12 @@
-// Controleert campings.json tegen src/facets.mjs en toont per kenmerk hoeveel
+// Controleert campings.json tegen src/facets.js en toont per kenmerk hoeveel
 // campings een bekende waarde hebben.
 //
-//   node scripts/check-catalogue.mjs [bestand]
+//   node scripts/check-catalogue.js [bestand]
 
 import { readFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 
-import { FACETS, FACETS_BY_KEY, GROUPS, PHOTO_CATEGORIES, factValue } from "../src/facets.mjs";
+import { FACETS, FACETS_BY_KEY, GROUPS, PHOTO_CATEGORIES, factValue } from "../src/facets.js";
 
 const PHOTO_CATEGORY_KEYS = new Set(PHOTO_CATEGORIES.map(({ key }) => key));
 const ARRIVAL_DATE = /^\d{4}-\d{2}-\d{2}$/;

@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "npx --yes wrangler d1 migrations apply vakantiezoeker --local && npx --yes wrangler dev",
     "deploy": "npx --yes wrangler d1 migrations apply vakantiezoeker --remote && npx --yes wrangler deploy",
-    "test": "node --test tests/*.test.mjs && node scripts/check-catalogue.mjs",
-    "reis:nieuw": "node scripts/reis.mjs nieuw",
-    "reis:nieuwe-link": "node scripts/reis.mjs nieuwe-link"
+    "test": "node --test tests/*.test.js && node scripts/check-catalogue.js",
+    "reis:nieuw": "node scripts/trip.js nieuw",
+    "reis:nieuwe-link": "node scripts/trip.js nieuwe-link"
   }
 }

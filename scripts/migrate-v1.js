@@ -1,7 +1,7 @@
 // Zet campings.json eenmalig om van schema v1 (losse velden) naar v2 (facts
 // met bronverwijzing, bronnen als map, foto's met categorie).
 //
-//   node scripts/migrate-v1.mjs [bestand]
+//   node scripts/migrate-v1.js [bestand]
 
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";

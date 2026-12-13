@@ -6,7 +6,7 @@ Een Nederlandstalige, statische campingvergelijker voor week 34 van 2027, met ve
 
 - HTML, CSS, JavaScript en JSON. De pagina heeft geen framework of buildstap.
 - Een moderne browser en Node.js 22.13 of hoger. De lokale server en de tests gebruiken alleen ingebouwde Node.js-modules (de Worker-tests draaien op `node:sqlite`).
-- De beslisflow (`reis.html`, `src/reis/`) draait op een [Cloudflare Worker](https://developers.cloudflare.com/workers/) met static assets en een [D1](https://developers.cloudflare.com/d1/)-database. De Worker (`worker/index.mjs`) draait alleen voor `/api/*`; al het andere zijn statische bestanden. [Wrangler](https://developers.cloudflare.com/workers/wrangler/) wordt via `npx` gestart en hoeft niet geïnstalleerd te worden.
+- De beslisflow (`reis.html`, `src/trip/`) draait op een [Cloudflare Worker](https://developers.cloudflare.com/workers/) met static assets en een [D1](https://developers.cloudflare.com/d1/)-database. De Worker (`worker/index.js`) draait alleen voor `/api/*`; al het andere zijn statische bestanden. [Wrangler](https://developers.cloudflare.com/workers/wrangler/) wordt via `npx` gestart en hoeft niet geïnstalleerd te worden.
 - [Leaflet](https://leafletjs.com/) 1.9.4 voor de kaart. Leaflet staat in `vendor/leaflet/` (de ESM-build uit het npm-pakket, met `LICENSE.txt`, BSD-2-Clause). De kaarttegels komen van OpenStreetMap, met de vereiste bronvermelding.
 
 ## Installeren
@@ -23,12 +23,12 @@ cd vakantiezoeker
 Start de webserver vanuit de projectmap.
 
 ```sh
-node --watch server.mjs
+node --watch server.js
 ```
 
-Open <http://127.0.0.1:8000> in je browser. Node start de server automatisch opnieuw als `server.mjs` verandert. Ververs de pagina om wijzigingen te zien en stop de server met `Ctrl+C`.
+Open <http://127.0.0.1:8000> in je browser. Node start de server automatisch opnieuw als `server.js` verandert. Ververs de pagina om wijzigingen te zien en stop de server met `Ctrl+C`.
 
-Als er nog een server draait met het oude startcommando, stop die dan eerst met `Ctrl+C`. Wil je een andere poort gebruiken, start dan bijvoorbeeld met `node --watch server.mjs 8001` en open <http://127.0.0.1:8001>.
+Als er nog een server draait met het oude startcommando, stop die dan eerst met `Ctrl+C`. Wil je een andere poort gebruiken, start dan bijvoorbeeld met `node --watch server.js 8001` en open <http://127.0.0.1:8001>.
 
 ## Beslisflow lokaal en online
 
@@ -60,9 +60,9 @@ De afstanden zijn autoroutes vanaf een vast punt in Rijen (51.589, 4.919), afger
 De afstand, de rijtijd, het weer en de zeewatertemperatuur in augustus komen uit open bronnen en worden met een script berekend:
 
 ```sh
-node scripts/enrich-open-data.mjs           # toont wat er zou veranderen
-node scripts/enrich-open-data.mjs --write   # schrijft campings.json bij
-node scripts/enrich-open-data.mjs <id> ...  # alleen deze campings
+node scripts/enrich-open-data.js           # toont wat er zou veranderen
+node scripts/enrich-open-data.js --write   # schrijft campings.json bij
+node scripts/enrich-open-data.js <id> ...  # alleen deze campings
 ```
 
 - **Afstand:** een camping zonder afstand krijgt de lengte van de OSRM-route en de bron `route`. Een opgeslagen afstand blijft staan; wijkt de route meer dan 5% af, dan meldt het script dat.
@@ -75,16 +75,16 @@ Het script overschrijft geen waarden die uit een andere bron komen. Open-Meteo h
 Reviewscores en geïnspecteerde voorzieningen komen van [ACSI Eurocampings](https://www.eurocampings.nl/). Een camping doet mee als hij een bron `acsi` heeft met de URL van zijn Eurocampings-pagina:
 
 ```sh
-node scripts/import-acsi.mjs              # toont wat er zou veranderen
-node scripts/import-acsi.mjs --write      # schrijft campings.json bij
-node scripts/import-acsi.mjs --list <id>  # toont alle ACSI-voorzieningen van één camping
+node scripts/import-acsi.js              # toont wat er zou veranderen
+node scripts/import-acsi.js --write      # schrijft campings.json bij
+node scripts/import-acsi.js --list <id>  # toont alle ACSI-voorzieningen van één camping
 ```
 
 Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken die ACSI eenduidig vastlegt: zwembaden, verwarmd peuterbad, waterspeeltuin, glijbanen, natuurlijk zwemwater, zwemkledingregels, afstand tot de zee, landschap (kust tot 3 km van zee, bos, meer, rivier), het aantal plaatsen (toerplaatsen, vaste plaatsen en huuraccommodaties samen, met de verdeling als toelichting), miniclub en de taal van de animatie, speeltuinen, restaurant en winkel. Een voorziening die ACSI niet noemt, blijft onbekend. Is een waarde al bekend zonder bron en zegt ACSI hetzelfde, dan wordt ACSI de bron. Spreekt ACSI een bestaande waarde tegen, dan blijft die staan en meldt het script een conflict om na te kijken. De score staat in `reviews` met bron `acsi`, op een schaal van 10.
 
 ### Opbouw van een camping
 
-`src/facets.mjs` beschrijft elk kenmerk: het label, de groep, het type (`bool`, `number`, `enum`, `multi` of `text`) en of het filter standaard aanstaat. Een camping in `campings.json` heeft deze velden:
+`src/facets.js` beschrijft elk kenmerk: het label, de groep, het type (`bool`, `number`, `enum`, `multi` of `text`) en of het filter standaard aanstaat. Een camping in `campings.json` heeft deze velden:
 
 - `id`, `name`, `country`, `region`, `notes` en `bookingUrl`.
 - `location`: `lat` en `lon` van de camping.
@@ -97,11 +97,11 @@ Het script leest de schema.org-gegevens van de pagina en vult alleen kenmerken d
 Controleer de catalogus na elke wijziging. Het script meldt fouten in het schema en toont per kenmerk hoeveel campings een bekende waarde en een eigen bron hebben:
 
 ```sh
-node scripts/check-catalogue.mjs
-node scripts/check-catalogue.mjs --verbose   # toont ook de gegevens zonder eigen bron
+node scripts/check-catalogue.js
+node scripts/check-catalogue.js --verbose   # toont ook de gegevens zonder eigen bron
 ```
 
-`scripts/migrate-v1.mjs` heeft de catalogus eenmalig omgezet van het oude platte schema. Op een omgezet bestand verandert het script niets.
+`scripts/migrate-v1.js` heeft de catalogus eenmalig omgezet van het oude platte schema. Op een omgezet bestand verandert het script niets.
 
 De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 en 7 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
 
@@ -110,9 +110,9 @@ De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijsch
 Een camping heeft tot 15 foto’s. Voor campings met een Capfun-campingpagina vult een script de galerij aan:
 
 ```sh
-node scripts/import-photos.mjs                     # toont wat er zou veranderen
-node scripts/import-photos.mjs --write             # schrijft campings.json bij
-node scripts/import-photos.mjs <id>:<bronsleutel>  # leest de galerij van één gekozen bronpagina
+node scripts/import-photos.js                     # toont wat er zou veranderen
+node scripts/import-photos.js --write             # schrijft campings.json bij
+node scripts/import-photos.js <id>:<bronsleutel>  # leest de galerij van één gekozen bronpagina
 ```
 
 Het script neemt de foto’s met een alt-tekst uit de map met de meeste galerijfoto’s. De alt-tekst wordt het bijschrift, zonder de naam en de plaats van de camping. Het eerste trefwoord in de tekst bepaalt de categorie; zonder trefwoord wordt het *park* als de tekst de camping noemt en anders *omgeving*. Bestaande foto’s blijven staan. Nieuwe foto’s vullen eerst aan tot 6 voor zwemmen, 4 voor accommodatie, 3 voor het park en 2 voor de omgeving, en daarna in de volgorde van de pagina. Elke nieuwe link wordt eerst opgevraagd.
@@ -123,7 +123,7 @@ De vijf fictieve voorbeelden (in hetzelfde schema) en hun gegenereerde afbeeldin
 
 ## Zoeken en filteren
 
-Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets.mjs` waarvoor gegevens bestaan, wordt een filter. Achter elke optie staat hoeveel campings je overhoudt als je die optie kiest. Een filter telt zichzelf daarbij niet mee. Kenmerken zonder gegevens staan onderaan het paneel genoemd. Ze worden filterbaar zodra de catalogus ze bevat.
+Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets.js` waarvoor gegevens bestaan, wordt een filter. Achter elke optie staat hoeveel campings je overhoudt als je die optie kiest. Een filter telt zichzelf daarbij niet mee. Kenmerken zonder gegevens staan onderaan het paneel genoemd. Ze worden filterbaar zodra de catalogus ze bevat.
 
 - **Standaardfilters:** *Peuterbad verwarmd* en *Alle buitenbaden verwarmd* staan aan bij het openen. Je zet ze uit met de chip of het vinkje. **Standaardfilters** zet ze terug. Een onverwarmd buitenpeuterbad telt als niet verwarmd. Natuurlijke zwemvijvers en sproeiplekken zonder bad tellen niet mee.
 - **Onbekend:** een camping zonder gegevens voor een kenmerk valt standaard buiten een actief filter. Met **ook onbekend tonen** blijft hij erin.
@@ -154,8 +154,8 @@ Het filterpaneel werkt zoals de Tweakers Pricewatch. Elk kenmerk uit `src/facets
 Voer de JavaScript-tests uit en controleer de catalogus:
 
 ```sh
-node --test tests/*.test.mjs
-node scripts/check-catalogue.mjs
+node --test tests/*.test.js
+node scripts/check-catalogue.js
 ```
 
 Of allebei in één keer met `npm test`.

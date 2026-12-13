@@ -1,4 +1,4 @@
-# Alleen wat hieronder met ! staat, komt online. Al het andere (server.mjs,
+# Alleen wat hieronder met ! staat, komt online. Al het andere (server.js,
 # scripts/, tests/, worker/, migrations/, documentatie) blijft privé.
 *
 !index.html

@@ -2,13 +2,13 @@
 // kenmerken met hun bron, prijzen per aankomstdag, reviews, een minikaart en
 // een eigen notitie.
 
-import { FACETS, GROUPS, PHOTO_CATEGORIES, factValue } from "../facets.mjs";
-import { ARRIVAL_DATES } from "../search.mjs";
-import { createCompareToggle, createSaveButton } from "./actions.mjs";
-import { element, link } from "./dom.mjs";
-import { formatPrice, formatValue } from "./format.mjs";
-import { createMiniMap } from "./map.mjs";
-import { createPhotoStrip, fact } from "./results.mjs";
+import { FACETS, GROUPS, PHOTO_CATEGORIES, factValue } from "../facets.js";
+import { ARRIVAL_DATES } from "../search.js";
+import { createCompareToggle, createSaveButton } from "./actions.js";
+import { element, link } from "./dom.js";
+import { formatPrice, formatValue } from "./format.js";
+import { createMiniMap } from "./map.js";
+import { createPhotoStrip, fact } from "./results.js";
 
 function section(title) {
   const wrapper = element("section", "detail-section");

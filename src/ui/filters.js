@@ -6,7 +6,7 @@
 // Het paneel wordt één keer opgebouwd. Daarna zet update() de teltallen en de
 // stand van elk invoerveld, zodat de focus en de cursor blijven staan.
 
-import { factValue } from "../facets.mjs";
+import { factValue } from "../facets.js";
 import {
   FILTER_FACETS,
   FILTER_GROUPS,
@@ -15,9 +15,9 @@ import {
   defaultState,
   facetOptions,
   filterFacet,
-} from "../search.mjs";
-import { element } from "./dom.mjs";
-import { formatRange, formatValue } from "./format.mjs";
+} from "../search.js";
+import { element } from "./dom.js";
+import { formatRange, formatValue } from "./format.js";
 
 const HISTOGRAM_BINS = 12;
 let uniqueId = 0;

@@ -3,10 +3,10 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { runInNewContext } from "node:vm";
 
-import { coverageReport, validateCatalogue } from "../scripts/check-catalogue.mjs";
-import { migrateCamping, photoCategory } from "../scripts/migrate-v1.mjs";
-import { FACETS, GROUPS, averageReview, factValue } from "../src/facets.mjs";
-import { formatFact } from "../src/ui/format.mjs";
+import { coverageReport, validateCatalogue } from "../scripts/check-catalogue.js";
+import { migrateCamping, photoCategory } from "../scripts/migrate-v1.js";
+import { FACETS, GROUPS, averageReview, factValue } from "../src/facets.js";
+import { formatFact } from "../src/ui/format.js";
 
 test("unknown facts display as Onbekend and remain distinct from Nee", () => {
   assert.equal(formatFact(null), "Onbekend");
@@ -209,11 +209,11 @@ test("HTTP startup loads the app as a JavaScript module", async () => {
 
   assert.equal(loadedScripts.length, 1);
   assert.equal(loadedScripts[0].type, "module");
-  assert.equal(loadedScripts[0].src, "./src/main.mjs");
+  assert.equal(loadedScripts[0].src, "./src/main.js");
 });
 
 test("the Node server serves the page and assets without exposing hidden files", async () => {
-  const { createStaticServer } = await import("../server.mjs");
+  const { createStaticServer } = await import("../server.js");
   const server = createStaticServer();
   await new Promise((resolve, reject) => {
     server.once("error", reject);
@@ -245,16 +245,16 @@ test("the Node server serves the page and assets without exposing hidden files",
 
     assert.equal((await fetch(`${baseUrl}/favicon.ico`)).status, 204);
 
-    assert.equal((await fetch(`${baseUrl}/src/main.mjs`)).status, 200);
-    assert.equal((await fetch(`${baseUrl}/app.mjs`)).status, 404);
+    assert.equal((await fetch(`${baseUrl}/src/main.js`)).status, 200);
+    assert.equal((await fetch(`${baseUrl}/app.js`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/styles.css`)).status, 200);
-    assert.equal((await fetch(`${baseUrl}/src/facets.mjs`)).status, 200);
+    assert.equal((await fetch(`${baseUrl}/src/facets.js`)).status, 200);
     assert.equal((await fetch(`${baseUrl}/.env`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/src/.env`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/src/%2e%2e/.env`)).status, 404);
-    assert.equal((await fetch(`${baseUrl}/src/%252e%252e/server.mjs`)).status, 404);
+    assert.equal((await fetch(`${baseUrl}/src/%252e%252e/server.js`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/src/%252e%252e/%252e%252e/etc/passwd.json`)).status, 404);
-    assert.equal((await fetch(`${baseUrl}/scripts/check-catalogue.mjs`)).status, 404);
+    assert.equal((await fetch(`${baseUrl}/scripts/check-catalogue.js`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/README.md`)).status, 404);
     assert.equal((await fetch(`${baseUrl}/`, { method: "POST" })).status, 405);
   } finally {

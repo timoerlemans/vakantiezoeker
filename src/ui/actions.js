@@ -2,8 +2,8 @@
 // tabel, kaart en detailweergave gebruiken dezelfde knoppen, zodat ze overal
 // hetzelfde werken.
 
-import { MAX_COMPARE } from "../compare.mjs";
-import { element } from "./dom.mjs";
+import { MAX_COMPARE } from "../compare.js";
+import { element } from "./dom.js";
 
 export function createSaveButton(camping, { personal }) {
   const button = element("button", "save-button");

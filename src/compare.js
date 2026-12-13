@@ -1,8 +1,8 @@
 // Bouwt de vergelijkingstabel: per kenmerkgroep de rijen met de waarde van
 // elke camping en of die waarden verschillen.
 
-import { FACETS, GROUPS } from "./facets.mjs";
-import { PRICE_FACET, valueOf } from "./search.mjs";
+import { FACETS, GROUPS } from "./facets.js";
+import { PRICE_FACET, valueOf } from "./search.js";
 
 export const MAX_COMPARE = 4;
 

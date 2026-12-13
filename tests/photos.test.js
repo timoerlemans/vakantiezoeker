@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { captionFromAlt, categorize, extractGallery, mergePhotos } from "../scripts/import-photos.mjs";
+import { captionFromAlt, categorize, extractGallery, mergePhotos } from "../scripts/import-photos.js";
 
 const PAGE = `
 <img class="owl-lazy" data-src="photo/VOORBEELD/Web/grandes1280/01.webp" alt="Kleurrijke waterglijbanen en buitenzwembaden op camping CAPFUN Voorbeeldpark in Ergens.">
