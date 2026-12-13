@@ -36,7 +36,7 @@ button { font: inherit; color: inherit; }
 .lijst { margin: 8px 0 0; padding-left: 20px; }
 /* Swipe card */
 .swipe-kop { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: .9rem; }
-.kaart { position: relative; height: max(380px, calc(100dvh - 230px)); border-radius: 20px; overflow: hidden; background: #33413b; color: #fff; touch-action: pan-y; user-select: none; transition: transform .15s; }
+.kaart { position: relative; will-change: transform; height: max(380px, calc(100dvh - 230px)); border-radius: 20px; overflow: hidden; background: #33413b; color: #fff; touch-action: pan-y; user-select: none; transition: transform .15s; }
 .kaart-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .kaart-foto.leeg { display: grid; place-items: center; color: #fffa; }
 .balkjes { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; gap: 4px; }
@@ -138,3 +138,15 @@ button { font: inherit; color: inherit; }
 .boeken { margin-top: 14px; display: grid; gap: 10px; }
 .boeken a.knop { text-decoration: none; }
 .finalist a { color: var(--accent); }
+/* Swipe transitions: the judged card flies out, the next one comes in */
+.kaart.weg-leuk, .kaart.weg-nee { transition: transform .28s ease-in, opacity .28s ease-in; opacity: 0; }
+.kaart.weg-leuk { transform: translateX(120%) rotate(16deg); }
+.kaart.weg-nee { transform: translateX(-120%) rotate(-16deg); }
+.kaart.binnen { animation: binnen .3s ease-out; }
+@keyframes binnen { from { transform: translateY(24px) scale(.94); opacity: .2; } to { transform: none; opacity: 1; } }
+.onthulling.was-leuk { background: #e3f4e8; border-color: #b9e0c5; }
+.onthulling.was-nee { background: #fbe9e6; border-color: #efc6be; }
+.onthulling small { color: var(--muted); }
+.onthulling.match small { color: #fffd; }
+.reset { margin-top: 18px; font-size: .9rem; }
+@media (prefers-reduced-motion: reduce) { .kaart.binnen { animation: none; } }
