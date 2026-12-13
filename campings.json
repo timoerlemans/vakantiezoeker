@@ -739,7 +739,7 @@
       },
       {
         "source": "google",
-        "score": 4.0,
+        "score": 4,
         "scale": 5,
         "checked": "2026-12-13"
       }
@@ -2174,6 +2174,16 @@
       "kidsClub": {
         "value": true,
         "source": "l-hirondelle-waterpark"
+      },
+      "restaurant": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "Restaurant op de camping."
+      },
+      "supermarket": {
+        "value": "op het terrein",
+        "source": "anwb-camping",
+        "note": "Kleine supermarkt op de camping; een grotere kruidenier op 500 m."
       }
     },
     "reviews": [
@@ -2220,7 +2230,7 @@
         "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.5822&longitude=5.1243&start_date=2015-08-01&end_date=2024-08-31&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FBerlin"
       },
       "anwb-camping": {
-        "label": "ANWB Camping · Capfun L’Hirondelle",
+        "label": "ANWB Camping",
         "url": "https://www.anwbcamping.nl/campings/camping-l-hirondelle-oteppe"
       },
       "zoover": {
@@ -3844,7 +3854,8 @@
       },
       "indoorPool": {
         "value": false,
-        "source": "acsi"
+        "source": "anwb-camping",
+        "note": "Verwarmd buitenzwembad met kleuterbad; het dichtstbijzijnde binnenzwembad ligt op 1 km."
       },
       "outdoorPool": {
         "value": true,
@@ -5808,6 +5819,11 @@
         "value": true,
         "source": "sudsee-camp-chalets",
         "note": "Chalet type 3: 3 slaapkamers, 2 douches en 2 wc's op 40 m², maximaal 6 personen. Airco wordt niet genoemd."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "ANWB noemt animatie voor kinderen."
       }
     },
     "reviews": [
@@ -5877,6 +5893,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/S%C3%BCdsee-Camp/@52.9319167,9.9650667,14z/data=!3m1!5s0x47b035784567a14f:0xad73d8990e613597!4m9!3m8!1s0x47b03570c614a745:0x83ea5b1df676e2ae!5m2!4m1!1i2!8m2!3d52.931671!4d9.965242!16s%2Fg%2F1tw_m8ns"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/suedsee-camp"
       }
     },
     "photos": [
@@ -6921,6 +6941,21 @@
       "kidsClub": {
         "value": true,
         "source": "capfun-camping-en-waterpark"
+      },
+      "indoorPool": {
+        "value": true,
+        "source": "capfun-fr",
+        "note": "Verwarmd overdekt zwembad naast het verwarmde buitenbad met glijbanen."
+      },
+      "restaurant": {
+        "value": false,
+        "source": "capfun-fr",
+        "note": "Geen echt restaurant: een foodtruck met terras op de camping; restaurants op 100 m."
+      },
+      "supermarket": {
+        "value": "op loopafstand",
+        "source": "capfun-fr",
+        "note": "Winkels voor dagelijkse boodschappen op 700 m."
       }
     },
     "reviews": [
@@ -6962,6 +6997,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Capfun+-+Joncal/@49.386871,-1.054301,14z/data=!4m9!3m8!1s0x480b0acf29fe7453:0xe7f14896906415eb!5m2!4m1!1i2!8m2!3d49.388297!4d-1.051525!16s%2Fg%2F1tfvglwk"
+      },
+      "capfun-fr": {
+        "label": "Capfun (Frans)",
+        "url": "https://www.capfun.com/camping-france-basse_normandie-joncal-FR.html"
       }
     },
     "photos": [
@@ -7939,6 +7978,11 @@
       "poolHours": {
         "value": "Dagelijks 10.00–20.00 vrij zwemmen; 9.00–10.00 banenzwemmen voor volwassenen. Alleen voor parkgasten.",
         "source": "westhove-openingstijden"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "ANWB noemt animatie voor kinderen."
       }
     },
     "reviews": [
@@ -8000,6 +8044,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Westhove+Domburg/@51.55581,3.51442,14z/data=!4m9!3m8!1s0x47c495fb2227bd8d:0xf5688d6dbe398ccd!5m2!4m1!1i2!8m2!3d51.5564645!4d3.5148614!16s%2Fg%2F1tkl2hl5"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/ardoer-camping-westhove"
       }
     },
     "photos": [
@@ -9430,7 +9478,8 @@
       },
       "indoorPool": {
         "value": false,
-        "source": "acsi"
+        "source": "anwb-camping",
+        "note": "Verwarmd buitenzwembad met twee bassins; het dichtstbijzijnde binnenzwembad ligt op 5 km."
       },
       "outdoorPool": {
         "value": true,
@@ -9512,6 +9561,16 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "heatedToddlerPool": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "Het verwarmde zwembad heeft een apart kinderbad."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "Animatie voor kinderen; in het hoogseizoen workshops en optredens door het recreatieteam."
       }
     },
     "reviews": [
@@ -9561,6 +9620,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Kompas+Beach+Resort+Nieuwpoort/@51.1308476,2.772183,17z/data=!4m9!3m8!1s0x47c3c33e34846289:0xec26f58c721f4ef4!5m2!4m1!1i2!8m2!3d51.1308476!4d2.772183!16s%2Fg%2F1tf9s2rj"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/kompas-camping"
       }
     },
     "photos": [
@@ -9898,7 +9961,8 @@
       },
       "indoorPool": {
         "value": false,
-        "source": "acsi"
+        "source": "anwb-camping",
+        "note": "Buitenzwembad met kleuterbad en waterglijbaan; het dichtstbijzijnde binnenzwembad ligt op 8 km."
       },
       "outdoorPool": {
         "value": true,
@@ -9962,6 +10026,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "Animatie voor kinderen."
       }
     },
     "reviews": [
@@ -10013,6 +10082,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Pr%C3%BCmtal-Camping+Oberweis+(Eifel)/@49.95889,6.42453,14z/data=!4m9!3m8!1s0x47bfe70c9f4c1c89:0x238ae8bc85a1419e!5m2!4m1!1i2!8m2!3d49.958806!4d6.423847!16s%2Fg%2F1thbvt1j"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/pruemtal-camping-oberweis"
       }
     },
     "photos": [
@@ -11882,7 +11955,8 @@
       },
       "indoorPool": {
         "value": false,
-        "source": "acsi"
+        "source": "campingdirect",
+        "note": "Eén verwarmd openluchtzwembad met kinderbad en jacuzzi."
       },
       "outdoorPool": {
         "value": true,
@@ -11936,6 +12010,11 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Stacaravan Loggia (35 m², 2–6 personen) met 3 aparte slaapkamers."
       }
     },
     "reviews": [
@@ -11981,6 +12060,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Hohenbusch/@50.24167,6.09306,14z/data=!4m9!3m8!1s0x47c0759f3f5b6b09:0x576ef25ebf7134e0!5m2!4m1!1i2!8m2!3d50.2423867!4d6.0927998!16s%2Fg%2F1xpwhy2z"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/nl/reservering-standplaats-stacaravan/liege/camping-burg-reuland/camping-hohenbusch"
       }
     },
     "photos": [
@@ -12296,6 +12379,30 @@
         "caption": "Glijbaan en springkussen in de speeltuin",
         "category": "park",
         "source": "anwb-camping"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/325/00001111190.jpg?h=480&format=webp",
+        "caption": "Luchtfoto van de camping aan zee",
+        "category": "park",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/325/00001295079.jpg?h=250&format=webp",
+        "caption": "Uitzicht over de baai vanaf de camping",
+        "category": "omgeving",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/325/00001295080.jpg?h=250&format=webp",
+        "caption": "Houten chalet met terras",
+        "category": "accommodatie",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/325/00001295788.jpg?w=650&format=webp",
+        "caption": "Verwarmd buitenbad met de speeltuin ernaast",
+        "category": "zwemmen",
+        "source": "campingdirect"
       }
     ]
   },
@@ -12540,7 +12647,8 @@
       },
       "indoorPool": {
         "value": false,
-        "source": "acsi"
+        "source": "anwb-camping",
+        "note": "Verwarmd buitenzwembad (zonnecollectoren); het dichtstbijzijnde binnenzwembad ligt op 10 km. Wel een grote binnenspeeltuin."
       },
       "outdoorPool": {
         "value": true,
@@ -12599,6 +12707,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "kidsClub": {
+        "value": false,
+        "source": "anwb-camping",
+        "note": "Volgens ANWB is er omwille van de rust geen amusementsprogramma; kinderen vermaken zich in het zwembad, de speeltuinen en de natuur."
       }
     },
     "reviews": [
@@ -12644,6 +12757,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Auf+Kengert/@49.79994,6.19792,14z/data=!4m9!3m8!1s0x4795576e516c7291:0x337d3303825c4148!5m2!4m1!1i2!8m2!3d49.7998494!4d6.198137!16s%2Fg%2F1vmr09tt"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/camping-auf-kengert"
       }
     },
     "photos": [
@@ -13365,6 +13482,30 @@
         "caption": "Honfleur weerspiegeld in de haven",
         "category": "omgeving",
         "source": "acsi"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/162/00001174237.jpg?h=480&format=webp",
+        "caption": "Buitenbad met glijbanen naast het overdekte bad",
+        "category": "zwemmen",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/162/00000848108.jpg?h=250&format=webp",
+        "caption": "Terras bij het overdekte zwembad",
+        "category": "park",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/162/00000848106.jpg?h=250&format=webp",
+        "caption": "Overdekt zwembad",
+        "category": "zwemmen",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/162/00001174236.jpg?w=650&format=webp",
+        "caption": "Hoofdgebouw tussen het groen",
+        "category": "park",
+        "source": "campingdirect"
       }
     ]
   },
@@ -14619,6 +14760,30 @@
         "caption": "Kampeerplaats tussen de bomen",
         "category": "park",
         "source": "pincamp-portes-d-alsace"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/7578/00001009541.png?h=480&format=webp",
+        "caption": "Aquagym in het overdekte bad",
+        "category": "zwemmen",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/7578/00000579480.jpg?h=250&format=webp",
+        "caption": "Speelveld met speeltoestel",
+        "category": "park",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/7578/00001100274.jpg?h=250&format=webp",
+        "caption": "Snackbar met afhaalbalie",
+        "category": "park",
+        "source": "campingdirect"
+      },
+      {
+        "src": "https://static.secureholiday.net/static/Pictures/7578/00001009540.png?w=650&format=webp",
+        "caption": "Pizza's uit de houtoven",
+        "category": "park",
+        "source": "campingdirect"
       }
     ]
   },
@@ -14912,6 +15077,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "Meerdere stacaravans van 30–33 m² met 3 slaapkamers."
       }
     },
     "reviews": [
@@ -14968,6 +15138,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Pommiers+Des+Trois+Pays/@50.77975,1.94767,14z/data=!4m9!3m8!1s0x47dc492f90c700f5:0x3a4a682409249006!5m2!4m1!1i2!8m2!3d50.7803057!4d1.9489069!16s%2Fg%2F1tg789tj"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/camping-les-pommiers-des-trois-pays"
       }
     },
     "photos": [
@@ -15648,6 +15822,11 @@
         "value": true,
         "source": "acsi",
         "note": "Vakantiewoning type CN (95 m², 2–6 personen): een slaapkamer en een woonslaapkamer, en op de dakverdieping nog twee slaapkamers. Dit staat in de accommodatielijst op Eurocampings. Airco wordt niet genoemd."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "anwb-camping",
+        "note": "ANWB noemt animatie voor kinderen."
       }
     },
     "priceQuotes": {},
@@ -15749,6 +15928,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Family+-+Resort+Kleinenzhof/@48.73744,8.57622,14z/data=!4m9!3m8!1s0x47976abb969d05ff:0xab09ee11bec7efb4!5m2!4m1!1i2!8m2!3d48.737798!4d8.576353!16s%2Fg%2F1tc_7m4w"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/family-resort-kleinenzhof"
       }
     }
   },
@@ -15999,7 +16182,8 @@
       },
       "indoorPool": {
         "value": false,
-        "source": "acsi"
+        "source": "anwb-camping",
+        "note": "Verwarmd buitenzwembad met kleuterbad; het dichtstbijzijnde binnenzwembad ligt op 5 km."
       },
       "outdoorPool": {
         "value": true,
@@ -16169,6 +16353,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Auf+dem+Simpel/@53.02553,9.85975,14z/data=!4m9!3m8!1s0x47b1b38210310cc1:0xba9c7d14f6bfde42!5m2!4m1!1i2!8m2!3d53.0245499!4d9.8580428!16s%2Fg%2F11h0ll5hx"
+      },
+      "anwb-camping": {
+        "label": "ANWB Camping",
+        "url": "https://www.anwbcamping.nl/campings/campingplatz-auf-dem-simpel"
       }
     }
   }
