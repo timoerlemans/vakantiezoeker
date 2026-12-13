@@ -1,6 +1,7 @@
 // Home screen: the current dealbreakers and the size of the stack.
 import { count, formatEuro } from "./catalogue.js";
 import { escapeHtml as esc } from "./dom.js";
+import { swipeProgress } from "./swipe.js";
 import { currentDealbreakers, openWizard, wizardBusyBy } from "./wizard.js";
 
 function summary(rules) {
@@ -10,6 +11,12 @@ function summary(rules) {
     rules.threeBedrooms ? "3 slaapkamers" : "slaapkamers maakt niet uit",
     rules.heatedToddlerPool ? "verwarmd peuterbad" : "peuterbad maakt niet uit",
   ];
+}
+
+function swipeLabel({ done, total }) {
+  if (!done) return "Begin met swipen";
+  if (done === total) return "Klaar met swipen";
+  return `Verder met swipen (nog ${total - done})`;
 }
 
 export function renderStart(ctx) {
@@ -24,15 +31,25 @@ export function renderStart(ctx) {
   } else {
     const { total, unknownPrice } = count(ctx.campings, rules);
     const setBy = ctx.nameOf(ctx.state.settings.dealbreakers.by);
+    const mine = swipeProgress(ctx);
+    const everyone = ctx.state.participants.map((participant) => {
+      const { done } = swipeProgress(ctx, participant.id);
+      return `<li>${esc(participant.name)}: ${done === total ? "klaar" : done ? `${done} van ${total}` : "nog niet begonnen"}</li>`;
+    }).join("");
     ctx.app.innerHTML = `<h1>Hoi ${esc(ctx.nameOf(ctx.me))}</h1>
       <p class="sub">${total} campings om te swipen${unknownPrice ? `, waarvan ${unknownPrice} zonder bekende prijs` : ""}.</p>
       ${busyNote}
       <div class="paneel"><strong>Dealbreakers</strong>${setBy ? ` <small>(ingesteld door ${esc(setBy)})</small>` : ""}
         <ul class="lijst">${summary(rules).map((line) => `<li>${esc(line)}</li>`).join("")}</ul></div>
+      <div class="paneel"><strong>Swipen</strong><ul class="lijst">${everyone}</ul></div>
       <div class="knoppen kolom">
-        <button class="knop" type="button" disabled>Begin met swipen <small>(komt eraan)</small></button>
+        <button class="knop" type="button" id="swipen">${swipeLabel(mine)}</button>
         <button class="knop licht" type="button" id="wizard">Dealbreakers aanpassen</button>
       </div>`;
   }
   ctx.app.querySelector("#wizard").addEventListener("click", () => openWizard(ctx));
+  ctx.app.querySelector("#swipen")?.addEventListener("click", () => {
+    ctx.view = "swipe";
+    ctx.render();
+  });
 }
