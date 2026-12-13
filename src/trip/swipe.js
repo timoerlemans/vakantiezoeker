@@ -2,6 +2,7 @@
 import { assess, factValue } from "./catalogue.js";
 import { CATEGORY_LABELS, PHOTO_ORDER, chips, orderedPhotos, quickLine } from "./card.js";
 import { escapeHtml as esc } from "./dom.js";
+import { failedPhotos, openLightbox } from "../lightbox.js";
 import { MATCH_LIKES, checksFrom, likeCount, swipeStack, verdictIndex } from "./verdicts.js";
 import { currentDealbreakers } from "./wizard.js";
 
@@ -15,6 +16,9 @@ const AMENITIES = [
   ["kidsClub", "Kidsclub"],
 ];
 const PHOTO_SWIPE = 40;
+
+// The photos of a camping in card order, without links that failed to load in this browser.
+const workingPhotos = (camping) => orderedPhotos(camping).filter((photo) => !failedPhotos.has(photo.src));
 
 // Verdicts not yet confirmed by the server, shown right away so swiping feels instant.
 const pending = new Map();
@@ -52,7 +56,7 @@ export function swipeProgress(ctx, participant = ctx.me) {
 const mark = (value) => (value === true ? "✓" : value === false ? "✕" : "?");
 
 function details(camping) {
-  const photos = camping.photos ?? [];
+  const photos = workingPhotos(camping);
   const groups = PHOTO_ORDER.map((category) => ({ category, photos: photos.filter((photo) => photo.category === category) })).filter((group) => group.photos.length);
   return `<section class="details">
     <ul class="voorzieningen">${AMENITIES.map(([fact, label]) => {
@@ -60,7 +64,7 @@ function details(camping) {
       return `<li class="v-${value === true ? "ja" : value === false ? "nee" : "onbekend"}"><span aria-hidden="true">${mark(value)}</span><span class="sr">${value === true ? "wel" : value === false ? "geen" : "onbekend:"}</span> ${esc(label)}</li>`;
     }).join("")}</ul>
     ${groups.map((group) => `<h3>${esc(CATEGORY_LABELS[group.category])}</h3>
-      <div class="mozaiek">${group.photos.map((photo) => `<figure><img src="${esc(photo.src)}" alt="${esc(photo.caption)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${esc(photo.caption)}</figcaption></figure>`).join("")}</div>`).join("")}
+      <div class="mozaiek">${group.photos.map((photo) => `<figure><button class="foto-knop" type="button" data-foto="${esc(photo.src)}" aria-label="${esc(`Foto groot bekijken: ${photo.caption}`)}"><img src="${esc(photo.src)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button><figcaption>${esc(photo.caption)}</figcaption></figure>`).join("")}</div>`).join("")}
     ${camping.bookingUrl ? `<p><a href="${esc(camping.bookingUrl)}" target="_blank" rel="noopener noreferrer">Website van de camping</a></p>` : ""}
   </section>`;
 }
@@ -142,13 +146,14 @@ export function renderSwipe(ctx) {
   const camping = progress.open.find((item) => item.id === shownCamping) ?? progress.open[0];
   if (!camping) return renderDone(ctx, progress);
   if (camping.id !== shownCamping) { shownCamping = camping.id; photoIndex = 0; }
-  const photos = orderedPhotos(camping);
+  const photos = workingPhotos(camping);
   const photo = photos[photoIndex % Math.max(photos.length, 1)];
   const { questions } = assess(camping, currentDealbreakers(ctx.state), checksFrom(ctx.state.settings)[camping.id]);
   ctx.app.innerHTML = `${revealBar(ctx)}
     <div class="swipe-kop"><button class="link" type="button" id="naar-start">‹ terug</button><span>${progress.done + 1} van ${progress.total}</span></div>
     <section class="kaart${entering ? " binnen" : ""}" id="kaart">
-      ${photo ? `<img class="kaart-foto" src="${esc(photo.src)}" alt="${esc(photo.caption)}" referrerpolicy="no-referrer" draggable="false">` : ""}
+      ${photo ? `<img class="kaart-foto" src="${esc(photo.src)}" alt="${esc(photo.caption)}" referrerpolicy="no-referrer" draggable="false">` : camping.photos?.length ? `<div class="kaart-foto leeg">Geen foto beschikbaar</div>` : ""}
+      ${photo ? `<button class="vergroot" type="button" id="vergroot" aria-label="Foto groot bekijken">⤢</button>` : ""}
       ${photos.length > 1 ? `<div class="balkjes">${photos.map((_, index) => `<i class="${index === photoIndex % photos.length ? "aan" : ""}"></i>`).join("")}</div>` : ""}
       <div class="stempel leuk">LEUK</div><div class="stempel nee">NEE</div>
       <div class="kaart-info">
@@ -171,13 +176,23 @@ export function renderSwipe(ctx) {
   // The next photo of this camping and the first photo of the next camping load ahead.
   if (photos.length > 1) Object.assign(new Image(), { referrerPolicy: "no-referrer", src: photos[(photoIndex + 1) % photos.length].src });
   const next = progress.open.find((item) => item.id !== camping.id);
-  const nextPhoto = next && orderedPhotos(next)[0];
+  const nextPhoto = next && workingPhotos(next)[0];
   if (nextPhoto) Object.assign(new Image(), { referrerPolicy: "no-referrer", src: nextPhoto.src });
 
   ctx.app.querySelector("#naar-start").addEventListener("click", () => { ctx.view = null; last = null; ctx.render(); window.scrollTo(0, 0); });
   ctx.app.querySelector("#nee").addEventListener("click", () => judge(ctx, camping.id, "nope"));
   ctx.app.querySelector("#leuk").addEventListener("click", () => judge(ctx, camping.id, "like"));
-  ctx.app.querySelector(".kaart-foto")?.addEventListener("error", (event) => { event.target.replaceWith(Object.assign(document.createElement("div"), { className: "kaart-foto leeg", textContent: "Foto niet beschikbaar" })); });
+  // A photo that does not load drops out of the series; the next one takes its place.
+  ctx.app.querySelector("img.kaart-foto")?.addEventListener("error", () => {
+    failedPhotos.add(photo.src);
+    if (!dragging) ctx.render();
+  });
+  const enlarge = (src) => openLightbox(workingPhotos(camping), Math.max(0, workingPhotos(camping).findIndex((item) => item.src === src)), { title: `Foto’s van ${camping.name}` });
+  ctx.app.querySelector("#vergroot")?.addEventListener("click", () => enlarge(photo.src));
+  for (const tile of ctx.app.querySelectorAll(".foto-knop")) {
+    tile.addEventListener("click", () => enlarge(tile.dataset.foto));
+    tile.querySelector("img").addEventListener("error", () => { failedPhotos.add(tile.dataset.foto); tile.closest("figure").remove(); });
+  }
   bindUndo(ctx);
   bindDrag(ctx, camping, photos.length);
 }
@@ -193,6 +208,7 @@ function bindDrag(ctx, camping, photoCount) {
     ctx.render();
   };
   card.addEventListener("pointerdown", (event) => {
+    if (event.target.closest(".vergroot")) return;
     start = { x: event.clientX, y: event.clientY };
     dragging = true;
     card.setPointerCapture(event.pointerId);
@@ -228,7 +244,7 @@ function bindDrag(ctx, camping, photoCount) {
 // Arrow keys on a computer: ← is ✕, → is ♥.
 export function bindSwipeKeys(ctx) {
   addEventListener("keydown", (event) => {
-    if (ctx.view !== "swipe" || event.target.closest?.("input, textarea") || !shownCamping) return;
+    if (ctx.view !== "swipe" || event.target.closest?.("input, textarea, dialog") || !shownCamping) return;
     if (event.key === "ArrowLeft") ctx.app.querySelector("#nee")?.click();
     if (event.key === "ArrowRight") ctx.app.querySelector("#leuk")?.click();
   });

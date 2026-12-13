@@ -1,6 +1,7 @@
 // Resultaatkaarten en de fotoviewer.
 
 import { factValue, FACETS_BY_KEY } from "../facets.js";
+import { failedPhotos, openLightbox } from "../lightbox.js";
 import { createCardActions } from "./actions.js";
 import { detailHref, link } from "./dom.js";
 import { formatFact, formatPrice, formatValue } from "./format.js";
@@ -61,6 +62,7 @@ export function createPhoto({ src, caption, tile }, lazy = false) {
     image.style.top = `${-Math.floor(tile / 3) * 100}%`;
   }
   image.addEventListener("error", () => {
+    failedPhotos.add(src);
     frame.classList.add("photo-unavailable");
     frame.textContent = "Foto tijdelijk niet beschikbaar";
   });
@@ -70,7 +72,7 @@ export function createPhoto({ src, caption, tile }, lazy = false) {
 }
 
 // Een horizontale strook foto's met bijschrift: vegen op mobiel, pijltjes of
-// de knoppen op een computer. Geen modal: de foto's staan in de pagina zelf.
+// de knoppen op een computer. Een tik op een foto opent hem schermvullend.
 export function createPhotoStrip(camping, photos, { label, showSource = false } = {}) {
   const wrapper = document.createElement("div");
   wrapper.className = "photo-strip-wrapper";
@@ -89,7 +91,13 @@ export function createPhotoStrip(camping, photos, { label, showSource = false } 
       caption.append(" · ");
       caption.append(link(source.url, source.label, "photo-source"));
     }
-    figure.append(createPhoto(photo, true), caption);
+    const open = document.createElement("button");
+    open.type = "button";
+    open.className = "photo-open";
+    open.setAttribute("aria-label", `Foto groot bekijken: ${photo.caption}`);
+    open.append(createPhoto(photo, true));
+    open.addEventListener("click", () => openLightbox(photos, index, { title: label ?? `Foto’s van ${camping.name}` }));
+    figure.append(open, caption);
     item.append(figure);
     strip.append(item);
   });

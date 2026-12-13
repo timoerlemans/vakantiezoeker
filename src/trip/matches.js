@@ -4,6 +4,7 @@ import { chips, orderedPhotos, quickLine } from "./card.js";
 import { escapeHtml as esc } from "./dom.js";
 import { MIN_MATCHES_FOR_DUELS, duelSetup, duelStatus, jointRanking, motivation } from "./duel-screen.js";
 import { profiles } from "./duels.js";
+import { failedPhotos, openLightbox } from "../lightbox.js";
 import { checkKey, checksFrom, singleVotes, verdictIndex } from "./verdicts.js";
 import { currentDealbreakers } from "./wizard.js";
 
@@ -25,10 +26,10 @@ function openQuestions(ctx, camping, checks) {
 }
 
 function matchCard(ctx, camping, index, checks, joint) {
-  const photo = orderedPhotos(camping)[0];
+  const photo = orderedPhotos(camping).find((item) => !failedPhotos.has(item.src));
   const questions = openQuestions(ctx, camping, checks);
   return `<article class="match">
-    ${photo ? `<img src="${esc(photo.src)}" alt="${esc(photo.caption)}" loading="lazy" referrerpolicy="no-referrer">` : ""}
+    ${photo ? `<button class="foto-knop" type="button" data-fotos="${esc(camping.id)}" aria-label="${esc(`Foto’s van ${camping.name} groot bekijken`)}"><img src="${esc(photo.src)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>` : ""}
     <div class="match-tekst">
       <h2>${esc(camping.name)}</h2>
       <p class="waar">${esc(camping.region)} · ${esc(camping.country)}</p>
@@ -119,6 +120,12 @@ export function renderMatches(ctx) {
   ctx.app.querySelector("#naar-duels")?.addEventListener("click", () => { ctx.view = "duels"; ctx.render(); window.scrollTo(0, 0); });
   ctx.app.querySelector("#naar-finale")?.addEventListener("click", () => { ctx.view = "finale"; ctx.render(); window.scrollTo(0, 0); });
   ctx.app.querySelector("#verder-swipen")?.addEventListener("click", () => { ctx.view = "swipe"; ctx.render(); window.scrollTo(0, 0); });
+  for (const button of ctx.app.querySelectorAll("[data-fotos]")) {
+    const camping = ctx.campings.find((item) => item.id === button.dataset.fotos);
+    button.addEventListener("click", () => openLightbox(orderedPhotos(camping), 0, { title: `Foto’s van ${camping.name}` }));
+    // A first photo that does not load is skipped on the next render.
+    button.querySelector("img").addEventListener("error", (event) => { failedPhotos.add(event.target.getAttribute("src")); ctx.render(); }, { once: true });
+  }
   for (const button of ctx.app.querySelectorAll("[data-check]")) {
     button.addEventListener("click", () => {
       const camping = button.dataset.check;

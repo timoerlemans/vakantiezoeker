@@ -107,6 +107,8 @@ De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 en 7 d
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De foto’s staan in een strook die je op mobiel opzij veegt en op een computer met de pijltjes of de knoppen ‹ › doorloopt. De app laadt ze via de openbare links van de aanbieders. Op de detailpagina staat bij elke foto de fotobron.
 
+Een tik op een foto opent de schermvullende fotoviewer (`src/lightbox.js`). Dat werkt in de strook, op de detailpagina en in de beslisflow: op de swipekaart via de knop ⤢ en in de fotolijst eronder. In de viewer veeg je of gebruik je ← →, en Esc of ✕ sluit hem. Foto’s die niet laden, worden overgeslagen. De swipekaart en de viewer slaan zo’n foto daarna de rest van het bezoek over. Sommige sites weigeren foto’s op een andere website (Chrome meldt dan `ERR_BLOCKED_BY_ORB`). Foto’s van zulke sites horen niet in de catalogus.
+
 Een camping heeft tot 15 foto’s. Voor campings met een Capfun-campingpagina vult een script de galerij aan:
 
 ```sh
