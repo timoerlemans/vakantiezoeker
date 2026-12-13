@@ -4,6 +4,7 @@ import { createApi, follow, readToken } from "./api.js";
 import { loadCatalogue } from "./catalogue.js";
 import { escapeHtml as esc } from "./dom.js";
 import { renderStart } from "./start.js";
+import { bindSwipeKeys, renderSwipe } from "./swipe.js";
 import { renderWizard } from "./wizard.js";
 
 const app = document.querySelector("#app");
@@ -96,11 +97,14 @@ function render() {
   renderBar();
   if (!ctx.me) return renderWho();
   if (ctx.view === "wizard") return renderWizard(ctx);
+  if (ctx.view === "swipe") return renderSwipe(ctx);
   return renderStart(ctx);
 }
 
 // Another trip link in the same tab: start over with that token.
 addEventListener("hashchange", () => { if (/(?:^#|&)r=/.test(location.hash)) location.reload(); });
+
+bindSwipeKeys(ctx);
 
 if (api) {
   loadCatalogue().then((campings) => { ctx.campings = campings; render(); }, (error) => { ctx.error = error; render(); });
