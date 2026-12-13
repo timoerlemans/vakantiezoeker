@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vakantiezoeker",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    // De repo-root is de assetsmap; .assetsignore laat alleen de site door.
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vakantiezoeker",
+      "database_id": "a412a90b-0bae-405c-889d-c66d31e7f582",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

@@ -7,6 +7,6 @@ if (window.location.protocol === "file:") {
 } else {
   const appScript = document.createElement("script");
   appScript.type = "module";
-  appScript.src = "./src/main.mjs";
+  appScript.src = "./src/main.js";
   document.head.appendChild(appScript);
 }

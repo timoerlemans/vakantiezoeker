@@ -1,0 +1,23 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #23332d; --accent: #2e6048; --pale: #e5eee7; --line: #dce2dc; --muted: #62706a; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #f2f4ef; min-height: 100dvh; display: flex; flex-direction: column; }
+main { width: 100%; max-width: 640px; margin: 0 auto; padding: 16px 16px 32px; flex: 1; }
+h1 { font-size: 1.6rem; line-height: 1.15; margin: 8px 0 4px; }
+.sub { color: var(--muted); margin: 0 0 18px; }
+button { font: inherit; color: inherit; }
+.balk { display: flex; justify-content: space-between; align-items: center; gap: 12px; max-width: 640px; width: 100%; margin: 0 auto; padding: 12px 16px 0; color: var(--muted); font-size: .9rem; }
+.balk strong { color: #23332d; }
+.link { background: none; border: 0; color: var(--accent); text-decoration: underline; cursor: pointer; padding: 8px 0; }
+.knop { display: block; width: 100%; padding: 14px 16px; border: 0; border-radius: 14px; background: var(--accent); color: #fff; font-weight: 700; cursor: pointer; text-align: center; }
+.knop.licht { background: #fff; color: var(--accent); border: 1px solid var(--line); }
+.knop:disabled { opacity: .45; cursor: default; }
+.keuzes { display: grid; gap: 10px; }
+.wie { display: flex; justify-content: space-between; align-items: center; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: #fff; cursor: pointer; text-align: left; font-size: 1.1rem; font-weight: 700; }
+.wie small { font-weight: 400; color: var(--muted); font-size: .85rem; }
+.paneel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+.melding { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); width: min(600px, calc(100% - 24px)); display: flex; gap: 12px; justify-content: space-between; align-items: center; background: #5a2620; color: #fff; padding: 12px 16px; border-radius: 12px; box-shadow: 0 4px 16px #0003; }
+.melding button { background: #fff; color: #5a2620; border: 0; border-radius: 8px; padding: 8px 12px; font-weight: 700; cursor: pointer; }
+.voet { text-align: center; padding: 12px 16px 24px; font-size: .85rem; }
+.voet a { color: var(--muted); }
+:focus-visible { outline: 3px solid #f0b429; outline-offset: 2px; }
