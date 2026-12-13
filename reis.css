@@ -100,3 +100,24 @@ button { font: inherit; color: inherit; }
 .een-stem ul { list-style: none; padding: 0; margin: 8px 0 0; }
 .een-stem li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); font-size: .9rem; }
 .een-stem small { color: var(--muted); }
+/* Duels */
+.duel { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; align-items: start; margin-top: 12px; }
+.duel img, .duel-leeg { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; background: var(--pale); display: block; }
+.duel h2 { font-size: .95rem; margin: 8px 0 4px; line-height: 1.25; }
+.duel h2 small { display: block; font-weight: 400; color: var(--muted); font-size: .8rem; }
+.duel-label { grid-column: 1 / -1; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); border-top: 1px solid var(--line); padding-top: 6px; margin-top: 6px; }
+.duel-waarde { font-size: .85rem; padding: 3px 6px; border-radius: 8px; }
+.duel-waarde.beter { background: var(--pale); font-weight: 700; }
+.duel-waarde .m, .duel-waarde.beter .m { color: var(--muted); font-weight: 400; }
+.duel .knop { margin-top: 14px; }
+.midden { text-align: center; }
+.top3 { list-style: none; padding: 0; margin: 12px 0; }
+.top3 li { display: grid; grid-template-columns: 84px 1fr; gap: 12px; align-items: start; padding: 10px 0; border-top: 1px solid var(--line); }
+.top3 img, .top3 .duel-leeg { width: 84px; height: 64px; aspect-ratio: auto; object-fit: cover; border-radius: 10px; }
+.top3 small { display: block; color: var(--muted); font-size: .85rem; margin-top: 2px; }
+.zin { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.bijstellen { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 6px 12px; margin-bottom: 12px; }
+.bijstellen div { display: grid; grid-template-columns: 1fr auto auto auto; gap: 8px; align-items: center; padding: 6px 0; }
+.bijstellen em { color: var(--muted); font-size: .85rem; font-style: normal; }
+.bijstellen .knopje { width: 40px; padding: 6px 0; }
+.samen-plek { margin: 6px 0 0; font-size: .9rem; }
