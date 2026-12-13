@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { assess, count, formatDuration, price, stack } from "../src/trip/catalogue.js";
+import { assess, count, formatDuration, formatEuro, price, stack } from "../src/trip/catalogue.js";
 
 const campings = JSON.parse(readFileSync(new URL("../campings.json", import.meta.url), "utf8"));
 const make = (facts, priceQuotes) => ({ id: "x", facts: Object.fromEntries(Object.entries(facts).map(([k, v]) => [k, { value: v }])), priceQuotes });
@@ -31,4 +31,15 @@ test("button counts match the decision in #24", () => {
 test("durations read naturally", () => {
   assert.equal(formatDuration(45), "45 min");
   assert.equal(formatDuration(305), "5u05");
+});
+
+test("a hand check overrides an unknown fact", () => {
+  const rules = { threeBedrooms: true, heatedToddlerPool: true };
+  const camping = make({ heatedToddlerPool: true });
+  assert.deepEqual(assess(camping, rules, { threeBedrooms: true }), { keep: true, questions: [] });
+  assert.deepEqual(assess(camping, rules, { threeBedrooms: false }), { keep: false });
+});
+
+test("amounts are whole euros", () => {
+  assert.equal(formatEuro(2181.5), "€ 2.182");
 });
