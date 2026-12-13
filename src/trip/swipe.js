@@ -152,10 +152,12 @@ export function renderSwipe(ctx) {
   ctx.app.innerHTML = `${revealBar(ctx)}
     <div class="swipe-kop"><button class="link" type="button" id="naar-start">‹ terug</button><span>${progress.done + 1} van ${progress.total}</span></div>
     <section class="kaart${entering ? " binnen" : ""}" id="kaart">
+      <div class="kaart-beeld">
       ${photo ? `<img class="kaart-foto" src="${esc(photo.src)}" alt="${esc(photo.caption)}" referrerpolicy="no-referrer" draggable="false">` : camping.photos?.length ? `<div class="kaart-foto leeg">Geen foto beschikbaar</div>` : ""}
       ${photo ? `<button class="vergroot" type="button" id="vergroot" aria-label="Foto groot bekijken">⤢</button>` : ""}
       ${photos.length > 1 ? `<div class="balkjes">${photos.map((_, index) => `<i class="${index === photoIndex % photos.length ? "aan" : ""}"></i>`).join("")}</div>` : ""}
       <div class="stempel leuk">LEUK</div><div class="stempel nee">NEE</div>
+      </div>
       <div class="kaart-info">
         ${photo?.caption ? `<small class="bijschrift">${esc(photo.caption)}</small>` : ""}
         <h2>${esc(camping.name)}</h2>
@@ -209,7 +211,7 @@ function bindDrag(ctx, camping, photoCount) {
   };
   card.addEventListener("pointerdown", (event) => {
     if (event.target.closest(".vergroot")) return;
-    start = { x: event.clientX, y: event.clientY };
+    start = { x: event.clientX, y: event.clientY, onPhoto: Boolean(event.target.closest(".kaart-beeld")) };
     dragging = true;
     card.setPointerCapture(event.pointerId);
   });
@@ -222,12 +224,13 @@ function bindDrag(ctx, camping, photoCount) {
     if (!start) return;
     const dx = event.clientX - start.x;
     const dy = event.clientY - start.y;
+    const tapOnPhoto = start.onPhoto;
     start = null;
     dragging = false;
     if (image()) image().style.transform = "";
     if (event.type === "pointerup" && photoCount > 1) {
       if (Math.abs(dx) > PHOTO_SWIPE && Math.abs(dx) > Math.abs(dy)) return show(dx < 0 ? 1 : -1);
-      if (Math.abs(dx) < 10 && Math.abs(dy) < 10) {
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10 && tapOnPhoto) {
         const { left, width } = card.getBoundingClientRect();
         return show(event.clientX - left < width / 2 ? -1 : 1);
       }
