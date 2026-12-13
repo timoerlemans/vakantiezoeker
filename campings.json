@@ -972,7 +972,18 @@
         "checked": "2026-12-06"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1218,
+        "accommodation": "Stacaravan Comfort Plus Lounge 30 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.162 (lodgetent met 3 slaapkamers: € 818)",
+        "sourceUrl": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg?arrival-date=21-08-2027&departure-date=28-08-2027&date-offset=0"
+      },
+      "2027-08-23": {
+        "amountEUR": 1088,
+        "accommodation": "Stacaravan Comfort Plus Lounge 30 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.012 (lodgetent met 3 slaapkamers: € 740)",
+        "sourceUrl": "https://www.roan.nl/camping/nederland/limburg/camping-de-schatberg?arrival-date=23-08-2027&departure-date=30-08-2027&date-offset=0"
+      }
+    },
     "sources": {
       "roan-camping-en-waterpark": {
         "label": "Roan · camping en waterpark",
@@ -4010,7 +4021,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1505,
+        "accommodation": "Mobile home Comfort ≥ 32 m², 3 slaapkamers, airco; Homair-prijs exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/hu-birkelt-village?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-21&end_date=2027-08-28"
+      },
+      "2027-08-23": {
+        "amountEUR": 1287,
+        "accommodation": "Mobile home Comfort ≥ 32 m², 3 slaapkamers, airco; Homair-prijs exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/hu-birkelt-village?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-23&end_date=2027-08-30"
+      }
+    },
     "sources": {
       "hu-openair-waterpark": {
         "label": "hu Openair · waterpark",
@@ -4266,7 +4288,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1449,
+        "accommodation": "Premium Lounge Compact 32 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.386",
+        "sourceUrl": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont?arrival-date=21-08-2027&departure-date=28-08-2027&date-offset=0"
+      },
+      "2027-08-23": {
+        "amountEUR": 1267,
+        "accommodation": "Premium Lounge Compact 32 m², 3 slaapkamers, airco; Roan toont daarnaast zonder uitleg € 1.182",
+        "sourceUrl": "https://www.roan.nl/camping/frankrijk/picardie/camping-la-croix-du-vieux-pont?arrival-date=23-08-2027&departure-date=30-08-2027&date-offset=0"
+      }
+    },
     "sources": {
       "homair-camping-en-waterpark": {
         "label": "Homair · camping en waterpark",
@@ -5290,7 +5323,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1089,
+        "accommodation": "Premium stacaravan 32 m², 3 slaapkamers, airco (zonder airco: stacaravan Malin 32 m², € 973); op 23 aug geen stacaravan met 3 slaapkamers vrij",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/2436/search/"
+      }
+    },
     "sources": {
       "vacansoleil-camping": {
         "label": "Vacansoleil · camping",
@@ -5542,7 +5581,18 @@
         "checked": "2026-12-06"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1694,
+        "accommodation": "Mobile home Premium 35 m², 3 slaapkamers, airco niet vermeld, via Homair; exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/sudsee-camp?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-21&end_date=2027-08-28"
+      },
+      "2027-08-23": {
+        "amountEUR": 1522,
+        "accommodation": "Mobile home Premium 35 m², 3 slaapkamers, airco niet vermeld, via Homair; exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/sudsee-camp?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-23&end_date=2027-08-30"
+      }
+    },
     "sources": {
       "eurocamp-zwemmen-en-camping": {
         "label": "Eurocamp · zwemmen en camping",
@@ -9222,7 +9272,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1464,
+        "accommodation": "Aankomst vrijdag 20 aug (Landal kent geen zaterdagaankomst): 6-persoons stacaravan 6MH2, ca. 38 m², 3 slaapkamers, 2 badkamers, airco niet vermeld; € 1.464,20 inclusief toeslagen voor 4 personen",
+        "sourceUrl": "https://www.landal.nl/parken/warsberg/prijzen-en-beschikbaarheid"
+      },
+      "2027-08-23": {
+        "amountEUR": 1574,
+        "accommodation": "6-persoons bungalow 6B1, ca. 62 m², 3 slaapkamers (geen stacaravan vrij); € 1.574,20 inclusief toeslagen voor 4 personen",
+        "sourceUrl": "https://www.landal.nl/parken/warsberg/prijzen-en-beschikbaarheid"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -9629,7 +9690,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 742,
+        "accommodation": "Stacaravan Famille, 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/15917/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 702,
+        "accommodation": "Stacaravan Famille, 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/15917/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -10314,7 +10386,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1472,
+        "accommodation": "Stacaravan Loisir Pacifique 40 m², 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/2006/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 1472,
+        "accommodation": "Stacaravan Loisir Pacifique 40 m², 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/2006/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -13757,7 +13840,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 880,
+        "accommodation": "Cottage Privilege, 3 slaapkamers, 1 badkamer, geen airco vermeld; op 23 aug geen accommodatie met 3 slaapkamers vrij",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/3724/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -13935,7 +14024,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 770,
+        "accommodation": "Stacaravan 33 m², 3 slaapkamers, geen airco vermeld; prijs na € 20 tijdelijke korting",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/1891/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 790,
+        "accommodation": "Stacaravan 33 m², 3 slaapkamers, geen airco vermeld",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/1891/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -14159,7 +14259,18 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1168,
+        "accommodation": "Stacaravan Taos 40 m², 3 slaapkamers, 2 badkamers, airco (zonder airco: stacaravan Florès 34 m², € 951)",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/4529/search/"
+      },
+      "2027-08-23": {
+        "amountEUR": 1074,
+        "accommodation": "Stacaravan Taos 40 m², 3 slaapkamers, 2 badkamers, airco (zonder airco: stacaravan Florès 34 m², € 853)",
+        "sourceUrl": "https://reservation.secureholiday.net/nl/4529/search/"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",
@@ -14764,7 +14875,18 @@
         "note": "Bungalows 5B, 6B1, 6B2, 6BD en 6CE (ca. 60–70 m²) en safaritent 6ST (ca. 40 m²) met 3 slaapkamers. Airco wordt bij geen van de typen genoemd."
       }
     },
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 903,
+        "accommodation": "Mobile home Comfort 33 m², 3 slaapkamers, airco, via Homair (Landal toont nog niets); exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/wirfttal?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-21&end_date=2027-08-28"
+      },
+      "2027-08-23": {
+        "amountEUR": 787,
+        "accommodation": "Mobile home Comfort 33 m², 3 slaapkamers, airco, via Homair (Landal toont nog niets); exclusief boekingskosten en toeristenbelasting",
+        "sourceUrl": "https://www.homair.com/en/campsite/wirfttal?adults=2&children=2&infants=0&pets=0&flexibility=0&start_date=2027-08-23&end_date=2027-08-30"
+      }
+    },
     "photos": [
       {
         "src": "https://cdn.acsi.eu/6/9/3/1/6931c8a567e26.jpg?impolicy=ec-redesign-detail-image",
