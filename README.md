@@ -116,6 +116,11 @@ Geschiedenis van de prijzen:
   - Waar er een accommodatie met airco is, staat die in de catalogus; een goedkopere zonder airco staat in de omschrijving.
   - Geen beschikbaarheid in augustus 2027: Domaine de Longemer, ClicoChic L’Écrin de Longemer (vol), Ardennen Camping Bertrix, Papillon Country Resort en Seasonova Les Portes d’Alsace.
   - De reserveringen van Camping des Bords de l’Aure openen pas in januari 2027.
+- **13 december 2026, controle van de lage prijzen:** de goedkoopste prijzen uit de eerste ronde opnieuw bekeken, om uit te sluiten dat ze bij een kleinere accommodatie hoorden. Alle Capfun- en Flower-prijzen blijken te gelden voor een accommodatie met 3 slaapkamers; de omschrijving noemt dat nu. Wat er veranderde:
+  - De lage prijzen bij Capfun komen doordat de prijzen in de laatste week van augustus flink zakken: een Resort Top Presta kost begin augustus ruim het dubbele.
+  - Bij Flower geldt tot eind januari 2027 een vroegboekkorting van 10 tot 20 procent. De omschrijving noemt nu ook de prijs zonder korting.
+  - Capfun De Pekelinge, aankomst 23 augustus: de prijs is gestegen van € 696 naar € 731.
+  - Capfun IJsselstrand, aankomst 21 augustus: alle accommodaties met 3 slaapkamers zijn inmiddels vol. De prijs blijft staan, met die opmerking erbij.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De foto’s staan in een strook die je op mobiel opzij veegt en op een computer met de pijltjes of de knoppen ‹ › doorloopt. De app laadt ze via de openbare links van de aanbieders. Op de detailpagina staat bij elke foto de fotobron.
 
