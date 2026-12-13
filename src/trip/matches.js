@@ -2,11 +2,10 @@
 import { FEATURES, assess, factValue } from "./catalogue.js";
 import { chips, orderedPhotos, quickLine } from "./card.js";
 import { escapeHtml as esc } from "./dom.js";
-import { swipeProgress } from "./swipe.js";
-import { checkKey, checksFrom, matches, singleVotes, verdictIndex } from "./verdicts.js";
+import { MIN_MATCHES_FOR_DUELS, duelSetup, duelStatus, jointRanking, motivation } from "./duel-screen.js";
+import { profiles } from "./duels.js";
+import { checkKey, checksFrom, singleVotes, verdictIndex } from "./verdicts.js";
 import { currentDealbreakers } from "./wizard.js";
-
-export const MIN_MATCHES_FOR_DUELS = 5;
 
 const VERDICT_CLASS = { like: "like", nope: "nope" };
 const verdictMark = (kind) => (kind === "like" ? "♥" : kind === "nope" ? "✕" : "nog niet");
@@ -25,7 +24,7 @@ function openQuestions(ctx, camping, checks) {
     .map(([key, feature]) => ({ key, question: feature.question }));
 }
 
-function matchCard(ctx, camping, index, checks) {
+function matchCard(ctx, camping, index, checks, joint) {
   const photo = orderedPhotos(camping)[0];
   const questions = openQuestions(ctx, camping, checks);
   return `<article class="match">
@@ -34,6 +33,7 @@ function matchCard(ctx, camping, index, checks) {
       <h2>${esc(camping.name)}</h2>
       <p class="waar">${esc(camping.region)} · ${esc(camping.country)}</p>
       <p class="wie-vindt">${whoThinksWhat(ctx, index.get(camping.id))}</p>
+      ${joint ? jointLine(joint, camping) : ""}
       <div class="chips">${chips(camping)}</div>
       <p class="snel">${esc(quickLine(camping))}</p>
       ${questions.map(({ key, question }) => `<div class="nakijken">
@@ -47,18 +47,30 @@ function matchCard(ctx, camping, index, checks) {
   </article>`;
 }
 
-function duelsBlock(ctx, count) {
-  const progress = swipeProgress(ctx);
-  const doneSwiping = progress.open.length === 0;
-  const reason = !doneSwiping
-    ? `Kan zodra je klaar bent met swipen (nog ${progress.open.length}).`
+// Place in the joint ranking, everyone's own place and, for the top 3, why.
+function jointLine(joint, camping) {
+  const position = joint.order.findIndex((row) => row.id === camping.id);
+  const row = joint.order[position];
+  const places = joint.ready.map((participant, i) => `${esc(participant.name)} ${row.places[i]}e`).join(" · ");
+  return `<p class="samen-plek"><strong>Samen ${position + 1}e</strong> · ${places}</p>
+    ${position < 3 ? `<p class="snel">${esc(motivation(camping, joint.weights, joint.data))}</p>` : ""}`;
+}
+
+function duelsBlock(ctx, setup) {
+  const count = setup.found.length;
+  const reason = setup.open
+    ? `Kan zodra je klaar bent met swipen (nog ${setup.open}).`
     : count < MIN_MATCHES_FOR_DUELS
       ? `Kan vanaf ${MIN_MATCHES_FOR_DUELS} matches; nu ${count}.`
-      : "De duels komen in de volgende stap.";
+      : "";
+  const data = setup.ready ? profiles(setup.found) : null;
+  const mine = duelStatus(ctx, ctx.me, data);
+  const label = mine === "klaar" ? "Jouw top 3" : mine === "nog niet begonnen" ? "Naar de duels" : "Verder met de duels";
+  const status = ctx.state.participants.map((participant) => `${esc(participant.name)}: ${esc(duelStatus(ctx, participant.id, data))}`).join(" · ");
   return `<div class="paneel duels-blok">
-    <button class="knop" type="button" disabled>Naar de duels</button>
-    <p class="sub klein">${esc(reason)}</p>
-    ${doneSwiping ? "" : `<button class="knop licht" type="button" id="verder-swipen">Verder met swipen</button>`}
+    <button class="knop" type="button" id="naar-duels"${setup.ready ? "" : " disabled"}>${label}</button>
+    <p class="sub klein">${reason ? esc(reason) : `In duels kies je steeds tussen twee matches. Daaruit volgt jouw top 3 en, zodra twee van jullie klaar zijn, de samen-uitslag.<br>${status}`}</p>
+    ${setup.open ? `<button class="knop licht" type="button" id="verder-swipen">Verder met swipen</button>` : ""}
   </div>`;
 }
 
@@ -84,21 +96,27 @@ export function renderMatches(ctx) {
   if (!rules) { ctx.view = null; return ctx.render(); }
   const checks = checksFrom(ctx.state.settings);
   const index = verdictIndex(ctx.state.verdicts);
-  const found = matches(ctx.campings, rules, ctx.state.verdicts, checks);
+  const setup = duelSetup(ctx);
+  const joint = jointRanking(ctx, setup.found);
+  const found = joint ? joint.order.map(({ id }) => setup.found.find((camping) => camping.id === id)) : setup.found;
   const single = singleVotes(ctx.campings, rules, ctx.state.verdicts, checks);
   const dropped = ctx.campings.filter((camping) => assess(camping, rules).keep && !assess(camping, rules, checks[camping.id]).keep);
 
   ctx.app.innerHTML = `<div class="swipe-kop"><button class="link" type="button" id="naar-start">‹ terug</button><span></span></div>
     <h1>${found.length ? `${found.length} ${found.length === 1 ? "match" : "matches"}` : "Nog geen matches"}</h1>
-    <p class="sub">${found.length ? "Campings die minstens twee van jullie leuk vinden, met de meeste ♥ bovenaan." : "Een match is een camping die minstens twee van jullie leuk vinden."}</p>
-    ${found.map((camping) => matchCard(ctx, camping, index, checks)).join("")}
-    ${duelsBlock(ctx, found.length)}
+    <p class="sub">${joint
+      ? `Op volgorde van de samen-uitslag van ${esc(joint.ready.map((participant) => participant.name).join(" en "))}. Bovenaan staat de camping waar wie hem het minst ziet zitten nog het blijst mee is.`
+      : found.length ? "Campings die minstens twee van jullie leuk vinden, met de meeste ♥ bovenaan." : "Een match is een camping die minstens twee van jullie leuk vinden."}</p>
+    ${joint ? duelsBlock(ctx, setup) : ""}
+    ${found.map((camping) => matchCard(ctx, camping, index, checks, joint)).join("")}
+    ${joint ? "" : duelsBlock(ctx, setup)}
     ${single.length ? `<section class="een-stem"><h2>Eén stem</h2>
       <p class="sub klein">Campings die precies één van jullie leuk vindt. Je kunt je oordeel hier nog omzetten.</p>
       <ul>${single.map((camping) => singleVoteRow(ctx, camping, index)).join("")}</ul></section>` : ""}
     ${dropped.length ? `<section class="een-stem"><h2>Afgevallen na nakijken</h2><ul>${dropped.map((camping) => droppedRow(ctx, camping, checks)).join("")}</ul></section>` : ""}`;
 
   ctx.app.querySelector("#naar-start").addEventListener("click", () => { ctx.view = null; ctx.render(); });
+  ctx.app.querySelector("#naar-duels")?.addEventListener("click", () => { ctx.view = "duels"; ctx.render(); window.scrollTo(0, 0); });
   ctx.app.querySelector("#verder-swipen")?.addEventListener("click", () => { ctx.view = "swipe"; ctx.render(); window.scrollTo(0, 0); });
   for (const button of ctx.app.querySelectorAll("[data-check]")) {
     button.addEventListener("click", () => {
