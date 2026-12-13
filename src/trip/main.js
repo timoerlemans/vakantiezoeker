@@ -1,7 +1,11 @@
 // Decision flow: from the trip link to one booking.
 // Steps: who are you → dealbreakers → swipe → matches → duels → finale.
 import { createApi, follow, readToken } from "./api.js";
+import { loadCatalogue } from "./catalogue.js";
 import { escapeHtml as esc } from "./dom.js";
+import { renderStart } from "./start.js";
+import { bindSwipeKeys, renderSwipe } from "./swipe.js";
+import { renderWizard } from "./wizard.js";
 
 const app = document.querySelector("#app");
 const bar = document.querySelector("#balk");
@@ -17,6 +21,8 @@ const ctx = {
   app,
   api,
   state: null,
+  campings: null,
+  view: null,
   error: null,
   me: localStorage.getItem(meKey),
   nameOf: (id) => ctx.state?.participants.find((participant) => participant.id === id)?.name,
@@ -77,11 +83,6 @@ function renderWho() {
   for (const button of app.querySelectorAll(".wie")) button.addEventListener("click", () => chooseMe(button.dataset.id));
 }
 
-function renderStart() {
-  app.innerHTML = `<h1>Hoi ${esc(ctx.nameOf(ctx.me))}</h1>
-    <p class="sub">Hier komen de dealbreakers, daarna het swipen.</p>`;
-}
-
 function renderBar() {
   const name = ctx.nameOf(ctx.me);
   bar.hidden = !name;
@@ -91,17 +92,22 @@ function renderBar() {
 
 function render() {
   if (!token) return renderNoLink();
-  if (!ctx.state) return ctx.error ? renderError() : undefined;
+  if (!ctx.state || !ctx.campings) return ctx.error ? renderError() : undefined;
   if (ctx.me && !ctx.nameOf(ctx.me)) ctx.me = null;
   renderBar();
   if (!ctx.me) return renderWho();
-  return renderStart();
+  if (ctx.view === "wizard") return renderWizard(ctx);
+  if (ctx.view === "swipe") return renderSwipe(ctx);
+  return renderStart(ctx);
 }
 
 // Another trip link in the same tab: start over with that token.
 addEventListener("hashchange", () => { if (/(?:^#|&)r=/.test(location.hash)) location.reload(); });
 
+bindSwipeKeys(ctx);
+
 if (api) {
+  loadCatalogue().then((campings) => { ctx.campings = campings; render(); }, (error) => { ctx.error = error; render(); });
   follower = follow(api, (state, error) => {
     if (state) {
       ctx.state = state;
