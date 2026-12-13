@@ -4709,6 +4709,11 @@
         "value": true,
         "source": "capfun-camping-en-waterpark",
         "note": "In de bar en bij de receptie."
+      },
+      "restaurant": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Restaurant, snackbar en bar op de camping."
       }
     },
     "reviews": [
@@ -4765,6 +4770,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Capfun+-+Dune+Fleurie/@50.318075,1.582771,14z/data=!4m9!3m8!1s0x47dde76c8ba8873d:0x67546bb1fd2f09d3!5m2!4m1!1i2!8m2!3d50.3187692!4d1.583376!16s%2Fg%2F1tj95pzn"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/somme/campsite-quend-plage-les-pins/capfun-dune-fleurie"
       }
     },
     "photos": [
@@ -5506,6 +5515,11 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "De Premium-stacaravans met 3 slaapkamers hebben airco, de Malin- en Comfort-varianten niet."
       }
     },
     "reviews": [
@@ -5527,6 +5541,13 @@
         "source": "google",
         "score": 3.4,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 7.49,
+        "scale": 10,
+        "count": 55,
         "checked": "2026-12-13"
       }
     ],
@@ -5585,6 +5606,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Flower+Camping+Vitamin'/@49.9002778,1.0744444,14z/data=!4m9!3m8!1s0x47e09882b776f2bb:0xeefe3e90bda9aae4!5m2!4m1!1i2!8m2!3d49.9002171!4d1.0736702!16s%2Fg%2F1thtnwpz"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/seine-maritime/campsite-saint-aubin-sur-scie/flower-camping-vitamin"
       }
     },
     "photos": [
@@ -7405,6 +7430,16 @@
         "value": 20,
         "source": "zeewater-augustus",
         "note": "Gemiddelde over augustus 2023–2025 op het dichtstbijzijnde zeepunt (raster van ongeveer 9 km)."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Stacaravans en huisjes met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Alleen de Prestige-stacaravan met 3 slaapkamers heeft airco."
       }
     },
     "reviews": [
@@ -7419,6 +7454,13 @@
         "source": "google",
         "score": 4.5,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.97,
+        "scale": 10,
+        "count": 2327,
         "checked": "2026-12-13"
       }
     ],
@@ -7443,6 +7485,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+du+Champ+Neuf/@50.27036,1.601,14z/data=!4m9!3m8!1s0x47dde663c1386a1b:0x1ef5848ebf52f193!5m2!4m1!1i2!8m2!3d50.2687242!4d1.6021109!16s%2Fg%2F1tw1d34_"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/somme/campsite-saint-quentin-en-tourmont/camping-le-champ-neuf"
       }
     },
     "photos": [
@@ -8198,6 +8244,13 @@
         "score": 4.2,
         "scale": 5,
         "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.73,
+        "scale": 10,
+        "count": 156,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -8243,6 +8296,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Flower+Camping+Les+Aub%C3%A9pines/@50.24975,1.612,14z/data=!4m9!3m8!1s0x47dde5d97df9840d:0xfd0ee9c2390ceaf4!5m2!4m1!1i2!8m2!3d50.249238!4d1.612503!16s%2Fg%2F1tcy3l6c"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/somme/campsite-le-crotoy/flower-camping-caravaning-les-aubepines"
       }
     },
     "photos": [
@@ -8431,6 +8488,16 @@
         "value": 8,
         "source": "klimaat-augustus",
         "note": "Gemiddelde over augustus 2015–2024: dagen met ten minste 1 mm neerslag."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Mobil Home Classic en Comfort met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "De Comfort-stacaravans met 3 slaapkamers hebben airco, de Classic-varianten niet."
       }
     },
     "reviews": [
@@ -8452,6 +8519,13 @@
         "source": "google",
         "score": 4.3,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.69,
+        "scale": 10,
+        "count": 2733,
         "checked": "2026-12-13"
       }
     ],
@@ -8476,6 +8550,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Le+Lac+d'Orient/@48.26331,4.34678,14z/data=!4m9!3m8!1s0x47ec239f2e371eb5:0xe9757c6b2d8e8221!5m2!4m1!1i2!8m2!3d48.2627273!4d4.3462663!16s%2Fg%2F1hg4vpp1t"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/aube/campsite-mesnil-st-pere/le-lac-d-orient"
       }
     },
     "photos": [
@@ -8722,6 +8800,13 @@
         "score": 4.3,
         "scale": 5,
         "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.97,
+        "scale": 10,
+        "count": 60,
+        "checked": "2026-12-13"
       }
     ],
     "priceQuotes": {
@@ -8759,6 +8844,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+La+St%C3%A9niole/@48.12122,6.82858,14z/data=!4m9!3m8!1s0x4793c0b156320bf3:0xde33fba13b82207b!5m2!4m1!1i2!8m2!3d48.1202742!4d6.8309113!16s%2Fg%2F1td125w_"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/vosges/campsite-granges-aumontzey/flower-camping-la-steniole"
       }
     },
     "photos": [
@@ -9158,6 +9247,16 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "slides": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Overdekt verwarmd bad met jacuzzi; Campingdirect noemt geen waterglijbaan (alleen een glijbaan in de speeltuin)."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Meerdere Lodge- en Evo-stacaravans met 3 slaapkamers, 28–40 m²."
       }
     },
     "reviews": [
@@ -9179,6 +9278,13 @@
         "source": "google",
         "score": 4.1,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 9.04,
+        "scale": 10,
+        "count": 98,
         "checked": "2026-12-13"
       }
     ],
@@ -9207,6 +9313,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/CAMPING+%22Le+Clos+de+Balleroy%22/@49.18678,-0.82458,14z/data=!4m9!3m8!1s0x480bb1cc443dd641:0x63596f9e792183e8!5m2!4m1!1i2!8m2!3d49.186852!4d-0.82468!16s%2Fg%2F1tls271w"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/calvados/camping-balleroy-sur-drome/camping-le-clos-de-balleroy"
       }
     },
     "photos": [
@@ -10080,6 +10190,21 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "slides": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Eén verwarmd buitenbad met peuterbad; Campingdirect noemt geen glijbaan."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Mobil-home Famille met 3 aparte slaapkamers."
+      },
+      "restaurant": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Geen restaurant genoemd, wel een bar en snackbar."
       }
     },
     "reviews": [
@@ -10094,6 +10219,13 @@
         "source": "google",
         "score": 4.4,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.87,
+        "scale": 10,
+        "count": 1261,
         "checked": "2026-12-13"
       }
     ],
@@ -10129,6 +10261,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Abijune/@49.68317,0.21369,14z/data=!4m9!3m8!1s0x47e03d1bef74e33b:0xeabe39ac6cd12081!5m2!4m1!1i2!8m2!3d49.6833844!4d0.2139983!16s%2Fg%2F11h5qf7y0s"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/seine-maritime/camping-le-tilleul/camping-abijune"
       }
     },
     "photos": [
@@ -10347,6 +10483,11 @@
         "value": true,
         "source": "flower-verhuur",
         "note": "Homeflower Premium 34m² 3 slaapkamers + overdekt terras (half overdekt terras)"
+      },
+      "slides": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Overdekt verwarmd bad en verwarmd buitenbad, allebei zonder glijbaan volgens Campingdirect."
       }
     },
     "reviews": [
@@ -10368,6 +10509,13 @@
         "source": "google",
         "score": 4.2,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.71,
+        "scale": 10,
+        "count": 570,
         "checked": "2026-12-13"
       }
     ],
@@ -10406,6 +10554,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Normandie+%7C+Flower+Camping+les+trois+rois/@49.23564,1.40025,14z/data=!4m9!3m8!1s0x47e12cd5d3c05321:0xacaa7e937c9697e5!5m2!4m1!1i2!8m2!3d49.235518!4d1.4000041!16s%2Fg%2F1tjwh0mm"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/eure/campsite-les-andelys/flower-camping-l-ile-des-trois-rois"
       }
     },
     "photos": [
@@ -10809,6 +10961,11 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Veel stacaravans en chalets met 3 slaapkamers, 35–120 m²."
       }
     },
     "reviews": [
@@ -10823,6 +10980,13 @@
         "source": "google",
         "score": 4.5,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.59,
+        "scale": 10,
+        "count": 463,
         "checked": "2026-12-13"
       }
     ],
@@ -10858,6 +11022,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Domaine+de+Champ%C3%A9/@47.88878,6.85758,14z/data=!4m9!3m8!1s0x4793cca45e669e19:0x7352a1f2d86ccdf5!5m2!4m1!1i2!8m2!3d47.8887405!4d6.8575644!16s%2Fg%2F1thw12hp"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/vosges/campsite-bussang/le-domaine-de-champe"
       }
     },
     "photos": [
@@ -11297,6 +11465,26 @@
         "value": true,
         "source": "capfun-verte-vallee",
         "note": "Olifantglijbaantje in het overdekte bad (foto « toboggan éléphant »)."
+      },
+      "slides": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Verwarmd bad (deels overdekt) met peuterbad; Campingdirect noemt geen glijbaan."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Stacaravan van 28 m² met 3 slaapkamers; er zijn ook exemplaren met 4."
+      },
+      "restaurant": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Restaurant op 0,5 km; op de camping alleen snackbar en bar, alleen in het hoogseizoen."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Gratis kinderclub van 4 tot 13 jaar, alleen in het hoogseizoen (ongeveer 8 juli–27 augustus)."
       }
     },
     "reviews": [
@@ -11311,6 +11499,13 @@
         "source": "google",
         "score": 4.4,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.8,
+        "scale": 10,
+        "count": 438,
         "checked": "2026-12-13"
       }
     ],
@@ -11335,6 +11530,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Clicochic+-+L'Ecrin+de+Longemer/@48.06247,6.96472,14z/data=!4m9!3m8!1s0x4793c51934e5dbff:0xa0fd47ed3b9f8062!5m2!4m1!1i2!8m2!3d48.062095!4d6.965798!16s%2Fg%2F1tj99ydy"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/vosges/camping-xonrupt-longemer/camping-verte-vallee-1497"
       }
     },
     "photos": [
@@ -11516,6 +11715,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Mobile Home Cottage met 3 slaapkamers, 34 m²."
       }
     },
     "reviews": [
@@ -11530,6 +11734,13 @@
         "source": "google",
         "score": 4.5,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 9.42,
+        "scale": 10,
+        "count": 413,
         "checked": "2026-12-13"
       }
     ],
@@ -11554,6 +11765,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+L'Esp%C3%A9rance/@49.30322,-1.68825,14z/data=!4m9!3m8!1s0x480c617ad4b88115:0x82d27de6a623e8db!5m2!4m1!1i2!8m2!3d49.3033148!4d-1.6884018!16s%2Fg%2F1td_x_3p"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/manche/campsite-port-bail-sur-mer/camping-l-esperance"
       }
     },
     "photos": [
@@ -11879,7 +12094,8 @@
       },
       "indoorPool": {
         "value": false,
-        "source": "acsi"
+        "source": "campingdirect",
+        "note": "Eén verwarmd buitenbad met peuterbad, open van half mei tot half september."
       },
       "outdoorPool": {
         "value": true,
@@ -11947,6 +12163,26 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "slides": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Het zwembad heeft geen glijbaan; de genoemde glijbaan staat in de speeltuin."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Optimal-stacaravan (36 m²) en chalet (40 m²) met 3 slaapkamers."
+      },
+      "restaurant": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Restaurant op 0,5 km; op de camping een bar en een snackbar alleen in het hoogseizoen."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Gratis kinderclub van 4 tot 12 jaar, alleen in het hoogseizoen (ongeveer 5 juli–26 augustus)."
       }
     },
     "reviews": [
@@ -11961,6 +12197,13 @@
         "source": "google",
         "score": 4.4,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 9.18,
+        "scale": 10,
+        "count": 886,
         "checked": "2026-12-13"
       }
     ],
@@ -11993,6 +12236,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+La+Gallouette+Port+%26+Plage+-+Normandie/@49.58447,-1.26889,14z/data=!4m9!3m8!1s0x480b65c1aa68d313:0xf704a4132fb64908!5m2!4m1!1i2!8m2!3d49.5842276!4d-1.268823!16s%2Fg%2F1tz953_m"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/manche/camping-saint-vaast-la-hougue/camping-la-gallouette"
       }
     },
     "photos": [
@@ -12130,6 +12377,11 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "slides": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Eén overdekt verwarmd bad met peuterbad; Campingdirect noemt geen glijbaan."
       }
     },
     "reviews": [
@@ -12144,6 +12396,13 @@
         "source": "google",
         "score": 4.5,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.97,
+        "scale": 10,
+        "count": 567,
         "checked": "2026-12-13"
       }
     ],
@@ -12164,6 +12423,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Les+%C3%89tangs+du+Moulin/@49.54781,3.47061,14z/data=!4m9!3m8!1s0x47e84f489c97b8c3:0xe74bcae50b352f79!5m2!4m1!1i2!8m2!3d49.5483839!4d3.470673!16s%2Fg%2F1v_w1pp4"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/aisne/campsite-suzy/les-etangs-du-moulin"
       }
     },
     "photos": [
@@ -12996,6 +13259,16 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Comfort-, Premium- en Privilège-stacaravans met 3 slaapkamers."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Gratis kinderclub van 3 tot 12 jaar, alleen in het hoogseizoen."
       }
     },
     "reviews": [
@@ -13017,6 +13290,13 @@
         "source": "google",
         "score": 4.3,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.55,
+        "scale": 10,
+        "count": 714,
         "checked": "2026-12-13"
       }
     ],
@@ -13049,6 +13329,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Domaine+de+la+Catini%C3%A8re/@49.40086,0.30661,14z/data=!4m9!3m8!1s0x47e034fe69ad5adf:0x10044ff40eceb08c!5m2!4m1!1i2!8m2!3d49.400893!4d0.30651!16s%2Fg%2F1tf706kq"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/eure/campsite-honfleur-fiquefleur-equainville/sites-et-paysages-domaine-de-la-catiniere"
       }
     },
     "photos": [
@@ -13727,6 +14011,11 @@
         "value": true,
         "source": "flower-verhuur",
         "note": "Chalet COMFORT+ 35 m² (3 kamers) + Overdekt terras"
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Club van 6 tot 15 jaar, alleen in het hoogseizoen."
       }
     },
     "reviews": [
@@ -13748,6 +14037,13 @@
         "source": "google",
         "score": 4.1,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.59,
+        "scale": 10,
+        "count": 272,
         "checked": "2026-12-13"
       }
     ],
@@ -13786,6 +14082,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Flower+Camping+Les+Bouleaux+Ranspach/@47.88006,7.01022,14z/data=!4m9!3m8!1s0x4793d3396b9d0289:0xc7d0a1bc5f177f8a!5m2!4m1!1i2!8m2!3d47.8793781!4d7.0090333!16s%2Fg%2F1tgdbb9m"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/haut-rhin/campsite-ranspach/flower-camping-les-bouleaux"
       }
     },
     "photos": [
@@ -13946,6 +14246,21 @@
       "toddlerWaterPark": {
         "value": true,
         "source": "acsi"
+      },
+      "slides": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Het buitenbad voor kinderen (eind juni–begin september) heeft een glijbaan."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Mobil Home Baobab met 3 slaapkamers."
+      },
+      "restaurant": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Restaurant op 0,6 km; op de camping een snackbar en bar."
       }
     },
     "reviews": [
@@ -13967,6 +14282,13 @@
         "source": "google",
         "score": 4.1,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 7.86,
+        "scale": 10,
+        "count": 533,
         "checked": "2026-12-13"
       }
     ],
@@ -13991,6 +14313,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+Forest/@49.435,0.82889,14z/data=!4m9!3m8!1s0x47e0fc7b7b8ca521:0xa6211bbd6993d92f!5m2!4m1!1i2!8m2!3d49.4348623!4d0.8289873!16s%2Fg%2F1tfj_473"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/fr/reservation-emplacement-mobil-home/seine-maritime/camping-jumieges/camping-de-la-foret"
       }
     },
     "photos": [
@@ -14151,6 +14477,26 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "slides": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Eén overdekt verwarmd bad met peuterbad; Campingdirect noemt geen glijbaan."
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Comfort- en Premium-cottage met 3 slaapkamers."
+      },
+      "restaurant": {
+        "value": false,
+        "source": "campingdirect",
+        "note": "Geen restaurant genoemd, alleen een bar."
+      },
+      "kidsClub": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Gratis kinderclub alleen in het hoogseizoen (ongeveer 4 juli–29 augustus)."
       }
     },
     "reviews": [
@@ -14172,6 +14518,13 @@
         "source": "google",
         "score": 4.1,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.7,
+        "scale": 10,
+        "count": 1234,
         "checked": "2026-12-13"
       }
     ],
@@ -14200,6 +14553,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Seasonova+Camping+Les+Portes+d'Alsace/@48.73111,7.35522,14z/data=!4m9!3m8!1s0x4796a0a99e9df01b:0x18cc6c70776c2ad9!5m2!4m1!1i2!8m2!3d48.7306217!4d7.3552073!16s%2Fg%2F1tr8khy6"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/bas-rhin/campsite-saverne/camping-seasonova-les-portes-d-alsace-1497"
       }
     },
     "photos": [
@@ -14801,6 +15158,16 @@
         "value": true,
         "source": "acsi",
         "note": "ACSI: dierenweide"
+      },
+      "mobileHome3Bedrooms": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Florès, Grand Large en Taos met 3 slaapkamers."
+      },
+      "airConditioning": {
+        "value": true,
+        "source": "campingdirect",
+        "note": "Alleen de Taos-stacaravan (40 m², 3 slaapkamers, 2 badkamers) heeft airco."
       }
     },
     "reviews": [
@@ -14822,6 +15189,13 @@
         "source": "google",
         "score": 4.3,
         "scale": 5,
+        "checked": "2026-12-13"
+      },
+      {
+        "source": "campingdirect",
+        "score": 8.56,
+        "scale": 10,
+        "count": 300,
         "checked": "2026-12-13"
       }
     ],
@@ -14857,6 +15231,10 @@
       "google": {
         "label": "Google Maps",
         "url": "https://www.google.com/maps/place/Camping+l'Escapade/@49.15725,-0.76017,14z/data=!4m9!3m8!1s0x480bb3b5772ae7d7:0x48d690d226ce4e32!5m2!4m1!1i2!8m2!3d49.1573659!4d-0.7599822!16s%2Fg%2F1thbw157"
+      },
+      "campingdirect": {
+        "label": "Campingdirect",
+        "url": "https://www.campingdirect.com/en/booking-pitch-mobile-home/calvados/campsite-cahagnolles/camping-l-escapade"
       }
     },
     "photos": [
