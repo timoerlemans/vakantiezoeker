@@ -10,6 +10,7 @@ import { FACETS, FACETS_BY_KEY, GROUPS, PHOTO_CATEGORIES, factValue } from "../s
 
 const PHOTO_CATEGORY_KEYS = new Set(PHOTO_CATEGORIES.map(({ key }) => key));
 const ARRIVAL_DATE = /^\d{4}-\d{2}-\d{2}$/;
+const MAX_MOOD_LENGTH = 180;
 
 function isHttps(url) {
   try {
@@ -60,6 +61,10 @@ export function validateCatalogue(campings) {
     if (!camping.name?.trim()) fail(id, "naam ontbreekt");
     if (camping.isFictional) fail(id, "fictieve camping in de echte catalogus");
     if (camping.bookingUrl !== undefined && !isHttps(camping.bookingUrl)) fail(id, "bookingUrl is geen https-link");
+    if (camping.mood !== undefined) {
+      if (typeof camping.mood !== "string" || !camping.mood.trim()) fail(id, "sfeerzin (mood) is leeg");
+      else if (camping.mood.length > MAX_MOOD_LENGTH) fail(id, `sfeerzin (mood) is langer dan ${MAX_MOOD_LENGTH} tekens`);
+    }
 
     const { lat, lon } = camping.location ?? {};
     if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) {
