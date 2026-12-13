@@ -107,7 +107,7 @@ export function renderMatches(ctx) {
     <p class="sub">${joint
       ? `Op volgorde van de samen-uitslag van ${esc(joint.ready.map((participant) => participant.name).join(" en "))}. Bovenaan staat de camping waar wie hem het minst ziet zitten nog het blijst mee is.`
       : found.length ? "Campings die minstens twee van jullie leuk vinden, met de meeste ♥ bovenaan." : "Een match is een camping die minstens twee van jullie leuk vinden."}</p>
-    ${joint ? duelsBlock(ctx, setup) : ""}
+    ${joint ? `<button class="knop finale-knop" type="button" id="naar-finale">${ctx.state.settings.booked ? "Geboekt: bekijk de finale" : "Naar de finale"}</button>${duelsBlock(ctx, setup)}` : ""}
     ${found.map((camping) => matchCard(ctx, camping, index, checks, joint)).join("")}
     ${joint ? "" : duelsBlock(ctx, setup)}
     ${single.length ? `<section class="een-stem"><h2>Eén stem</h2>
@@ -117,6 +117,7 @@ export function renderMatches(ctx) {
 
   ctx.app.querySelector("#naar-start").addEventListener("click", () => { ctx.view = null; ctx.render(); });
   ctx.app.querySelector("#naar-duels")?.addEventListener("click", () => { ctx.view = "duels"; ctx.render(); window.scrollTo(0, 0); });
+  ctx.app.querySelector("#naar-finale")?.addEventListener("click", () => { ctx.view = "finale"; ctx.render(); window.scrollTo(0, 0); });
   ctx.app.querySelector("#verder-swipen")?.addEventListener("click", () => { ctx.view = "swipe"; ctx.render(); window.scrollTo(0, 0); });
   for (const button of ctx.app.querySelectorAll("[data-check]")) {
     button.addEventListener("click", () => {
