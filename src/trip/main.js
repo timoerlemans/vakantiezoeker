@@ -3,6 +3,7 @@
 import { createApi, follow, readToken } from "./api.js";
 import { loadCatalogue } from "./catalogue.js";
 import { escapeHtml as esc } from "./dom.js";
+import { renderMatches } from "./matches.js";
 import { renderStart } from "./start.js";
 import { bindSwipeKeys, renderSwipe } from "./swipe.js";
 import { renderWizard } from "./wizard.js";
@@ -98,6 +99,7 @@ function render() {
   if (!ctx.me) return renderWho();
   if (ctx.view === "wizard") return renderWizard(ctx);
   if (ctx.view === "swipe") return renderSwipe(ctx);
+  if (ctx.view === "matches") return renderMatches(ctx);
   return renderStart(ctx);
 }
 

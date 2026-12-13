@@ -1,12 +1,10 @@
 // Swipe screen: one camping at a time, ✕ or ♥, then you see what the others thought (#25, #27).
-import { averageReview } from "../facets.js";
-import { assess, driveMinutes, factValue, formatDuration, formatEuro, price } from "./catalogue.js";
+import { assess, factValue } from "./catalogue.js";
+import { CATEGORY_LABELS, PHOTO_ORDER, chips, orderedPhotos, quickLine } from "./card.js";
 import { escapeHtml as esc } from "./dom.js";
-import { MATCH_LIKES, likeCount, swipeStack, verdictIndex } from "./verdicts.js";
+import { MATCH_LIKES, checksFrom, likeCount, swipeStack, verdictIndex } from "./verdicts.js";
 import { currentDealbreakers } from "./wizard.js";
 
-const PHOTO_ORDER = ["zwemmen", "accommodatie", "park", "omgeving"];
-const CATEGORY_LABELS = { zwemmen: "Zwemmen", accommodatie: "Accommodatie", park: "Park", omgeving: "Omgeving" };
 const AMENITIES = [
   ["indoorPool", "Binnenbad"],
   ["slides", "Glijbanen"],
@@ -26,17 +24,6 @@ let dragging = false;
 let renderDeferred = false;
 let last = null; // { camping, kind } of the previous swipe, for the reveal bar and undo.
 
-const photoRank = (photo) => {
-  const rank = PHOTO_ORDER.indexOf(photo.category);
-  return rank === -1 ? PHOTO_ORDER.length : rank;
-};
-
-// Swimming photos first (#25), the original order within a category.
-const orderedPhotos = (camping) => [...(camping.photos ?? [])]
-  .map((photo, index) => ({ photo, index }))
-  .sort((a, b) => photoRank(a.photo) - photoRank(b.photo) || a.index - b.index)
-  .map(({ photo }) => photo);
-
 // Server verdicts with the pending ones of this phone on top.
 function currentVerdicts(ctx) {
   const merged = ctx.state.verdicts.filter((verdict) => !(verdict.participant === ctx.me && pending.has(verdict.camping)));
@@ -47,30 +34,8 @@ function currentVerdicts(ctx) {
 export function swipeProgress(ctx, participant = ctx.me) {
   const dealbreakers = currentDealbreakers(ctx.state);
   if (!dealbreakers) return null;
-  const { all, open } = swipeStack(ctx.campings, dealbreakers, participant === ctx.me ? currentVerdicts(ctx) : ctx.state.verdicts, participant);
+  const { all, open } = swipeStack(ctx.campings, dealbreakers, participant === ctx.me ? currentVerdicts(ctx) : ctx.state.verdicts, participant, checksFrom(ctx.state.settings));
   return { all, total: all.length, done: all.length - open.length, open };
-}
-
-function keyFacts(camping, questions) {
-  const minutes = driveMinutes(camping);
-  const pool = factValue(camping, "heatedToddlerPool");
-  const amount = price(camping);
-  return [
-    minutes === null ? { label: "rijtijd ?", tone: "unk" } : { label: `${formatDuration(minutes)} rijden`, tone: "" },
-    pool === true ? { label: "verwarmd peuterbad", tone: "ok" } : pool === false ? { label: "geen warm peuterbad", tone: "bad" } : { label: "peuterbad ?", tone: "unk" },
-    amount === null ? { label: "prijs ?", tone: "unk" } : { label: `${formatEuro(amount)} p/w`, tone: "" },
-    ...questions.filter((question) => !question.includes("peuterbad")).map((question) => ({ label: question, tone: "unk" })),
-  ];
-}
-
-function quickLine(camping) {
-  const score = averageReview(camping.reviews);
-  const count = (camping.reviews ?? []).reduce((sum, review) => sum + (review.count ?? 0), 0);
-  const temperature = factValue(camping, "augMaxTempC");
-  return [
-    score === null ? "geen reviews" : `★ ${String(score).replace(".", ",")}${count ? ` (${count})` : ""}`,
-    temperature === null ? null : `${Math.round(temperature)}° in augustus`,
-  ].filter(Boolean).join(" · ");
 }
 
 const mark = (value) => (value === true ? "✓" : value === false ? "✕" : "?");
@@ -119,8 +84,12 @@ function renderDone(ctx, progress) {
   const index = verdictIndex(currentVerdicts(ctx));
   const likes = progress.all.filter((camping) => index.get(camping.id)?.get(ctx.me) === "like").length;
   ctx.app.innerHTML = `${revealBar(ctx)}<h1>Klaar met swipen</h1>
-    <p class="sub">Je hebt alle ${progress.total} campings beoordeeld en er ${likes} leuk gevonden. De matchpagina komt in de volgende stap.</p>
-    <button class="knop licht" type="button" id="naar-start">Terug naar het begin</button>`;
+    <p class="sub">Je hebt alle ${progress.total} campings beoordeeld en er ${likes} leuk gevonden. </p>
+    <div class="knoppen kolom">
+      <button class="knop" type="button" id="naar-matches">Naar de matches</button>
+      <button class="knop licht" type="button" id="naar-start">Terug naar het begin</button>
+    </div>`;
+  ctx.app.querySelector("#naar-matches").addEventListener("click", () => { ctx.view = "matches"; last = null; ctx.render(); });
   ctx.app.querySelector("#naar-start").addEventListener("click", () => { ctx.view = null; last = null; ctx.render(); });
   bindUndo(ctx);
 }
@@ -146,7 +115,7 @@ export function renderSwipe(ctx) {
   if (camping.id !== shownCamping) { shownCamping = camping.id; photoIndex = 0; }
   const photos = orderedPhotos(camping);
   const photo = photos[photoIndex % Math.max(photos.length, 1)];
-  const { questions } = assess(camping, currentDealbreakers(ctx.state));
+  const { questions } = assess(camping, currentDealbreakers(ctx.state), checksFrom(ctx.state.settings)[camping.id]);
   ctx.app.innerHTML = `${revealBar(ctx)}
     <div class="swipe-kop"><button class="link" type="button" id="naar-start">‹ terug</button><span>${progress.done + 1} van ${progress.total}</span></div>
     <section class="kaart" id="kaart">
@@ -158,7 +127,7 @@ export function renderSwipe(ctx) {
         <h2>${esc(camping.name)}</h2>
         <p class="waar">${esc(camping.region)} · ${esc(camping.country)}</p>
         ${camping.mood ? `<p class="sfeer">${esc(camping.mood)}</p>` : ""}
-        <div class="chips">${keyFacts(camping, questions).map((chip) => `<span class="chip ${chip.tone}">${esc(chip.label)}</span>`).join("")}</div>
+        <div class="chips">${chips(camping, questions)}</div>
         <p class="snel">${esc(quickLine(camping))}</p>
       </div>
     </section>

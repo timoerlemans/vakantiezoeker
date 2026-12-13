@@ -76,3 +76,27 @@ button { font: inherit; color: inherit; }
 .mozaiek figure { margin: 0; }
 .mozaiek img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; background: var(--pale); }
 .mozaiek figcaption { font-size: .75rem; color: var(--muted); padding: 2px 2px 0; }
+/* Match page */
+.match { background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; margin-bottom: 14px; }
+.match img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--pale); }
+.match-tekst { padding: 12px 14px 14px; }
+.match h2 { margin: 0; font-size: 1.2rem; }
+.match .waar, .match .snel { color: var(--muted); font-size: .9rem; margin: 2px 0; }
+.match .chip { background: var(--pale); }
+.match .chip.unk { background: #f3f3f3; }
+.wie-vindt { margin: 6px 0 0; font-size: .9rem; }
+.wie-vindt .like { color: #2e9b5a; font-weight: 700; }
+.wie-vindt .nope, .wie-vindt .open { color: var(--muted); }
+.nakijken { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; background: #fff4d6; border-radius: 10px; padding: 8px 10px; margin-top: 8px; font-size: .9rem; }
+.nakijken a { color: var(--accent); }
+.nakijk-knoppen { display: flex; gap: 6px; }
+.knopje { border: 1px solid var(--line); background: #fff; border-radius: 99px; padding: 6px 12px; cursor: pointer; font-weight: 600; }
+.knopje.gekozen { background: var(--accent); color: #fff; border-color: var(--accent); }
+.duels-blok .knop { margin-bottom: 6px; }
+.duels-blok .knop.licht { margin-top: 10px; }
+.klein { font-size: .85rem; margin: 0; }
+.een-stem { margin-top: 24px; }
+.een-stem h2 { font-size: 1rem; margin: 0 0 4px; color: var(--muted); }
+.een-stem ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.een-stem li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); font-size: .9rem; }
+.een-stem small { color: var(--muted); }

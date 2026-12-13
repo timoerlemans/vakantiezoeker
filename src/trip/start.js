@@ -2,6 +2,7 @@
 import { count, formatEuro } from "./catalogue.js";
 import { escapeHtml as esc } from "./dom.js";
 import { swipeProgress } from "./swipe.js";
+import { checksFrom, matches } from "./verdicts.js";
 import { currentDealbreakers, openWizard, wizardBusyBy } from "./wizard.js";
 
 function summary(rules) {
@@ -29,7 +30,9 @@ export function renderStart(ctx) {
       ${busyNote}
       <button class="knop" type="button" id="wizard">${busy ? "Toch zelf instellen" : "Dealbreakers instellen"}</button>`;
   } else {
-    const { total, unknownPrice } = count(ctx.campings, rules);
+    const checks = checksFrom(ctx.state.settings);
+    const { total, unknownPrice } = count(ctx.campings, rules, checks);
+    const matchCount = matches(ctx.campings, rules, ctx.state.verdicts, checks).length;
     const setBy = ctx.nameOf(ctx.state.settings.dealbreakers.by);
     const mine = swipeProgress(ctx);
     const everyone = ctx.state.participants.map((participant) => {
@@ -44,10 +47,15 @@ export function renderStart(ctx) {
       <div class="paneel"><strong>Swipen</strong><ul class="lijst">${everyone}</ul></div>
       <div class="knoppen kolom">
         <button class="knop" type="button" id="swipen">${swipeLabel(mine)}</button>
+        <button class="knop licht" type="button" id="matches">${matchCount ? `Matches (${matchCount})` : "Matches"}</button>
         <button class="knop licht" type="button" id="wizard">Dealbreakers aanpassen</button>
       </div>`;
   }
   ctx.app.querySelector("#wizard").addEventListener("click", () => openWizard(ctx));
+  ctx.app.querySelector("#matches")?.addEventListener("click", () => {
+    ctx.view = "matches";
+    ctx.render();
+  });
   ctx.app.querySelector("#swipen")?.addEventListener("click", () => {
     ctx.view = "swipe";
     ctx.render();

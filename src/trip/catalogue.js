@@ -20,7 +20,8 @@ export function price(camping) {
 export const driveMinutes = (camping) => factValue(camping, "driveMinutes");
 
 // Whether a camping stays in the stack, and which features still need checking.
-export function assess(camping, dealbreakers = DEFAULT_DEALBREAKERS) {
+// `checked` holds what someone verified by hand on the match page: { threeBedrooms: true }.
+export function assess(camping, dealbreakers = DEFAULT_DEALBREAKERS, checked = {}) {
   const rules = { ...DEFAULT_DEALBREAKERS, ...dealbreakers };
   const minutes = driveMinutes(camping);
   if (rules.maxDriveHours && minutes !== null && minutes > rules.maxDriveHours * 60) return { keep: false };
@@ -29,19 +30,19 @@ export function assess(camping, dealbreakers = DEFAULT_DEALBREAKERS) {
   const questions = [];
   for (const [key, feature] of Object.entries(FEATURES)) {
     if (!rules[key]) continue;
-    const has = factValue(camping, feature.fact);
+    const has = checked[key] ?? factValue(camping, feature.fact);
     if (has === false) return { keep: false };
     if (has === null) questions.push(feature.question);
   }
   return { keep: true, questions };
 }
 
-export function stack(campings, dealbreakers) {
-  return campings.filter((camping) => assess(camping, dealbreakers).keep);
+export function stack(campings, dealbreakers, checks = {}) {
+  return campings.filter((camping) => assess(camping, dealbreakers, checks[camping.id]).keep);
 }
 
-export function count(campings, dealbreakers) {
-  const kept = stack(campings, dealbreakers);
+export function count(campings, dealbreakers, checks = {}) {
+  const kept = stack(campings, dealbreakers, checks);
   const unknownPrice = kept.filter((camping) => price(camping) === null).length;
   return { total: kept.length, knownPrice: kept.length - unknownPrice, unknownPrice };
 }
@@ -52,7 +53,7 @@ export function formatDuration(minutes) {
   return hours ? `${hours}u${String(rest).padStart(2, "0")}` : `${rest} min`;
 }
 
-export const formatEuro = (amount) => `€ ${amount.toLocaleString("nl-NL")}`;
+export const formatEuro = (amount) => `€ ${Math.round(amount).toLocaleString("nl-NL")}`;
 
 export async function loadCatalogue(fetch = globalThis.fetch) {
   const response = await fetch("campings.json");
