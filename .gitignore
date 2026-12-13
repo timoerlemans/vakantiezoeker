@@ -3,3 +3,5 @@
 !.env.example
 .wrangler/
 node_modules/
+.dev.vars*
+.claude/worktrees/
