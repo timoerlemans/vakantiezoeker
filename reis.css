@@ -121,3 +121,20 @@ button { font: inherit; color: inherit; }
 .bijstellen em { color: var(--muted); font-size: .85rem; font-style: normal; }
 .bijstellen .knopje { width: 40px; padding: 6px 0; }
 .samen-plek { margin: 6px 0 0; font-size: .9rem; }
+/* Finale */
+.finale-knop { margin-bottom: 14px; }
+.finalist.winner { border: 2px solid var(--accent); }
+.rol { margin: 0 0 2px; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; font-weight: 700; color: var(--accent); }
+.rol span { color: var(--muted); font-weight: 400; }
+.finale-knoppen { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.wens { margin: 6px 0 0; font-size: .9rem; }
+.prijs { margin: 6px 0 0; }
+.prijs small { color: var(--muted); }
+.prijs-nakijken input { width: 110px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 99px; font: inherit; }
+.fout { flex-basis: 100%; color: #7a2a1a; }
+.akkoord .wie-vindt { margin: 8px 0 12px; }
+.akkoord .wie-vindt .like { color: #2e9b5a; font-weight: 700; }
+.akkoord .wie-vindt .open { color: var(--muted); }
+.boeken { margin-top: 14px; display: grid; gap: 10px; }
+.boeken a.knop { text-decoration: none; }
+.finalist a { color: var(--accent); }
