@@ -36,7 +36,9 @@ button { font: inherit; color: inherit; }
 .lijst { margin: 8px 0 0; padding-left: 20px; }
 /* Swipe card */
 .swipe-kop { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: .9rem; }
-.kaart { position: relative; will-change: transform; height: max(380px, calc(100dvh - 230px)); border-radius: 20px; overflow: hidden; background: #33413b; color: #fff; touch-action: pan-y; user-select: none; transition: transform .15s; }
+/* Photo on top, text below it on the card itself: nothing covers the photo. */
+.kaart { position: relative; display: flex; flex-direction: column; will-change: transform; height: max(480px, calc(100dvh - 230px)); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: #fff; touch-action: pan-y; user-select: none; transition: transform .15s; }
+.kaart-beeld { position: relative; flex: 1; min-height: 220px; background: #33413b; color: #fff; }
 .kaart-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .kaart-foto.leeg { display: grid; place-items: center; color: #fffa; }
 .vergroot { position: absolute; top: 18px; right: 10px; z-index: 2; width: 44px; height: 44px; border: 0; border-radius: 999px; background: #0007; color: #fff; font-size: 1.3rem; cursor: pointer; }
@@ -44,13 +46,13 @@ button { font: inherit; color: inherit; }
 .balkjes { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; gap: 4px; }
 .balkjes i { flex: 1; height: 3px; border-radius: 2px; background: #fff6; }
 .balkjes i.aan { background: #fff; }
-.kaart-info { position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 16px 44px; background: linear-gradient(transparent, #000c 40%); pointer-events: none; }
+.kaart-info { padding: 10px 16px 44px; }
 .kaart-info h2 { margin: 2px 0; font-size: 1.45rem; }
 .kaart-info p { margin: 2px 0; }
-.bijschrift, .waar, .snel { color: #fffc; font-size: .9rem; }
+.bijschrift, .waar, .snel { color: var(--muted); font-size: .9rem; }
 .sfeer { font-style: italic; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 6px; }
-.chip { padding: 3px 10px; border-radius: 99px; font-size: .8rem; font-weight: 600; background: #fff; color: #23332d; }
+.chip { padding: 3px 10px; border-radius: 99px; font-size: .8rem; font-weight: 600; background: var(--pale); color: #23332d; }
 .chip.ok { background: #d8eedd; color: #1d4a33; }
 .chip.bad { background: #f6dcd6; color: #7a2a1a; }
 .chip.unk { background: #eee; color: #666; border: 1px dashed #999; }
