@@ -16,7 +16,7 @@ const LABEL = Object.fromEntries(CRITERIA.map(({ key, label }) => [key, label]))
 const WHY = { swimming: "zwemmen", drive: "rijtijd", price: "prijs", reviews: "reviews", kids: "kinderen", stay: "verblijf", weather: "weer" };
 const ROWS = [["reviews", "Reviews"], ["price", "Prijs"], ["drive", "Rijden"], ["swimming", "Zwemmen"], ["kids", "Kinderen"], ["stay", "Verblijf"], ["weather", "Augustus"]];
 
-let pendingRecord = null;
+let pendingRecord = null; // my latest duel record while it is being saved
 let tweaking = false;
 
 const yesNo = (value) => (value === true ? "yes" : value === false ? "no" : "unk");
@@ -142,10 +142,34 @@ export function duelStatus(ctx, participant, data) {
   return count ? `${count} ${count === 1 ? "duel" : "duels"}` : "nog niet begonnen";
 }
 
+// Saves my whole record. Each write holds everything, so only the newest record is sent:
+// one write at a time, and records that were overtaken while one was underway are skipped.
+// Until the newest record is stored, the screen shows it instead of the server's.
+let writing = false;
+async function flush(ctx) {
+  if (writing) return;
+  writing = true;
+  let sent = null;
+  try {
+    while (pendingRecord && pendingRecord !== sent) {
+      const record = pendingRecord;
+      sent = record;
+      const saved = await ctx.save((api) => api.putSetting({ key: duelKey(ctx.me), value: pendingRecord ?? record, by: ctx.me }));
+      if (!saved) break;
+      if (pendingRecord === record) {
+        pendingRecord = null;
+        ctx.render();
+      }
+    }
+  } finally {
+    writing = false;
+  }
+}
+
 function store(ctx, record) {
   pendingRecord = record;
   ctx.render();
-  ctx.save((api) => api.putSetting({ key: duelKey(ctx.me), value: record, by: ctx.me })).finally(() => { pendingRecord = null; ctx.render(); });
+  flush(ctx);
 }
 
 function duelHtml(ctx, state, byId) {
