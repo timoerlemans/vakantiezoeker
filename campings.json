@@ -9419,7 +9419,13 @@
         "checked": "2026-12-07"
       }
     ],
-    "priceQuotes": {},
+    "priceQuotes": {
+      "2027-08-21": {
+        "amountEUR": 1036,
+        "accommodation": "6-Personen Mobilheim (3 slaapkamers), airco niet vermeld; 7 × € 148 per nacht, bedlinnen optioneel € 9,80 per bed",
+        "sourceUrl": "https://pruemtal.de/index.php/pruemtal-camping/mobilheime"
+      }
+    },
     "sources": {
       "acsi": {
         "label": "ACSI Eurocampings · voorzieningen en reviews",

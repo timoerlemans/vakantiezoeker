@@ -103,7 +103,12 @@ node scripts/check-catalogue.js --verbose   # toont ook de gegevens zonder eigen
 
 `scripts/migrate-v1.js` heeft de catalogus eenmalig omgezet van het oude platte schema. Op een omgezet bestand verandert het script niets.
 
-De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs die op 6 en 7 december 2026 gevonden is voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
+De prijsvergelijking gebruikt de laagste gepubliceerde huurprijs voor zeven nachten met aankomst op 21 of 23 augustus 2027, voor twee volwassenen en twee kinderen in een stacaravan met drie slaapkamers en airco. `priceQuotes` bevat per aankomstdatum het bedrag in euro's, de accommodatie en de bron. Campings zonder gevonden tarief staan bij sorteren op prijs onderaan. De aanbieder toont de actuele beschikbaarheid en eventuele verplichte toeslagen.
+
+Geschiedenis van de prijzen:
+
+- **6 en 7 december 2026:** eerste ronde, 23 campings met een tarief.
+- **13 december 2026:** de 37 campings zonder prijs nagezocht (#31). Alleen Prümtal-Camping Oberweis publiceert al een tarief voor augustus 2027: het bedrag is de nachtprijs vanaf zeven nachten maal zeven. Bij de andere campings staat er nog geen tarief voor augustus 2027 op de site, of laadt de boekingsmodule de prijs pas na een zoekopdracht. Kleinenzhof opent bijvoorbeeld pas op 20 januari 2027 voor het nieuwe seizoen. Voor die campings vult iemand in de finale de prijs met de hand in.
 
 De campingkaarten tonen foto’s van het park en de huuraccommodaties. De bijschriften noemen het accommodatietype waar dat bekend is. De foto’s staan in een strook die je op mobiel opzij veegt en op een computer met de pijltjes of de knoppen ‹ › doorloopt. De app laadt ze via de openbare links van de aanbieders. Op de detailpagina staat bij elke foto de fotobron.
 

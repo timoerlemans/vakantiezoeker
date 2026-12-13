@@ -25,7 +25,7 @@ test("button counts match the decision in #24", () => {
   assert.deepEqual([3, 4, 5, 6, 7, null].map((maxDriveHours) => stack(campings, { ...loose, maxDriveHours }).length), [21, 28, 36, 46, 60, 63]);
   const budget = count(campings, { ...loose, maxBudget: 1000 });
   assert.equal(budget.knownPrice, 14);
-  assert.equal(budget.unknownPrice, 40);
+  assert.equal(budget.unknownPrice, 39);
 });
 
 test("durations read naturally", () => {
