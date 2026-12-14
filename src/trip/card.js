@@ -1,5 +1,5 @@
 // Parts of a camping card shared by the swipe screen and the match page.
-import { averageReview } from "../facets.js";
+import { averageReview, reviewSources } from "../facets.js";
 import { driveMinutes, factValue, formatDuration, formatEuro, price } from "./catalogue.js";
 import { escapeHtml as esc } from "./dom.js";
 
@@ -30,10 +30,10 @@ export function keyFacts(camping, questions) {
 
 export function quickLine(camping) {
   const score = averageReview(camping.reviews);
-  const count = (camping.reviews ?? []).reduce((sum, review) => sum + (review.count ?? 0), 0);
+  const perSource = reviewSources(camping.reviews);
   const temperature = factValue(camping, "augMaxTempC");
   return [
-    score === null ? "geen reviews" : `★ ${String(score).replace(".", ",")}${count ? ` (${count})` : ""}`,
+    score === null ? "geen reviews" : `★ ${String(score).replace(".", ",")}${perSource.length ? ` (${perSource.join(", ")})` : ""}`,
     temperature === null ? null : `${Math.round(temperature)}° in augustus`,
   ].filter(Boolean).join(" · ");
 }

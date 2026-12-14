@@ -1,6 +1,6 @@
 // Resultaatkaarten en de fotoviewer.
 
-import { factValue, FACETS_BY_KEY } from "../facets.js";
+import { factValue, FACETS_BY_KEY, reviewSources } from "../facets.js";
 import { failedPhotos, openLightbox } from "../lightbox.js";
 import { createCardActions } from "./actions.js";
 import { detailHref, link } from "./dom.js";
@@ -196,6 +196,13 @@ export function createCampingCard(camping, { arrivalDate, match, highlighted = n
   const review = fact("Reviewscore", reviewScore === null
     ? "Nog geen reviews"
     : `${formatValue(FACETS_BY_KEY.get("reviewScore"), reviewScore)} · ${value("reviewCount") ?? "?"} reviews`);
+  const perSource = reviewSources(camping.reviews);
+  if (perSource.length) {
+    const line = document.createElement("span");
+    line.className = "review-sources";
+    line.textContent = perSource.join(" · ");
+    review.querySelector("dd").append(line);
+  }
   if (highlighted.has("reviewScore")) review.classList.add("fact-filtered");
   const price = fact("Huurprijs voor 7 nachten", priceDetails(camping, arrivalDate));
   if (highlighted.has("price")) price.classList.add("fact-filtered");

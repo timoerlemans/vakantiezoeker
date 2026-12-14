@@ -5,7 +5,7 @@ import { runInNewContext } from "node:vm";
 
 import { coverageReport, validateCatalogue } from "../scripts/check-catalogue.js";
 import { migrateCamping, photoCategory } from "../scripts/migrate-v1.js";
-import { FACETS, GROUPS, averageReview, factValue } from "../src/facets.js";
+import { FACETS, GROUPS, averageReview, factValue, reviewSources } from "../src/facets.js";
 import { formatFact } from "../src/ui/format.js";
 
 test("unknown facts display as Onbekend and remain distinct from Nee", () => {
@@ -265,4 +265,14 @@ test("the Node server serves the page and assets without exposing hidden files",
   } finally {
     await new Promise((resolve) => server.close(resolve));
   }
+});
+
+test("reviewSources shows each source with its own score and count", () => {
+  assert.deepEqual(reviewSources([
+    { source: "google", score: 4.2, scale: 5, count: 1877 },
+    { source: "acsi", score: 8.3, scale: 10, count: 210 },
+    { source: "zoover", score: 8, scale: 10 },
+    { source: "campingdirect", score: null, scale: 10 },
+  ]), ["Google 4,2/5 (1.877)", "ACSI 8,3 (210)", "Zoover 8"]);
+  assert.deepEqual(reviewSources(), []);
 });

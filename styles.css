@@ -372,6 +372,14 @@ fieldset legend {
   overflow-wrap: anywhere;
 }
 
+.review-sources {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
 .distance-fact dd {
   color: var(--green);
   font-size: 1.125rem;

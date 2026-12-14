@@ -44,6 +44,19 @@ export function averageReview(reviews = []) {
   return Math.round(average * 10) / 10;
 }
 
+const REVIEW_SOURCE_NAMES = { acsi: "ACSI", zoover: "Zoover", google: "Google", campingdirect: "Campingdirect" };
+
+// Eén korte tekst per reviewbron, zoals "Google 4,2/5 (1.877)". Een score op 10 krijgt geen schaal erachter.
+export function reviewSources(reviews = []) {
+  return reviews
+    .filter(({ score, scale }) => Number.isFinite(score) && Number.isFinite(scale) && scale > 0)
+    .map(({ source, score, scale, count }) => {
+      const name = REVIEW_SOURCE_NAMES[source] ?? source;
+      const value = `${String(score).replace(".", ",")}${scale === 10 ? "" : `/${scale}`}`;
+      return `${name} ${value}${Number.isFinite(count) && count > 0 ? ` (${count.toLocaleString("nl-NL")})` : ""}`;
+    });
+}
+
 export const FACETS = [
   // Zwemmen en waterpret
   bool("pool", "Zwembad", "zwemmen", { priority: "primary" }),

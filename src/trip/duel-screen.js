@@ -1,7 +1,7 @@
 // Duel screen per participant: "Waar ga je liever heen?", then your top 3 with −/+ (#26).
 import { driveMinutes, factValue, formatDuration, formatEuro, price } from "./catalogue.js";
 import { orderedPhotos } from "./card.js";
-import { averageReview } from "../facets.js";
+import { averageReview, reviewSources } from "../facets.js";
 import { escapeHtml as esc } from "./dom.js";
 import {
   CRITERIA, KIDS_FACTS, STAY_FACTS, averageWeights, duelKey, duelState, level, nudge, profiles, ranking, recordOf, reviewCount, together,
@@ -51,7 +51,9 @@ function rowValue(camping, key) {
     case "reviews": {
       const score = averageReview(camping.reviews);
       const count = reviewCount(camping);
-      return score === null ? muted("geen reviews") : `${esc(String(score).replace(".", ","))} ${muted(`· ${count ? count.toLocaleString("nl-NL") : "?"} reviews`)}`;
+      if (score === null) return muted("geen reviews");
+      const perSource = reviewSources(camping.reviews);
+      return `${esc(String(score).replace(".", ","))} ${muted(`· ${count ? count.toLocaleString("nl-NL") : "?"} reviews`)}${perSource.length ? `<br>${muted(perSource.join(" · "))}` : ""}`;
     }
     case "price": {
       const amount = price(camping);
