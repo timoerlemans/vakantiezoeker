@@ -42,7 +42,7 @@ export function tripLink(token, base = process.env.VAKANTIEZOEKER_URL) {
 }
 
 function execute(sql, local) {
-  const output = execFileSync("npx", ["--yes", "wrangler", "d1", "execute", "vakantiezoeker", local ? "--local" : "--remote", "--json", "--command", sql], { encoding: "utf8" });
+  const output = execFileSync("npx", ["--no-install", "wrangler", "d1", "execute", "vakantiezoeker", local ? "--local" : "--remote", "--json", "--command", sql], { encoding: "utf8" });
   return JSON.parse(output);
 }
 

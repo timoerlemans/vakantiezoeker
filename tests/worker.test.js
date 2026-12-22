@@ -4,6 +4,10 @@ import { test } from "node:test";
 import { handle } from "../worker/index.js";
 import { createD1 } from "./fixtures/d1.js";
 import { parseNames, sqlNewLink, sqlNewTrip, tripLink } from "../scripts/trip.js";
+import { DEFAULT_DEALBREAKERS } from "../src/trip/catalogue.js";
+import { duelKey, emptyRecord, equalWeights, nudge } from "../src/trip/duels.js";
+import { approval, approvalKey, choose, fullKey, priceKey, wishKey } from "../src/trip/finale.js";
+import { checkKey } from "../src/trip/verdicts.js";
 
 function setup() {
   const DB = createD1();
@@ -66,7 +70,7 @@ test("settings are per key, last writer wins", async () => {
   await api("PUT", "/api/trip/setting", { key: "dealbreakers", value: null, by: "p2" });
   assert.deepEqual((await api("GET", "/api/trip")).data.settings, {});
   assert.equal((await api("PUT", "/api/trip/setting", { key: "Bad!", value: 1, by: "p1" })).status, 400);
-  assert.equal((await api("PUT", "/api/trip/setting", { key: "x", value: "a".repeat(9000), by: "p1" })).status, 413);
+  assert.equal((await api("PUT", "/api/trip/setting", { key: "wens-p1", value: "a".repeat(9000), by: "p1" })).status, 413);
 });
 
 test("once booked the trip is read-only", async () => {
@@ -74,7 +78,56 @@ test("once booked the trip is read-only", async () => {
   await api("PUT", "/api/trip/setting", { key: "booked", value: { camping: "la-vallee" }, by: "p1" });
   assert.equal((await api("PUT", "/api/trip/verdict", { participant: "p1", camping: "x", kind: "like" })).status, 409);
   assert.equal((await api("PUT", "/api/trip/setting", { key: "dealbreakers", value: {}, by: "p1" })).status, 409);
+  assert.equal((await api("PUT", "/api/trip/setting", { key: "booked", value: { camping: "other" }, by: "p2" })).status, 409);
+  assert.deepEqual((await api("GET", "/api/trip")).data.settings, { booked: { value: { camping: "la-vallee" }, by: "p1" } });
+  assert.equal((await api("GET", "/api/trip/rev")).data.rev, 1);
   assert.equal((await api("PUT", "/api/trip/setting", { key: "booked", value: null, by: "p1" })).status, 200);
+  assert.equal((await api("PUT", "/api/trip/verdict", { participant: "p1", camping: "x", kind: "like" })).status, 200);
+});
+
+test("every setting the flow writes is accepted", async () => {
+  const { api } = setup();
+  const values = {
+    dealbreakers: DEFAULT_DEALBREAKERS,
+    wizard: { since: Date.now() },
+    finale: choose({ winner: "a", reserve: null }, "winner", "b"),
+    [approvalKey("p1")]: approval({ winner: "a", reserve: null, winnerPrice: 850 }),
+    [wishKey("p1")]: "la-vallee",
+    [fullKey("la-vallee")]: true,
+    [priceKey("la-vallee")]: 850,
+    [checkKey("la-vallee")]: { threeBedrooms: true },
+    [duelKey("p1")]: { ...emptyRecord(), duels: [{ a: "a", b: "b", winner: null }], manual: nudge(equalWeights(), "price", 1.6), extraFrom: 6, finished: true },
+    [duelKey("p2")]: emptyRecord(),
+    booked: { camping: "la-vallee" },
+  };
+  for (const [key, value] of Object.entries(values)) assert.equal((await api("PUT", "/api/trip/setting", { key, value, by: "p1" })).status, 200, key);
+});
+
+test("unknown settings and values of the wrong shape are rejected", async () => {
+  const { api } = setup();
+  const wrong = [
+    ["x", 1], ["constructor", {}], ["constructor-a", {}], ["prijs-", 1], ["prijs-../x", 1],
+    ["duels-p1", { ...emptyRecord(), duels: null }], ["duels-p1", { ...emptyRecord(), manual: { price: 1 } }], ["duels-p1", []],
+    ["duels-p1", { ...emptyRecord(), duels: Array(41).fill({ a: "a", b: "b", winner: "a" }) }],
+    ["prijs-a", "850"], ["prijs-a", 1e9], ["vol-a", "ja"], ["check-a", { other: true }],
+    ["booked", "a"], ["dealbreakers", { maxBudget: "<b>" }],
+  ];
+  for (const [key, value] of wrong) assert.equal((await api("PUT", "/api/trip/setting", { key, value, by: "p1" })).status, 400, `${key} ${JSON.stringify(value)}`);
+  assert.deepEqual((await api("GET", "/api/trip")).data.settings, {});
+});
+
+test("large requests and endless rows are refused, changing what exists stays possible", async () => {
+  const { DB, api } = setup();
+  assert.equal((await api("PUT", "/api/trip/verdict", { participant: "p1", camping: "x", kind: "like", extra: "a".repeat(20_000) })).status, 413);
+  DB.sqlite.exec(`WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i + 1 FROM n WHERE i < 1000)
+    INSERT INTO setting (trip_id, key, value) SELECT 1, 'vol-c' || i, 'true' FROM n;
+    WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i + 1 FROM n WHERE i < 1000)
+    INSERT INTO verdict (trip_id, participant_id, camping_id, kind) SELECT 1, 'p1', 'c' || i, 'like' FROM n;`);
+  assert.equal((await api("PUT", "/api/trip/setting", { key: "vol-new", value: true, by: "p1" })).status, 413);
+  assert.equal((await api("PUT", "/api/trip/setting", { key: "vol-c1", value: true, by: "p1" })).status, 200);
+  assert.equal((await api("PUT", "/api/trip/verdict", { participant: "p1", camping: "new", kind: "like" })).status, 413);
+  assert.equal((await api("PUT", "/api/trip/verdict", { participant: "p1", camping: "c1", kind: "nope" })).status, 200);
+  assert.equal((await api("PUT", "/api/trip/verdict", { participant: "p2", camping: "new", kind: "like" })).status, 200);
 });
 
 test("a new link invalidates the old token and keeps the verdicts", async () => {

@@ -6,16 +6,22 @@ Een Nederlandstalige, statische campingvergelijker voor week 34 van 2027, met ve
 
 - HTML, CSS, JavaScript en JSON. De pagina heeft geen framework of buildstap.
 - Een moderne browser en Node.js 22.13 of hoger. De lokale server en de tests gebruiken alleen ingebouwde Node.js-modules (de Worker-tests draaien op `node:sqlite`).
-- De beslisflow (`reis.html`, `src/trip/`) draait op een [Cloudflare Worker](https://developers.cloudflare.com/workers/) met static assets en een [D1](https://developers.cloudflare.com/d1/)-database. De Worker (`worker/index.js`) draait alleen voor `/api/*`; al het andere zijn statische bestanden. [Wrangler](https://developers.cloudflare.com/workers/wrangler/) wordt via `npx` gestart en hoeft niet geïnstalleerd te worden.
+- De beslisflow (`reis.html`, `src/trip/`) draait op een [Cloudflare Worker](https://developers.cloudflare.com/workers/) met static assets en een [D1](https://developers.cloudflare.com/d1/)-database. De Worker (`worker/index.js`) draait alleen voor `/api/*`; al het andere zijn statische bestanden. [Wrangler](https://developers.cloudflare.com/workers/wrangler/) staat met een vaste versie in `package.json` en vraagt Node.js 22.19 of hoger.
 - [Leaflet](https://leafletjs.com/) 1.9.4 voor de kaart. Leaflet staat in `vendor/leaflet/` (de ESM-build uit het npm-pakket, met `LICENSE.txt`, BSD-2-Clause). De kaarttegels komen van OpenStreetMap, met de vereiste bronvermelding.
 
 ## Installeren
 
-Er is geen installatiecommando nodig. Haal de repository op en open de map:
+Haal de repository op en open de map:
 
 ```sh
 git clone https://github.com/timoerlemans/vakantiezoeker.git
 cd vakantiezoeker
+```
+
+Voor de campingvergelijker en de tests is verder niets nodig. Installeer Wrangler voor de beslisflow en het deployen:
+
+```sh
+npm ci
 ```
 
 ## Lokaal ontwikkelen

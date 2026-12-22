@@ -66,3 +66,7 @@ test("together ranks on whoever likes a camping least", () => {
   assert.notEqual(order[0].id, "near");
   assert.equal(order[0].places.length, 2);
 });
+
+test("a stored record without a duel list counts as empty instead of breaking the screen", () => {
+  assert.deepEqual(recordOf({ "duels-p1": { value: { duels: null, finished: true } } }, "p1"), emptyRecord());
+});
