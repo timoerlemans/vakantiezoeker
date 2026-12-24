@@ -24,7 +24,10 @@ export const STAY_FACTS = [["mobileHome3Bedrooms", "3 slaapkamers"], ["airCondit
 
 export const duelKey = (participant) => `duels-${participant}`;
 export const emptyRecord = () => ({ duels: [], manual: null, extraFrom: null, finished: false });
-export const recordOf = (settings, participant) => ({ ...emptyRecord(), ...(settings?.[duelKey(participant)]?.value ?? {}) });
+export function recordOf(settings, participant) {
+  const record = { ...emptyRecord(), ...(settings?.[duelKey(participant)]?.value ?? {}) };
+  return Array.isArray(record.duels) ? record : emptyRecord();
+}
 
 const clamp = (x) => Math.max(0, Math.min(1, x));
 const pairKey = (a, b) => [a, b].sort().join("|");

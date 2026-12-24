@@ -25,6 +25,9 @@ export function loadLeaflet() {
   return leaflet;
 }
 
+// Leaflet renders a string as HTML; an element keeps the name plain text.
+const nameLabel = (camping) => element("span", "", camping.name);
+
 function baseMap(L, container, options = {}) {
   const map = L.map(container, { scrollWheelZoom: false, ...options });
   L.tileLayer(TILE_URL, { maxZoom: 18, attribution: ATTRIBUTION }).addTo(map);
@@ -79,7 +82,7 @@ export async function createResultsMap(container) {
           fillColor: saved ? "#b7791f" : "#2f6b45",
           fillOpacity: 0.95,
         })
-          .bindTooltip(camping.name)
+          .bindTooltip(nameLabel(camping))
           .bindPopup(() => popupContent(camping, context), { minWidth: 220, maxWidth: 260 })
           .addTo(markers);
       }
@@ -96,7 +99,7 @@ export async function createMiniMap(container, camping) {
   const map = baseMap(L, container, { zoomControl: true });
   const point = [camping.location.lat, camping.location.lon];
   L.circleMarker(point, { radius: 9, color: "#ffffff", weight: 2, fillColor: "#2f6b45", fillOpacity: 1 })
-    .bindTooltip(camping.name, { permanent: true, direction: "top", offset: [0, -8] })
+    .bindTooltip(nameLabel(camping), { permanent: true, direction: "top", offset: [0, -8] })
     .addTo(map);
   L.polyline([[ORIGIN.lat, ORIGIN.lon], point], { color: "#2f6b45", weight: 2, dashArray: "6 6", opacity: 0.7 }).addTo(map);
   map.fitBounds(L.latLngBounds([[ORIGIN.lat, ORIGIN.lon], point]), { padding: [32, 32], maxZoom: 11 });
