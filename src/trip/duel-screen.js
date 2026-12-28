@@ -52,8 +52,8 @@ function rowValue(camping, key) {
       const score = averageReview(camping.reviews);
       const count = reviewCount(camping);
       if (score === null) return muted("geen reviews");
-      const perSource = reviewSources(camping.reviews);
-      return `${esc(String(score).replace(".", ","))} ${muted(`· ${count ? count.toLocaleString("nl-NL") : "?"} reviews`)}${perSource.length ? `<br>${muted(perSource.join(" · "))}` : ""}`;
+      const perSource = reviewSources(camping.reviews).map((source) => `<span class="m bron">${esc(source)}</span>`).join("");
+      return `${esc(String(score).replace(".", ","))} ${muted(`· ${count ? count.toLocaleString("nl-NL") : "?"} reviews`)}${perSource}`;
     }
     case "price": {
       const amount = price(camping);
