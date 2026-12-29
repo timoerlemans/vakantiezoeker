@@ -85,8 +85,8 @@ test("facet definitions are unique, grouped and typed", () => {
 test("review scores are normalised to ten points and weighted by review count", () => {
   assert.equal(averageReview([]), null);
   assert.equal(averageReview([{ score: 4, scale: 5 }]), 8);
-  // 8,0 met 300 reviews en 9,0 met 100 reviews → (8 × 300 + 9 × 100) / 400 = 8,25 → 8,3
-  assert.equal(averageReview([{ score: 4, scale: 5, count: 300 }, { score: 9, scale: 10, count: 100 }]), 8.3);
+  // 8,0 met 60 reviews en 9,0 met 20 reviews → (8 × 60 + 9 × 20) / 80 = 8,25 → 8,3
+  assert.equal(averageReview([{ score: 4, scale: 5, count: 60 }, { score: 9, scale: 10, count: 20 }]), 8.3);
   assert.equal(averageReview([{ score: null, scale: 10 }, { score: 7.5, scale: 10 }]), 7.5);
 
   const reviewed = { reviews: [{ score: 4, scale: 5, count: 30 }, { score: 9, scale: 10, count: 10 }], country: "België" };
@@ -265,6 +265,17 @@ test("the Node server serves the page and assets without exposing hidden files",
   } finally {
     await new Promise((resolve) => server.close(resolve));
   }
+});
+
+test("a review source weighs at most 100 reviews in the average", () => {
+  // Precies op de grens telt elke review: (8 × 100 + 9 × 50) / 150 = 8,33 → 8,3
+  assert.equal(averageReview([{ score: 4, scale: 5, count: 100 }, { score: 9, scale: 10, count: 50 }]), 8.3);
+  // Boven de grens telt 3.000 als 100: (8 × 100 + 6 × 100) / 200 = 7
+  assert.equal(averageReview([{ score: 4, scale: 5, count: 3000 }, { score: 6, scale: 10, count: 100 }]), 7);
+  // Een bron met weinig reviews blijft licht: (8 × 100 + 5 × 4) / 104 = 7,88 → 7,9
+  assert.equal(averageReview([{ score: 4, scale: 5, count: 1877 }, { score: 5, scale: 10, count: 4 }]), 7.9);
+  // Het getoonde aantal blijft het echte aantal.
+  assert.equal(factValue({ reviews: [{ score: 4, scale: 5, count: 1877 }, { score: 5, scale: 10, count: 4 }] }, "reviewCount"), 1881);
 });
 
 test("reviewSources shows each source with its own score and count", () => {

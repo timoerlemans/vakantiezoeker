@@ -30,7 +30,8 @@ export function keyFacts(camping, questions) {
 
 export function quickLine(camping) {
   const score = averageReview(camping.reviews);
-  const perSource = reviewSources(camping.reviews);
+  // Non-breaking spaces keep a source and its score on one line.
+  const perSource = reviewSources(camping.reviews).map((source) => source.replaceAll(" ", "\u00a0"));
   const temperature = factValue(camping, "augMaxTempC");
   return [
     score === null ? "geen reviews" : `★ ${String(score).replace(".", ",")}${perSource.length ? ` (${perSource.join(", ")})` : ""}`,

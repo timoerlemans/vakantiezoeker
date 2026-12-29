@@ -34,11 +34,15 @@ const bool = (key, label, group, extra = {}) => ({ key, label, group, type: "boo
 const number = (key, label, group, extra = {}) => ({ key, label, group, type: "number", priority: "more", ...extra });
 const text = (key, label, group, extra = {}) => ({ key, label, group, type: "text", priority: "more", ...extra });
 
+// Boven dit aantal telt een bron niet zwaarder. Anders bepaalt Google, met
+// honderden tot duizenden reviews per camping, het gemiddelde vrijwel alleen.
+const MAX_REVIEW_WEIGHT = 100;
+
 export function averageReview(reviews = []) {
   const scored = reviews.filter(({ score, scale }) => Number.isFinite(score) && Number.isFinite(scale) && scale > 0);
   if (!scored.length) return null;
-  // Weeg elke bron met het aantal reviews; een bron zonder aantal telt als één.
-  const weight = ({ count }) => (Number.isFinite(count) && count > 0 ? count : 1);
+  // Weeg elke bron met het aantal reviews, tot de grens; een bron zonder aantal telt als één.
+  const weight = ({ count }) => (Number.isFinite(count) && count > 0 ? Math.min(count, MAX_REVIEW_WEIGHT) : 1);
   const total = scored.reduce((sum, review) => sum + weight(review), 0);
   const average = scored.reduce((sum, review) => sum + (review.score / review.scale) * 10 * weight(review), 0) / total;
   return Math.round(average * 10) / 10;
@@ -97,7 +101,7 @@ export const FACETS = [
     max: 10,
     step: 0.1,
     derive: (camping) => averageReview(camping.reviews),
-    help: "Gemiddelde van alle bronnen, omgerekend naar een 10-puntsschaal en gewogen naar het aantal reviews.",
+    help: "Gemiddelde van alle bronnen, omgerekend naar een 10-puntsschaal en gewogen naar het aantal reviews. Eén bron telt voor hooguit 100 reviews mee.",
   }),
   number("reviewCount", "Aantal reviews", "reviews", {
     min: 0,
